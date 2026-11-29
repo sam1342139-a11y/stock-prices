@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-29 21:59:48",
+ "generated_at_utc": "2026-11-29 23:03:50",
  "problems": [],
  "sources": [
   {
@@ -25,9 +25,9 @@
  ],
  "window_tw": [
   "2026-11-27 06:00",
-  "2026-11-30 05:59"
+  "2026-11-30 07:03"
  ],
- "count": 208,
+ "count": 211,
  "count_with_tickers": 37,
  "movers_rule": "26 檔在 2026-11-27 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
@@ -111,6 +111,30 @@
  ],
  "items": [
   {
+   "title": "MLCC供不應求成談判籌碼！韓媒：某全球科技巨頭要求砍價  三星電機罕見拒絕",
+   "url": "https://news.cnyes.com/news/id/6674945",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-11-30 07:00"
+  },
+  {
+   "title": "SpaceX的GPU平均租金持續攀升！馬斯克：大型AI訓練集群租金飆漲",
+   "url": "https://news.cnyes.com/news/id/6674767",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-11-30 06:40"
+  },
+  {
+   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-11-30 06:26"
+  },
+  {
+   "title": "市場太悲觀？小摩駁斥「半導體週期見頂論」、四大指標未見反轉訊號",
+   "url": "https://news.cnyes.com/news/id/6674506",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-11-30 06:10"
+  },
+  {
    "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
    "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
    "source": "CNBC Top News",
@@ -140,12 +164,6 @@
    "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
    "source": "CNBC Top News",
    "published_tw": "2026-11-30 04:10"
-  },
-  {
-   "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-11-30 04:05"
   },
   {
    "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",

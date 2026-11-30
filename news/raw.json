@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-30 22:14:58",
+ "generated_at_utc": "2026-11-30 23:26:26",
  "problems": [],
  "sources": [
   {
@@ -25,96 +25,182 @@
  ],
  "window_tw": [
   "2026-11-30 06:00",
-  "2026-12-01 06:14"
+  "2026-12-01 07:26"
  ],
- "count": 190,
- "count_with_tickers": 35,
- "movers_rule": "26 檔在 2026-11-27 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 197,
+ "count_with_tickers": 38,
+ "movers_rule": "26 檔在 2026-11-30 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
-   "ticker": "SNDK",
-   "date": "2026-11-27",
-   "prev_close": 73.51,
-   "close": 85.36,
-   "change_pct": 16.12
+   "ticker": "BE",
+   "date": "2026-11-30",
+   "prev_close": 163.02,
+   "close": 192.42,
+   "change_pct": 18.03
+  },
+  {
+   "ticker": "CRWD",
+   "date": "2026-11-30",
+   "prev_close": 217.2,
+   "close": 235.24,
+   "change_pct": 8.31
   },
   {
    "ticker": "SOXL",
-   "date": "2026-11-27",
-   "prev_close": 32.02,
-   "close": 36.57,
-   "change_pct": 14.21
-  },
-  {
-   "ticker": "LITE",
-   "date": "2026-11-27",
-   "prev_close": 476.58,
-   "close": 514.63,
-   "change_pct": 7.98
-  },
-  {
-   "ticker": "MU",
-   "date": "2026-11-27",
-   "prev_close": 601.25,
-   "close": 646.95,
-   "change_pct": 7.6
-  },
-  {
-   "ticker": "BE",
-   "date": "2026-11-27",
-   "prev_close": 152.89,
-   "close": 163.02,
-   "change_pct": 6.63
-  },
-  {
-   "ticker": "ASX",
-   "date": "2026-11-27",
-   "prev_close": 29.49,
-   "close": 31.34,
-   "change_pct": 6.27
-  },
-  {
-   "ticker": "ARM",
-   "date": "2026-11-27",
-   "prev_close": 161.51,
-   "close": 171.55,
-   "change_pct": 6.22
+   "date": "2026-11-30",
+   "prev_close": 36.57,
+   "close": 39.6,
+   "change_pct": 8.29
   },
   {
    "ticker": "ENTG",
-   "date": "2026-11-27",
-   "prev_close": 128.37,
-   "close": 135.99,
-   "change_pct": 5.94
+   "date": "2026-11-30",
+   "prev_close": 135.99,
+   "close": 146.33,
+   "change_pct": 7.6
   },
   {
-   "ticker": "INTC",
-   "date": "2026-11-27",
-   "prev_close": 54.47,
-   "close": 57.4,
-   "change_pct": 5.38
+   "ticker": "GOOG",
+   "date": "2026-11-30",
+   "prev_close": 272.44,
+   "close": 291.78,
+   "change_pct": 7.1
+  },
+  {
+   "ticker": "LITE",
+   "date": "2026-11-30",
+   "prev_close": 514.63,
+   "close": 550.74,
+   "change_pct": 7.02
+  },
+  {
+   "ticker": "MU",
+   "date": "2026-11-30",
+   "prev_close": 646.95,
+   "close": 690.46,
+   "change_pct": 6.73
   },
   {
    "ticker": "NBIS",
-   "date": "2026-11-27",
-   "prev_close": 84.99,
-   "close": 89.46,
-   "change_pct": 5.26
+   "date": "2026-11-30",
+   "prev_close": 89.46,
+   "close": 95.33,
+   "change_pct": 6.56
   },
   {
-   "ticker": "TSLA",
-   "date": "2026-11-27",
-   "prev_close": 380.14,
-   "close": 400.0,
-   "change_pct": 5.22
+   "ticker": "ASX",
+   "date": "2026-11-30",
+   "prev_close": 31.34,
+   "close": 33.27,
+   "change_pct": 6.16
+  },
+  {
+   "ticker": "SNDK",
+   "date": "2026-11-30",
+   "prev_close": 84.97,
+   "close": 89.83,
+   "change_pct": 5.72
   }
  ],
  "items": [
+  {
+   "title": "Anthropic一句話引爆股價大漲超15% 軟體股反遭重挫",
+   "url": "https://news.cnyes.com/news/id/6676349",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 07:20"
+  },
+  {
+   "title": "美股抄底機會來了？美銀金融「極端壓力」警報觸發：16次訊號15次接近股市底部",
+   "url": "https://news.cnyes.com/news/id/6675642",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 07:10"
+  },
+  {
+   "title": "CNBC's The China Connection newsletter: World after Nvidia",
+   "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-01 07:00",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "以色列2030年前部署逾20萬顆輝達晶片 AI算力大擴軍！",
+   "url": "https://news.cnyes.com/news/id/6676361",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 06:54",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "《彭博》：SpaceX金穹計畫踢鐵板！遭淘汰出局 仍參與其他專案",
+   "url": "https://news.cnyes.com/news/id/6676362",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 06:50"
+  },
+  {
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-01 06:34"
+  },
+  {
+   "title": "直搗微軟核心！AWS進軍辦公軟體 推三應用挑戰Word、Excel與PowerPoint",
+   "url": "https://news.cnyes.com/news/id/6676355",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 06:30",
+   "tickers": [
+    "MSFT"
+   ]
+  },
+  {
+   "title": "美股收盤｜Alphabet漲逾7%帶動科技股反彈那斯達克漲1.45%，11月仍跌3.8%",
+   "url": "https://news.cnyes.com/news/id/6676382",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 06:30",
+   "tickers": [
+    "GOOG"
+   ]
+  },
+  {
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-01 06:30"
+  },
+  {
+   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-01 06:29",
+   "tickers": [
+    "SPY"
+   ]
+  },
+  {
+   "title": "AI類股反彈回升　美國股市收漲",
+   "url": "https://www.cna.com.tw/news/afe/202612010008.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-01 06:27"
+  },
+  {
+   "title": "希捷重挫49%後反彈9% 硬碟供應短缺料延續至2028年",
+   "url": "https://news.cnyes.com/news/id/6676350",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-01 06:20"
+  },
   {
    "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
    "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
    "published_tw": "2026-12-01 06:08"
+  },
+  {
+   "title": "中東地區供應持續回升　國際油價下滑",
+   "url": "https://www.cna.com.tw/news/afe/202612010007.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-01 06:04"
   },
   {
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
@@ -198,34 +284,10 @@
    "published_tw": "2026-12-01 05:27"
   },
   {
-   "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-   "url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-01 05:19",
-   "tickers": [
-    "TSLA"
-   ]
-  },
-  {
-   "title": "Bloom Energy’s stock could more than double from here, this analyst says",
-   "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-01 05:17",
-   "tickers": [
-    "BE"
-   ]
-  },
-  {
    "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
    "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
    "source": "CNBC Top News",
    "published_tw": "2026-12-01 05:16"
-  },
-  {
-   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-01 05:11"
   },
   {
    "title": "〈台股盤前要聞〉中信金現金股利配發率有望超越65%、MSCI季度調整生效台股收漲1811點",
@@ -289,12 +351,6 @@
    "url": "https://news.cnyes.com/news/id/6676219",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-01 03:54"
-  },
-  {
-   "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-   "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-01 03:39"
   },
   {
    "title": "「我們不要這項法案」！歐盟多國力阻美國限制ASML對中出口",
@@ -731,7 +787,7 @@
    "published_tw": "2026-11-30 19:38"
   },
   {
-   "title": "金聯擬以1：1換股併購名仁資源 布局鉛酸電池與鋰電池回收雙商機",
+   "title": "金聯成擬以1：1換股併購名仁資源 布局鉛酸電池與鋰電池回收雙商機",
    "url": "https://news.cnyes.com/news/id/6675873",
    "source": "鉅亨網 台股",
    "published_tw": "2026-11-30 19:37"
@@ -746,12 +802,6 @@
    ]
   },
   {
-   "title": "跨部會打造新藥研發整合服務　加速開發、促進成果轉譯",
-   "url": "https://www.cna.com.tw/news/afe/202611300268.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-11-30 19:29"
-  },
-  {
    "title": "台美利差造成弱勢台幣？央行否認 給出「金融性交易」理由",
    "url": "https://news.cnyes.com/news/id/6675860",
    "source": "鉅亨網 台股",
@@ -762,12 +812,6 @@
    "url": "https://news.cnyes.com/news/id/6675731",
    "source": "鉅亨網 台股",
    "published_tw": "2026-11-30 19:16"
-  },
-  {
-   "title": "鼎晉新藥三期解盲達標　明年上半年申請藥證",
-   "url": "https://www.cna.com.tw/news/afe/202611300264.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-11-30 19:13"
   },
   {
    "title": "當「別與聯準會作對」遇上罕見買進信號 美股會怎麼走？",

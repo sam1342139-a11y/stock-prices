@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-30 23:28:51",
+ "generated_at_utc": "2026-12-01 22:56:15",
  "problems": [
   "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
@@ -35,22 +35,10 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-01",
+ "today_tw": "2026-12-02",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
-  {
-   "ticker": "2382",
-   "name": "廣達",
-   "market": "台股",
-   "period": null,
-   "event": "受邀參加券商論壇",
-   "date": "2026-12-02",
-   "time": "09:00",
-   "confirmed": "公司已公告",
-   "detail": "晶華酒店 本公司受邀參加2026年元大證券第四季投資論壇，就本公司目前之營運概況作回顧及展望說明。",
-   "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
-  },
   {
    "ticker": "2317",
    "name": "鴻海",

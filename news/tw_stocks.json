@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-30 23:26:26",
+ "generated_at_utc": "2026-12-01 22:53:34",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,24 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+    "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-01 19:53"
+   },
+   {
+    "title": "〈永豐金投資展望〉台股2027化身「活潑山羊」上看53,000 黃蔭基：買黃金不如買台積電",
+    "url": "https://news.cnyes.com/news/id/6676900",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 15:13"
+   },
+   {
+    "title": "〈台股盤後〉龍頭股推盤中千點漲點後收歛 收盤只漲420點台積電收平盤",
+    "url": "https://news.cnyes.com/news/id/6676898",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 14:15"
+   },
    {
     "title": "本週最後4天低檔甜甜價、鎖定被錯殺的大成長飆股、台積電、光聖⊕、華新科⊕、國巨",
     "url": "https://news.cnyes.com/news/id/6675673",
@@ -113,6 +131,12 @@
   ],
   "2454": [
    {
+    "title": "鉅亨速報 - Factset 最新調查：聯發科(2454-TW)EPS預估上修至73.43元，預估目標價為6000元",
+    "url": "https://news.cnyes.com/news/id/6676443",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 08:12"
+   },
+   {
     "title": "Google第10代TPU傳採客製HBM5聯發科被點名為底層晶片設計候選",
     "url": "https://news.cnyes.com/news/id/6674598",
     "source": "鉅亨網 台股",
@@ -120,6 +144,30 @@
    }
   ],
   "2317": [
+   {
+    "title": "鴻海將在休斯頓率先生產輝達AI機房模組2027年初推出、現場最快14天部署",
+    "url": "https://news.cnyes.com/news/id/6677473",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 22:30"
+   },
+   {
+    "title": "輝達擴大美國製造　鴻海：模組化AI工廠明年初交付",
+    "url": "https://www.cna.com.tw/news/afe/202612010320.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-01 20:12"
+   },
+   {
+    "title": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+    "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-01 19:53"
+   },
+   {
+    "title": "鴻海成輝達DSX POD首家製造商 劉揚偉：已做好規模化量產準備",
+    "url": "https://news.cnyes.com/news/id/6677254",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 18:47"
+   },
    {
     "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權",
     "url": "https://news.cnyes.com/news/id/6676169",
@@ -258,6 +306,12 @@
    }
   ],
   "2891": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：中信金(2891-TW)EPS預估上修至4.24元，預估目標價為75.5元",
+    "url": "https://news.cnyes.com/news/id/6676442",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 08:12"
+   },
    {
     "title": "〈台股盤前要聞〉中信金現金股利配發率有望超越65%、MSCI季度調整生效台股收漲1811點",
     "url": "https://news.cnyes.com/news/id/6674179",
@@ -418,6 +472,18 @@
   ],
   "1303": [
    {
+    "title": "台塑化：因應業務需求斥資8.03億元 向南亞採購電力生產設備",
+    "url": "https://news.cnyes.com/news/id/6677313",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 19:34"
+   },
+   {
+    "title": "《價值型投資 最新產業研究報告》南亞科 (2408-TW) 記憶體報價分化，產品升級與新廠接力",
+    "url": "https://news.cnyes.com/news/id/6676873",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 13:56"
+   },
+   {
     "title": "德麥前3季EPS達17.52元 以大馬爲戰略中心加速東南亞市場布局",
     "url": "https://news.cnyes.com/news/id/6675714",
     "source": "鉅亨網 台股",
@@ -509,6 +575,12 @@
   ],
   "2603": [
    {
+    "title": "長榮航開印度德里直飛航線 串連台印產業新機遇",
+    "url": "https://news.cnyes.com/news/id/6677102",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 17:33"
+   },
+   {
     "title": "李長榮展現綠色轉型影響力 藉AI取得資源循環與水資源管理突破性",
     "url": "https://news.cnyes.com/news/id/6671726",
     "source": "鉅亨網 台股",
@@ -535,6 +607,12 @@
   "3711": [],
   "6669": [],
   "0050": [
+   {
+    "title": "006208也要分割了？一張24萬有望大降，和0050之後到底怎麼選？",
+    "url": "https://news.cnyes.com/news/id/6676869",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-01 13:49"
+   },
    {
     "title": "外資提款1236億元持續倒貨0050、台積電及鴻海 主動式ETF獲青睞",
     "url": "https://news.cnyes.com/news/id/6671701",

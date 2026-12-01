@@ -16,3 +16,8 @@
 2. 使用者提供一個可公開的聯絡信箱給 SEC（放 GitHub Secrets，不寫進檔案）再試。
 3. 先不做美股。
 - 注意：這個分支的 `update-financials.yml` 若在 SEC 不通時合併，美股步驟每天會失敗（台股不受影響，但會收到失敗通知），所以不通之前**不要合併**。
+
+## 12/1 追加：Twelve Data 也不行
+- 目前的 Twelve Data 方案不含財報：`income_statement`、`balance_sheet`、`cash_flow`、`statistics` 要 Pro 以上，`earnings`（只有 EPS）要 Grow 以上，都回 403。
+- FinMind 也沒有美股財報（只有美股基本資料和股價）。
+- 剩下的選擇：升級 Twelve Data 到 Pro（要付費）／給 SEC 真實可公開的聯絡信箱再試（不保證會通）／先不做美股。等使用者決定。

@@ -44,6 +44,13 @@
 - 只會新增、不會刪除，超過 90 天的拆合股也會一直保留。
 - 目前紀錄：SOXX 1 拆 3（2026-11-05 生效）、SNDK 1 拆 8（2026-11-20 生效）。
 
+### 拆股換算表 `fcn/split_adjust.json`（晨間不用自己判斷拆股）
+- 和收盤價檢查同一次更新（`update-prices`），由 `fcn/build_split_adjust.py` 產生；**新檔案，不改動 latest.json、prices_checked.json、splits.json 的格式與路徑**。
+- 欄位：`generated_at_utc`、`problems`、`sources`、`status`（`ok`／`partial`）、`usage`，以及 `splits`：每筆有 `ticker`、`ratio`、`factor`、`multiplier`（＝1÷factor）、`effective_date`、`last_date_before`、`rule`、`table_from`、`old_to_new`（`{日期: {old: 拆股前原始價, new: 還原後價}}`，只含拆股前的日子）。
+- 晨間用法：本地歷史裡該代號、日期 ≤ `last_date_before` 的價格，若等於 `old` 就換成 `new`；比 `table_from` 更早的日期用 `multiplier` 乘；已經是 `new` 或日期 ≥ `effective_date` 的不用動。`status` 不是 `ok`（`problems` 會說明）時，該代號仍標註「拆股、歷史價未還原」。
+- 保護：每天檢查「舊價÷新價」是否等於拆股比例（誤差 2% 內），不符就寫進 `problems`；當天沒抓到還原歷史（例如 Twelve Data 失敗）就沿用上次的表。
+- 目前：SOXX 1 拆 3（96 天）、SNDK 1 拆 8（107 天）。
+
 ## 二、法說會行事曆 `earnings/calendar.json`
 - **更新時間**：每天台灣 05:20（06:20 備援）（排程 `update-fcn-feeds`）；**程式**：`earnings/fetch_calendar.py`；**追蹤清單**：`earnings/watchlist.json`（要加代號就改這個檔）
 - **範圍**：`latest.json` 的 26 檔＋台股 2330、2454、2317、2382、2303、3711。TSM＋2330、ASX＋3711 各合併成一筆；SPY、SOXX、SOXL 是 ETF，略過。

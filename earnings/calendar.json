@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-02 00:01:52",
+ "generated_at_utc": "2026-12-02 23:03:40",
  "problems": [
   "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
@@ -35,22 +35,10 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-02",
+ "today_tw": "2026-12-03",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
-  {
-   "ticker": "2317",
-   "name": "鴻海",
-   "market": "台股",
-   "period": null,
-   "event": "受邀參加券商論壇",
-   "date": "2026-12-03",
-   "time": "09:00",
-   "confirmed": "公司已公告",
-   "detail": "台北市內湖區基湖路32號、台北茹曦酒店、忠孝西路一段80號 115年12月3日受New Street Research邀請參加投資人會議，說明本公司營運概況。 115年12月7日受Goldman Sachs邀請參加投資人會議，說明本公司營運概況。 115年12月7日受Rothschild邀請參加投資人會議，說明本公司營運概況 115年12月8日受Wolfe Research邀請參加投資人會議，說明本公司營運概況 115年12月10日受群益金鼎證券邀請參加投資人會議，說明本公司營運概況 115年12月11日受永豐投顧邀請參加投資人會議，說明本公司營運概況",
-   "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
-  },
   {
    "ticker": "2382",
    "name": "廣達",

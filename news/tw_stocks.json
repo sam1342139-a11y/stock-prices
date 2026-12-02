@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01 23:58:32",
+ "generated_at_utc": "2026-12-02 23:00:37",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,30 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進台積電",
+    "url": "https://news.cnyes.com/news/id/6678321",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 18:08"
+   },
+   {
+    "title": "反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科",
+    "url": "https://news.cnyes.com/news/id/6678288",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 17:46"
+   },
+   {
+    "title": "台積電免去澳洲設廠？詹方冠：台灣不能只有半導體 曝台澳紐擴大關鍵礦物與無人機合作",
+    "url": "https://news.cnyes.com/news/id/6678149",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 15:44"
+   },
+   {
+    "title": "〈台股盤後〉大怒神高低震盪1771點 台積電獨木難撐大盤跌288點收41252點",
+    "url": "https://news.cnyes.com/news/id/6678119",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 14:13"
+   },
    {
     "title": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
     "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
@@ -121,12 +145,6 @@
     "url": "https://news.cnyes.com/news/id/6672000",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-26 09:32"
-   },
-   {
-    "title": "外資提款1236億元持續倒貨0050、台積電及鴻海 主動式ETF獲青睞",
-    "url": "https://news.cnyes.com/news/id/6671701",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:24"
    }
   ],
   "2454": [
@@ -144,6 +162,12 @@
    }
   ],
   "2317": [
+   {
+    "title": "鴻海：部分資訊系統遭受攻擊 已完相關資安漏洞修補",
+    "url": "https://news.cnyes.com/news/id/6678395",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 19:21"
+   },
    {
     "title": "鴻海將在休斯頓率先生產輝達AI機房模組2027年初推出、現場最快14天部署",
     "url": "https://news.cnyes.com/news/id/6677473",
@@ -191,24 +215,6 @@
     "url": "https://news.cnyes.com/news/id/6672936",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-26 16:43"
-   },
-   {
-    "title": "〈台股盤前要聞〉匯市爆63.62億美元創第三大、鴻海印度子公司遭控欠款",
-    "url": "https://news.cnyes.com/news/id/6671817",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 05:10"
-   },
-   {
-    "title": "印度子公司傳欠款遭供應商聲請破產 鴻海：雙方履約情形存在歧見",
-    "url": "https://news.cnyes.com/news/id/6671719",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 18:25"
-   },
-   {
-    "title": "外資提款1236億元持續倒貨0050、台積電及鴻海 主動式ETF獲青睞",
-    "url": "https://news.cnyes.com/news/id/6671701",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:24"
    }
   ],
   "2382": [],
@@ -243,13 +249,43 @@
   "2412": [],
   "2881": [
    {
-    "title": "金融業獲獎數居冠！富邦金控暨子公司勇奪GCSA、TCSA共29座永續大獎",
-    "url": "https://news.cnyes.com/news/id/6671687",
+    "title": "〈台股盤前要聞〉富邦金前三季獲利1272億元股利政策不變、00878換股三進二出",
+    "url": "https://news.cnyes.com/news/id/6677477",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 16:40"
+    "published_tw": "2026-12-03 05:10"
+   },
+   {
+    "title": "〈富邦金法說〉AI重點筆記 2026/12/02",
+    "url": "https://news.cnyes.com/news/id/6678456",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 20:27"
+   },
+   {
+    "title": "〈富邦金法說〉北富銀前9月獲利創新高 Q4採IRB法估釋逾千億空間",
+    "url": "https://news.cnyes.com/news/id/6678408",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 19:59"
+   },
+   {
+    "title": "〈富邦金法說〉台股投報率飆53%！富邦人壽：AI中長期審慎樂觀 動態調整股債",
+    "url": "https://news.cnyes.com/news/id/6678394",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 19:18"
+   },
+   {
+    "title": "〈富邦金法說〉總資產突破14兆元大關 韓蔚廷：股利政策不變 配發率4至5成",
+    "url": "https://news.cnyes.com/news/id/6678348",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 18:49"
    }
   ],
   "2882": [
+   {
+    "title": "六大金控推動淨零 國泰金接棒永續金融先行者聯盟主席 明年聚焦中小企轉型",
+    "url": "https://news.cnyes.com/news/id/6678216",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 16:39"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
     "url": "https://news.cnyes.com/news/id/6675363",
@@ -291,21 +327,15 @@
     "url": "https://news.cnyes.com/news/id/6673788",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-27 16:16"
-   },
-   {
-    "title": "國泰金獲台灣企業永續獎14項肯定 將永續融入核心職能",
-    "url": "https://news.cnyes.com/news/id/6671731",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 19:18"
-   },
-   {
-    "title": "國泰金控攜手KidZania打造「國泰健康園區」 化身小小健康探索家沉浸式職業體驗",
-    "url": "https://news.cnyes.com/news/id/6671703",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:37"
    }
   ],
   "2891": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：中信金(2891-TW)目標價調升至76.55元，幅度約3.45%",
+    "url": "https://news.cnyes.com/news/id/6677709",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 08:10"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：中信金(2891-TW)EPS預估上修至4.24元，預估目標價為75.5元",
     "url": "https://news.cnyes.com/news/id/6676442",
@@ -359,6 +389,12 @@
    }
   ],
   "2892": [
+   {
+    "title": "〈ETF成分股調整〉00878歲末換股三進二出 納入永豐金、第一金、群聯",
+    "url": "https://news.cnyes.com/news/id/6677892",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 10:13"
+   },
    {
     "title": "〈第一金法說〉AI重點筆記2026/11/27",
     "url": "https://news.cnyes.com/news/id/6674426",
@@ -462,12 +498,6 @@
     "url": "https://news.cnyes.com/news/id/6672071",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-26 12:22"
-   },
-   {
-    "title": "鉅亨速報 - Factset 最新調查：統一超(2912-TW)目標價調降至255元，幅度約6.08%",
-    "url": "https://news.cnyes.com/news/id/6671621",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 12:10"
    }
   ],
   "1303": [
@@ -506,12 +536,6 @@
     "url": "https://news.cnyes.com/news/id/6673237",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-26 20:55"
-   },
-   {
-    "title": "中傑-KY仍在印尼及印度擴產 估明年東南亞加上印度產能占比過半",
-    "url": "https://news.cnyes.com/news/id/6671699",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:22"
    }
   ],
   "2002": [
@@ -557,46 +581,39 @@
   ],
   "2357": [
    {
-    "title": "華碩Maestro拓展 Physical AI應用場域 2026台灣醫療展亮相",
-    "url": "https://news.cnyes.com/news/id/6671659",
+    "title": "華碩商用電腦市佔逼近五成穩坐台灣龍頭 一站式處理遠端修復、過保維修等企業IT難題",
+    "url": "https://news.cnyes.com/news/id/6678146",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 14:34"
+    "published_tw": "2026-12-02 15:20"
+   },
+   {
+    "title": "華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元",
+    "url": "https://news.cnyes.com/news/id/6677933",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 10:45"
    }
   ],
   "2379": [],
   "2383": [],
-  "2395": [
-   {
-    "title": "研華參展SPS 2026聚焦工業AI與軟體定義自動化 展示三大策略布局",
-    "url": "https://news.cnyes.com/news/id/6671636",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 13:45"
-   }
-  ],
+  "2395": [],
   "2603": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至47.67元，預估目標價為278元",
+    "url": "https://news.cnyes.com/news/id/6678025",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 12:10"
+   },
+   {
+    "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至46.74元，預估目標價為271.5元",
+    "url": "https://news.cnyes.com/news/id/6677711",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 08:10"
+   },
    {
     "title": "長榮航開印度德里直飛航線 串連台印產業新機遇",
     "url": "https://news.cnyes.com/news/id/6677102",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-01 17:33"
-   },
-   {
-    "title": "李長榮展現綠色轉型影響力 藉AI取得資源循環與水資源管理突破性",
-    "url": "https://news.cnyes.com/news/id/6671726",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 18:54"
-   },
-   {
-    "title": "長榮航看好 明年Q1客貨運收益均處高檔",
-    "url": "https://news.cnyes.com/news/id/6671702",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:40"
-   },
-   {
-    "title": "AI需求真的放緩？長榮航估明年空運維持高貨量",
-    "url": "https://news.cnyes.com/news/id/6671696",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:13"
    }
   ],
   "3008": [],
@@ -608,16 +625,16 @@
   "6669": [],
   "0050": [
    {
+    "title": "買滿0050、00878、00919還是慘綠？超馬芭樂揭「假分散」真相！2026慢牛震盪期，這檔「抗震＋10%高息」才是真避險！",
+    "url": "https://news.cnyes.com/news/id/6678450",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-02 20:00"
+   },
+   {
     "title": "006208也要分割了？一張24萬有望大降，和0050之後到底怎麼選？",
     "url": "https://news.cnyes.com/news/id/6676869",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-01 13:49"
-   },
-   {
-    "title": "外資提款1236億元持續倒貨0050、台積電及鴻海 主動式ETF獲青睞",
-    "url": "https://news.cnyes.com/news/id/6671701",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-25 17:24"
    }
   ]
  },

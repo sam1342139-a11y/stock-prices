@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01 22:53:34",
+ "generated_at_utc": "2026-12-01 23:58:32",
  "problems": [],
  "sources": [
   {
@@ -25,89 +25,169 @@
  ],
  "window_tw": [
   "2026-12-01 06:00",
-  "2026-12-02 06:53"
+  "2026-12-02 07:58"
  ],
- "count": 241,
- "count_with_tickers": 60,
- "movers_rule": "26 檔在 2026-11-30 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 246,
+ "count_with_tickers": 61,
+ "movers_rule": "26 檔在 2026-12-01 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
    "ticker": "BE",
-   "date": "2026-11-30",
-   "prev_close": 163.02,
-   "close": 192.42,
-   "change_pct": 18.03
-  },
-  {
-   "ticker": "CRWD",
-   "date": "2026-11-30",
-   "prev_close": 217.2,
-   "close": 235.24,
-   "change_pct": 8.31
+   "date": "2026-12-01",
+   "prev_close": 192.42,
+   "close": 227.22,
+   "change_pct": 18.09
   },
   {
    "ticker": "SOXL",
-   "date": "2026-11-30",
-   "prev_close": 36.57,
-   "close": 39.6,
-   "change_pct": 8.29
-  },
-  {
-   "ticker": "ENTG",
-   "date": "2026-11-30",
-   "prev_close": 135.99,
-   "close": 146.33,
-   "change_pct": 7.6
-  },
-  {
-   "ticker": "GOOG",
-   "date": "2026-11-30",
-   "prev_close": 272.44,
-   "close": 291.78,
-   "change_pct": 7.1
-  },
-  {
-   "ticker": "LITE",
-   "date": "2026-11-30",
-   "prev_close": 514.63,
-   "close": 550.74,
-   "change_pct": 7.02
-  },
-  {
-   "ticker": "MU",
-   "date": "2026-11-30",
-   "prev_close": 646.95,
-   "close": 690.46,
-   "change_pct": 6.73
+   "date": "2026-12-01",
+   "prev_close": 39.6,
+   "close": 45.67,
+   "change_pct": 15.33
   },
   {
    "ticker": "NBIS",
-   "date": "2026-11-30",
-   "prev_close": 89.46,
-   "close": 95.33,
-   "change_pct": 6.56
+   "date": "2026-12-01",
+   "prev_close": 95.33,
+   "close": 103.64,
+   "change_pct": 8.72
+  },
+  {
+   "ticker": "AMD",
+   "date": "2026-12-01",
+   "prev_close": 427.78,
+   "close": 463.7,
+   "change_pct": 8.4
   },
   {
    "ticker": "ASX",
-   "date": "2026-11-30",
-   "prev_close": 31.34,
-   "close": 33.27,
-   "change_pct": 6.16
+   "date": "2026-12-01",
+   "prev_close": 33.27,
+   "close": 35.33,
+   "change_pct": 6.19
   },
   {
-   "ticker": "SNDK",
-   "date": "2026-11-30",
-   "prev_close": 84.97,
-   "close": 89.83,
-   "change_pct": 5.72
+   "ticker": "ENTG",
+   "date": "2026-12-01",
+   "prev_close": 146.33,
+   "close": 155.19,
+   "change_pct": 6.05
+  },
+  {
+   "ticker": "MU",
+   "date": "2026-12-01",
+   "prev_close": 690.46,
+   "close": 731.58,
+   "change_pct": 5.96
+  },
+  {
+   "ticker": "INTC",
+   "date": "2026-12-01",
+   "prev_close": 59.2,
+   "close": 62.54,
+   "change_pct": 5.64
+  },
+  {
+   "ticker": "AVGO",
+   "date": "2026-12-01",
+   "prev_close": 324.3,
+   "close": 341.86,
+   "change_pct": 5.41
+  },
+  {
+   "ticker": "LITE",
+   "date": "2026-12-01",
+   "prev_close": 550.74,
+   "close": 580.35,
+   "change_pct": 5.38
+  },
+  {
+   "ticker": "SOXX",
+   "date": "2026-12-01",
+   "prev_close": 137.91,
+   "close": 144.86,
+   "change_pct": 5.04
   }
  ],
  "items": [
   {
-   "title": "BAAJA permitting bill speeds toward Trump's desk after crucial House vote",
+   "title": "營收速報 - 2026年12月2日台股中小型公司11月營收一覽（新增15家）",
+   "url": "https://news.cnyes.com/news/id/6677691",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-02 07:55"
+  },
+  {
+   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+   "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-02 07:49"
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-02 07:45"
+  },
+  {
+   "title": "明年1月美股將可以週末交易了！Robinhood推7×24交易、每周7天都能買賣",
+   "url": "https://news.cnyes.com/news/id/6676479",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-02 07:40"
+  },
+  {
+   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+   "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-02 07:37"
+  },
+  {
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-02 07:33"
+  },
+  {
+   "title": "「股神」巴菲特逝世 享耆壽96歲 波克夏60年年化報酬近20%留下投資傳奇",
+   "url": "https://news.cnyes.com/news/id/6677677",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-02 07:29"
+  },
+  {
+   "title": "輝達財務長背書 新雲端業者CoreWeave漲超6%、Nebius飆逾8%",
+   "url": "https://news.cnyes.com/news/id/6677643",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-02 07:20",
+   "tickers": [
+    "NBIS",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "避險基金回歸美股？高盛：近一個月來首度買超",
+   "url": "https://news.cnyes.com/news/id/6676481",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-02 07:10"
+  },
+  {
+   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
    "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
    "source": "CNBC Top News",
-   "published_tw": "2026-12-02 06:39"
+   "published_tw": "2026-12-02 07:04"
+  },
+  {
+   "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+   "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-02 06:55"
+  },
+  {
+   "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+   "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-02 06:40",
+   "tickers": [
+    "MSFT"
+   ]
   },
   {
    "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
@@ -150,10 +230,10 @@
    "published_tw": "2026-12-02 06:18"
   },
   {
-   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-   "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-02 06:14"
+   "title": "科技類股反彈回升　美國股市收高",
+   "url": "https://www.cna.com.tw/news/afe/202612020012.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-02 06:12"
   },
   {
    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
@@ -254,27 +334,6 @@
    "url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
    "source": "中央社 財經",
    "published_tw": "2026-12-02 05:26"
-  },
-  {
-   "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-   "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-02 05:20",
-   "tickers": [
-    "AMZN"
-   ]
-  },
-  {
-   "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-   "url": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-02 05:18"
-  },
-  {
-   "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
-   "url": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-02 05:13"
   },
   {
    "title": "〈台股盤前要聞〉11月PMI下滑至58.6%、TISA租稅優惠修法拚明年上路",
@@ -427,12 +486,6 @@
    "published_tw": "2026-12-02 01:13"
   },
   {
-   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-02 01:09"
-  },
-  {
    "title": "Job openings rose in October to highest level in more than two years",
    "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
    "source": "CNBC Top News",
@@ -574,12 +627,6 @@
    "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
    "source": "CNBC Top News",
    "published_tw": "2026-12-01 22:14"
-  },
-  {
-   "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
-   "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-01 22:10"
   },
   {
    "title": "出口管制引發算力拋售？輝達GPU租金暴跌40%",
@@ -813,12 +860,6 @@
     "NVDA",
     "TSM"
    ]
-  },
-  {
-   "title": "11月六都買賣移轉月減8.8%　房仲：央行年底決策牽動後市",
-   "url": "https://www.cna.com.tw/news/afe/202612010314.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-01 19:52"
   },
   {
    "title": "營收速報  - 德律(3030)11月營收10.71億元年增率高達31.78％",

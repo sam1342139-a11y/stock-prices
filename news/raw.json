@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-02 23:00:37",
+ "generated_at_utc": "2026-12-03 00:13:56",
  "problems": [],
  "sources": [
   {
@@ -25,102 +25,164 @@
  ],
  "window_tw": [
   "2026-12-02 06:00",
-  "2026-12-03 07:00"
+  "2026-12-03 08:13"
  ],
- "count": 278,
- "count_with_tickers": 69,
- "movers_rule": "26 檔在 2026-12-01 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 291,
+ "count_with_tickers": 74,
+ "movers_rule": "26 檔在 2026-12-02 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
-   "ticker": "BE",
-   "date": "2026-12-01",
-   "prev_close": 192.42,
-   "close": 227.22,
-   "change_pct": 18.09
-  },
-  {
    "ticker": "SOXL",
-   "date": "2026-12-01",
-   "prev_close": 39.6,
-   "close": 45.67,
-   "change_pct": 15.33
-  },
-  {
-   "ticker": "NBIS",
-   "date": "2026-12-01",
-   "prev_close": 95.33,
-   "close": 103.64,
-   "change_pct": 8.72
-  },
-  {
-   "ticker": "AMD",
-   "date": "2026-12-01",
-   "prev_close": 427.78,
-   "close": 463.7,
-   "change_pct": 8.4
-  },
-  {
-   "ticker": "ASX",
-   "date": "2026-12-01",
-   "prev_close": 33.27,
-   "close": 35.33,
-   "change_pct": 6.19
-  },
-  {
-   "ticker": "ENTG",
-   "date": "2026-12-01",
-   "prev_close": 146.33,
-   "close": 155.19,
-   "change_pct": 6.05
-  },
-  {
-   "ticker": "MU",
-   "date": "2026-12-01",
-   "prev_close": 690.46,
-   "close": 731.58,
-   "change_pct": 5.96
-  },
-  {
-   "ticker": "INTC",
-   "date": "2026-12-01",
-   "prev_close": 59.2,
-   "close": 62.54,
-   "change_pct": 5.64
-  },
-  {
-   "ticker": "AVGO",
-   "date": "2026-12-01",
-   "prev_close": 324.3,
-   "close": 341.86,
-   "change_pct": 5.41
-  },
-  {
-   "ticker": "LITE",
-   "date": "2026-12-01",
-   "prev_close": 550.74,
-   "close": 580.35,
-   "change_pct": 5.38
-  },
-  {
-   "ticker": "SOXX",
-   "date": "2026-12-01",
-   "prev_close": 137.91,
-   "close": 144.86,
-   "change_pct": 5.04
+   "date": "2026-12-02",
+   "prev_close": 45.67,
+   "close": 42.1,
+   "change_pct": -7.82
   }
  ],
  "items": [
+  {
+   "title": "鉅亨速報 - Factset 最新調查：富邦金(2881-TW)EPS預估下修至10.18元，預估目標價為155.3元",
+   "url": "https://news.cnyes.com/news/id/6678857",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-03 08:11"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：聚陽(1477-TW)目標價調升至260元，幅度約4%",
+   "url": "https://news.cnyes.com/news/id/6678855",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-03 08:11"
+  },
+  {
+   "title": "巴菲特一生9大關鍵數字！11歲首買股票只花114.75美元 打造1.22兆美元波克夏帝國",
+   "url": "https://news.cnyes.com/news/id/6677663",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 08:10"
+  },
+  {
+   "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-03 08:08",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+   "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-03 08:06"
+  },
+  {
+   "title": "誰在說謊？輝達法務長與黃仁勳證詞相互矛盾",
+   "url": "https://news.cnyes.com/news/id/6678823",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 08:05",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Snowflake產品營收增45%、上修全年財測未認列合約金額增幅放緩",
+   "url": "https://news.cnyes.com/news/id/6678829",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 08:00"
+  },
+  {
+   "title": "美股重點新聞摘要2026年12月3日",
+   "url": "https://news.cnyes.com/news/id/6678185",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 08:00"
+  },
+  {
+   "title": "營收速報 - 2026年12月3日台股中小型公司11月營收一覽（新增56家）",
+   "url": "https://news.cnyes.com/news/id/6678825",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-03 07:55"
+  },
+  {
+   "title": "營收速報 - 2026年12月3日台股大型公司11月營收一覽（新增2家）",
+   "url": "https://news.cnyes.com/news/id/6678824",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-03 07:55"
+  },
+  {
+   "title": "輝達「改帳」藏可疑晶片交易？美參議員聽證前夕追問黃仁勳",
+   "url": "https://news.cnyes.com/news/id/6678786",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 07:52",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "重返GTC妙語如珠　黃仁勳自嘲「兩週沒見到輝達」引爆笑聲",
+   "url": "https://www.cna.com.tw/news/aopl/202612030018.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-03 07:41",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "美光DRAM市占率遭SK海力士拉開！營收差距擴大6倍、產能不足成隱憂",
+   "url": "https://news.cnyes.com/news/id/6677688",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 07:40",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+   "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-03 07:34"
+  },
+  {
+   "title": "埃克森重返委內瑞拉跨出關鍵一步！實地檢查俄羅斯持股油田 40%股權成難題",
+   "url": "https://news.cnyes.com/news/id/6678789",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 07:30"
+  },
+  {
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-03 07:16"
+  },
+  {
+   "title": "〈財報〉雲端軟體巨頭Salesforce營收獲利雙優 但Q4財測遜 盤後暴跌約10%",
+   "url": "https://news.cnyes.com/news/id/6678804",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 07:10"
+  },
+  {
+   "title": "OpenAI加速擺脫依賴輝達？傳洽軟銀旗下SB Energy部署300MW自研AI晶片",
+   "url": "https://news.cnyes.com/news/id/6678219",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-03 07:10",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-03 07:09"
+  },
+  {
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-03 07:03"
+  },
   {
    "title": "〈紐約匯市〉美元連五升 日元一度貶破161干預警報再度響起",
    "url": "https://news.cnyes.com/news/id/6678184",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-03 06:56"
-  },
-  {
-   "title": "Lutnick signals he’s OK with public Senate hearing: ‘I have nothing to hide’",
-   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-03 06:48"
   },
   {
    "title": "輝達跌3%！黃仁勳近12小時閉門作證未解疑慮 將赴參院公開作證",
@@ -139,12 +201,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-03 06:44"
   },
   {
    "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
@@ -351,12 +407,6 @@
    ]
   },
   {
-   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-03 04:27"
-  },
-  {
    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
    "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
    "source": "CNBC Top News",
@@ -408,15 +458,6 @@
    "published_tw": "2026-12-03 03:25",
    "tickers": [
     "GOOG"
-   ]
-  },
-  {
-   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-03 03:07",
-   "tickers": [
-    "AMZN"
    ]
   },
   {
@@ -874,12 +915,6 @@
    "published_tw": "2026-12-02 20:00"
   },
   {
-   "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-   "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-02 20:00"
-  },
-  {
    "title": "〈富邦金法說〉北富銀前9月獲利創新高 Q4採IRB法估釋逾千億空間",
    "url": "https://news.cnyes.com/news/id/6678408",
    "source": "鉅亨網 台股",
@@ -974,12 +1009,6 @@
    "url": "https://www.cna.com.tw/news/afe/202612020294.aspx",
    "source": "中央社 財經",
    "published_tw": "2026-12-02 19:10"
-  },
-  {
-   "title": "綠電需求增溫　TOWIA：離岸風電逐步轉向企業購售電契約",
-   "url": "https://www.cna.com.tw/news/afe/202612020287.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-02 18:53"
   },
   {
    "title": "營收速報  - 信邦(3023)11月營收34.52億元年增率高達35.34％",
@@ -1950,12 +1979,6 @@
    "url": "https://news.cnyes.com/news/id/6676481",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-02 07:10"
-  },
-  {
-   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-02 07:04"
   },
   {
    "title": "晶片股12月開局創近30年最佳！輝達、博通領軍整體市值暴增5000億美元",

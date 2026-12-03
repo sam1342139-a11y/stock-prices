@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-03 00:13:56",
+ "generated_at_utc": "2026-12-03 22:54:07",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,18 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "Ayar Labs攜手聯發科 於台積電COUPE平台完成多款光學引擎設計定案",
+    "url": "https://news.cnyes.com/news/id/6679016",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 10:50"
+   },
+   {
+    "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
+    "url": "https://news.cnyes.com/news/id/6678935",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 09:35"
+   },
    {
     "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進台積電",
     "url": "https://news.cnyes.com/news/id/6678321",
@@ -121,33 +133,21 @@
     "url": "https://news.cnyes.com/news/id/6673430",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-27 08:00"
-   },
-   {
-    "title": "台股收盤／加權指數大漲956點收復3萬9台積電逆勢收黑",
-    "url": "https://news.cnyes.com/news/id/6673048",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 18:01"
-   },
-   {
-    "title": "台股重登39K  外資期貨、現貨仍齊作空並再自台積電提款近390億元",
-    "url": "https://news.cnyes.com/news/id/6672995",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 17:28"
-   },
-   {
-    "title": "〈台股盤後〉電子族群強勢反彈帶動收漲近千點 護盤指標股台積電收小跌",
-    "url": "https://news.cnyes.com/news/id/6672829",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 14:09"
-   },
-   {
-    "title": "〈台股開盤〉大盤由電子權值股帶動強勢反彈逾千點 台積電仍是多空指標",
-    "url": "https://news.cnyes.com/news/id/6672000",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 09:32"
    }
   ],
   "2454": [
+   {
+    "title": "Ayar Labs攜手聯發科 於台積電COUPE平台完成多款光學引擎設計定案",
+    "url": "https://news.cnyes.com/news/id/6679016",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 10:50"
+   },
+   {
+    "title": "愛立信攜手聯發科技、T-Mobile 完成全球首例跨供應商Pre-6G聯合實地測試",
+    "url": "https://news.cnyes.com/news/id/6679013",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 10:42"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：聯發科(2454-TW)EPS預估上修至73.43元，預估目標價為6000元",
     "url": "https://news.cnyes.com/news/id/6676443",
@@ -162,6 +162,18 @@
    }
   ],
   "2317": [
+   {
+    "title": "鴻海研究院攜手美伊利諾大學香檳分校 合作前瞻技術研究與人才佈局",
+    "url": "https://news.cnyes.com/news/id/6679440",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 18:06"
+   },
+   {
+    "title": "〈醫療科技展〉鴻海姜志雄：台灣智慧醫療不只卡位更要做莊 2-3年完成多模態醫學模型取證",
+    "url": "https://news.cnyes.com/news/id/6679397",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 17:37"
+   },
    {
     "title": "鴻海：部分資訊系統遭受攻擊 已完相關資安漏洞修補",
     "url": "https://news.cnyes.com/news/id/6678395",
@@ -209,12 +221,6 @@
     "url": "https://news.cnyes.com/news/id/6673864",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-27 17:00"
-   },
-   {
-    "title": "鴻海攜北榮打造智慧醫療新場域 AI化療自動化系統亮相",
-    "url": "https://news.cnyes.com/news/id/6672936",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 16:43"
    }
   ],
   "2382": [],
@@ -248,6 +254,12 @@
   ],
   "2412": [],
   "2881": [
+   {
+    "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定",
+    "url": "https://news.cnyes.com/news/id/6679040",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 10:52"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：富邦金(2881-TW)EPS預估下修至10.18元，預估目標價為155.3元",
     "url": "https://news.cnyes.com/news/id/6678857",
@@ -286,6 +298,12 @@
    }
   ],
   "2882": [
+   {
+    "title": "國泰金奪CDP「3A」最高評級 躋身全球前39家永續標竿",
+    "url": "https://news.cnyes.com/news/id/6679472",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 18:38"
+   },
    {
     "title": "六大金控推動淨零 國泰金接棒永續金融先行者聯盟主席 明年聚焦中小企轉型",
     "url": "https://news.cnyes.com/news/id/6678216",
@@ -440,22 +458,10 @@
   ],
   "2880": [
    {
-    "title": "〈台股盤前要聞〉富邦006208分割投票開跑、華南金前10月獲利284億元超過去年",
-    "url": "https://news.cnyes.com/news/id/6673295",
+    "title": "華南金碳管理發威奪CDP最高A級 綠色金融引領2050淨零轉型",
+    "url": "https://news.cnyes.com/news/id/6679641",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-11-27 04:10"
-   },
-   {
-    "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升",
-    "url": "https://news.cnyes.com/news/id/6673210",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 20:21"
-   },
-   {
-    "title": "〈華南金法說〉存股族看過來！總座承諾明年股利有望贏今年 7成配發率以現金為主",
-    "url": "https://news.cnyes.com/news/id/6673137",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 19:50"
+    "published_tw": "2026-12-03 20:19"
    }
   ],
   "2885": [
@@ -488,25 +494,55 @@
   ],
   "1216": [
    {
-    "title": "主動統一台股增長ETF爆1.03億元違約交割",
-    "url": "https://www.cna.com.tw/news/afe/202611260276.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-11-26 19:47"
-   },
-   {
-    "title": "統一實：明年鐵製品營運看美反傾銷終判　DR材拚今年底商轉",
-    "url": "https://www.cna.com.tw/news/afe/202611260267.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-11-26 19:07"
-   },
-   {
-    "title": "統一超連10年拿TCSA大獎 立超商產業標竿",
-    "url": "https://news.cnyes.com/news/id/6672071",
+    "title": "〈券商投資展望〉統一投顧指台廠「堆積庫存確實不低」 看明年市場走「緩」",
+    "url": "https://news.cnyes.com/news/id/6679260",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 12:22"
+    "published_tw": "2026-12-03 15:29"
+   },
+   {
+    "title": "〈券商投資展望〉統一證罕釋保守態度 不排除明年台股「站不上」5萬點",
+    "url": "https://news.cnyes.com/news/id/6679246",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 14:56"
    }
   ],
   "1303": [
+   {
+    "title": "〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高",
+    "url": "https://news.cnyes.com/news/id/6679783",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-04 05:10"
+   },
+   {
+    "title": "玻纖布漲價效應持續發酵 主力連7買推升南亞股價漲8%收復季線",
+    "url": "https://news.cnyes.com/news/id/6679621",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 20:16"
+   },
+   {
+    "title": "營收速報  - 南亞科(2408)11月營收473.28億元年增率高達365.43％",
+    "url": "https://news.cnyes.com/news/id/6679522",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 18:50"
+   },
+   {
+    "title": "南亞科11月473.28億元續創單月高 屏東3D晶圓封裝廠動土",
+    "url": "https://news.cnyes.com/news/id/6679374",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 17:18"
+   },
+   {
+    "title": "華碩攜手北榮打造臨床代理式AI平台 智慧醫療落地逾百家院所、進軍東南亞",
+    "url": "https://news.cnyes.com/news/id/6674122",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 14:50"
+   },
+   {
+    "title": "〈醫療科技展〉南亞進軍醫療科技展 推動「醫材在地化、產品高值化」轉型新實力",
+    "url": "https://news.cnyes.com/news/id/6679079",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 11:54"
+   },
    {
     "title": "台塑化：因應業務需求斥資8.03億元 向南亞採購電力生產設備",
     "url": "https://news.cnyes.com/news/id/6677313",
@@ -536,12 +572,6 @@
     "url": "https://news.cnyes.com/news/id/6674923",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-29 21:58"
-   },
-   {
-    "title": "外資連4賣仍大漲7%  南亞受惠高階AI材料攀升、法人持續調高目標價",
-    "url": "https://news.cnyes.com/news/id/6673237",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-26 20:55"
    }
   ],
   "2002": [
@@ -587,6 +617,12 @@
   ],
   "2357": [
    {
+    "title": "華碩攜手北榮打造臨床代理式AI平台 智慧醫療落地逾百家院所、進軍東南亞",
+    "url": "https://news.cnyes.com/news/id/6674122",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 14:50"
+   },
+   {
     "title": "華碩商用電腦市佔逼近五成穩坐台灣龍頭 一站式處理遠端修復、過保維修等企業IT難題",
     "url": "https://news.cnyes.com/news/id/6678146",
     "source": "鉅亨網 台股",
@@ -625,7 +661,14 @@
   "3008": [],
   "3017": [],
   "3034": [],
-  "3231": [],
+  "3231": [
+   {
+    "title": "〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局 拓展智慧醫療版圖",
+    "url": "https://news.cnyes.com/news/id/6679403",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-03 17:47"
+   }
+  ],
   "3661": [],
   "3711": [],
   "6669": [],

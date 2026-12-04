@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04 22:03:49",
+ "generated_at_utc": "2026-12-04 23:13:44",
  "problems": [],
  "sources": [
   {
@@ -25,75 +25,245 @@
  ],
  "window_tw": [
   "2026-12-04 06:00",
-  "2026-12-05 06:03"
+  "2026-12-05 07:13"
  ],
- "count": 248,
- "count_with_tickers": 42,
- "movers_rule": "26 檔在 2026-12-03 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 255,
+ "count_with_tickers": 47,
+ "movers_rule": "26 檔在 2026-12-04 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
-   "ticker": "CRWD",
-   "date": "2026-12-03",
-   "prev_close": 239.25,
-   "close": 271.62,
-   "change_pct": 13.53
-  },
-  {
    "ticker": "SOXL",
-   "date": "2026-12-03",
-   "prev_close": 42.1,
-   "close": 47.62,
-   "change_pct": 13.11
-  },
-  {
-   "ticker": "SNDK",
-   "date": "2026-12-03",
-   "prev_close": 90.07,
-   "close": 101.12,
-   "change_pct": 12.27
+   "date": "2026-12-04",
+   "prev_close": 47.62,
+   "close": 38.19,
+   "change_pct": -19.8
   },
   {
    "ticker": "NBIS",
-   "date": "2026-12-03",
-   "prev_close": 102.32,
-   "close": 114.85,
-   "change_pct": 12.25
+   "date": "2026-12-04",
+   "prev_close": 114.85,
+   "close": 101.72,
+   "change_pct": -11.43
   },
   {
-   "ticker": "ENTG",
-   "date": "2026-12-03",
-   "prev_close": 153.67,
-   "close": 170.78,
-   "change_pct": 11.13
+   "ticker": "ARM",
+   "date": "2026-12-04",
+   "prev_close": 179.63,
+   "close": 161.29,
+   "change_pct": -10.21
   },
   {
    "ticker": "AMD",
-   "date": "2026-12-03",
-   "prev_close": 457.75,
-   "close": 490.43,
-   "change_pct": 7.14
+   "date": "2026-12-04",
+   "prev_close": 490.43,
+   "close": 450.63,
+   "change_pct": -8.12
   },
   {
-   "ticker": "MU",
-   "date": "2026-12-03",
-   "prev_close": 719.51,
-   "close": 761.1,
-   "change_pct": 5.78
+   "ticker": "NVDA",
+   "date": "2026-12-04",
+   "prev_close": 150.57,
+   "close": 138.63,
+   "change_pct": -7.93
   },
   {
-   "ticker": "ASX",
-   "date": "2026-12-03",
-   "prev_close": 33.96,
-   "close": 35.69,
-   "change_pct": 5.09
+   "ticker": "AVGO",
+   "date": "2026-12-04",
+   "prev_close": 344.08,
+   "close": 316.91,
+   "change_pct": -7.9
+  },
+  {
+   "ticker": "INTC",
+   "date": "2026-12-04",
+   "prev_close": 63.06,
+   "close": 58.47,
+   "change_pct": -7.28
+  },
+  {
+   "ticker": "ENTG",
+   "date": "2026-12-04",
+   "prev_close": 170.78,
+   "close": 159.51,
+   "change_pct": -6.6
+  },
+  {
+   "ticker": "SOXX",
+   "date": "2026-12-04",
+   "prev_close": 147.3,
+   "close": 137.58,
+   "change_pct": -6.6
+  },
+  {
+   "ticker": "AMAT",
+   "date": "2026-12-04",
+   "prev_close": 344.08,
+   "close": 321.4,
+   "change_pct": -6.59
+  },
+  {
+   "ticker": "LITE",
+   "date": "2026-12-04",
+   "prev_close": 612.64,
+   "close": 577.81,
+   "change_pct": -5.69
+  },
+  {
+   "ticker": "KLAC",
+   "date": "2026-12-04",
+   "prev_close": 154.29,
+   "close": 145.67,
+   "change_pct": -5.59
+  },
+  {
+   "ticker": "BE",
+   "date": "2026-12-04",
+   "prev_close": 227.18,
+   "close": 215.55,
+   "change_pct": -5.12
   }
  ],
  "items": [
   {
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 07:08",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+   "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 07:07"
+  },
+  {
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-05 07:04",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 07:01"
+  },
+  {
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 07:00"
+  },
+  {
+   "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+   "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-05 06:52"
+  },
+  {
+   "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+   "url": "https://news.cnyes.com/news/id/6681280",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:50",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
+   "url": "https://news.cnyes.com/news/id/6681260",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:50"
+  },
+  {
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-05 06:49"
+  },
+  {
+   "title": "台積電美廠擴建動土典禮  科技巨頭同台向魏哲家爭取產能",
+   "url": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-05 06:45",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點",
+   "url": "https://news.cnyes.com/news/id/6681285",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:30",
+   "tickers": [
+    "NVDA",
+    "SOXX"
+   ]
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 06:30"
+  },
+  {
+   "title": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
+   "url": "https://news.cnyes.com/news/id/6681281",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:29"
+  },
+  {
+   "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
+   "url": "https://news.cnyes.com/news/id/6681263",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:22",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "DeepSeek搭配華為晶片 伯恩斯坦：輝達CUDA在中國推論市場優勢鬆動",
+   "url": "https://news.cnyes.com/news/id/6680839",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:17",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-05 06:15"
+  },
+  {
+   "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+   "url": "https://news.cnyes.com/news/id/6681027",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-05 06:14",
+   "tickers": [
+    "NVDA",
+    "SOXX",
+    "TSM"
+   ]
+  },
+  {
+   "title": "科技股領跌美股　比特幣續挫10%",
+   "url": "https://www.cna.com.tw/news/afe/202612050011.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-05 06:03"
+  },
+  {
    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
    "source": "CNBC Top News",
-   "published_tw": "2026-12-05 06:02",
+   "published_tw": "2026-12-05 06:03",
    "tickers": [
     "TSM"
    ]
@@ -103,15 +273,6 @@
    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
    "published_tw": "2026-12-05 06:00"
-  },
-  {
-   "title": "Nvidia says quarterly earnings filing will be delayed",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-05 05:58",
-   "tickers": [
-    "NVDA"
-   ]
   },
   {
    "title": "特斯拉FSD正式登陸中國！馬斯克言出法隨 蔚小理準備好了嗎？",
@@ -127,15 +288,6 @@
    "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
    "published_tw": "2026-12-05 05:45"
-  },
-  {
-   "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 05:44",
-   "tickers": [
-    "NVDA"
-   ]
   },
   {
    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
@@ -186,12 +338,6 @@
    "published_tw": "2026-12-05 05:23"
   },
   {
-   "title": "The winners and losers of November’s job market, in 3 charts",
-   "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 05:21"
-  },
-  {
    "title": "〈紐約匯市〉美非農意外爆冷 美元終止連六升、週線仍連六紅",
    "url": "https://news.cnyes.com/news/id/6681028",
    "source": "鉅亨網 美股",
@@ -202,12 +348,6 @@
    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
    "source": "CNBC Top News",
    "published_tw": "2026-12-05 05:11"
-  },
-  {
-   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 05:07"
   },
   {
    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
@@ -222,6 +362,12 @@
    "published_tw": "2026-12-05 04:59"
   },
   {
+   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-05 04:52"
+  },
+  {
    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
    "source": "CNBC Top News",
@@ -234,6 +380,12 @@
    "published_tw": "2026-12-05 04:44"
   },
   {
+   "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-05 04:25"
+  },
+  {
    "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
    "url": "https://news.cnyes.com/news/id/6681103",
    "source": "鉅亨網 美股",
@@ -241,24 +393,6 @@
    "tickers": [
     "TSM"
    ]
-  },
-  {
-   "title": "AI isn’t coming for your job. It’s creating new ones instead.",
-   "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 04:22"
-  },
-  {
-   "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-   "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 04:16"
-  },
-  {
-   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-05 04:15"
   },
   {
    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
@@ -302,12 +436,6 @@
    "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
    "source": "CNBC Top News",
    "published_tw": "2026-12-05 03:49"
-  },
-  {
-   "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-   "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-05 03:46"
   },
   {
    "title": "Potential government shutdown could derail holiday travel",
@@ -356,12 +484,6 @@
    "url": "https://news.cnyes.com/news/id/6680914",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-05 02:12"
-  },
-  {
-   "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-   "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-05 01:53"
   },
   {
    "title": "歐股互有漲跌　英股指數連4天收紅",
@@ -443,12 +565,6 @@
    "url": "https://www.cna.com.tw/news/aopl/202612040322.aspx",
    "source": "中央社 財經",
    "published_tw": "2026-12-04 23:19"
-  },
-  {
-   "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-04 23:15"
   },
   {
    "title": "德銀預測AI股「2028年5月1日」見頂！2032年前恐回吐一半漲幅",
@@ -676,15 +792,6 @@
    "published_tw": "2026-12-04 20:30"
   },
   {
-   "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-04 20:26",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
    "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
    "url": "https://news.cnyes.com/news/id/6680689",
    "source": "鉅亨網 台股",
@@ -707,18 +814,6 @@
    "url": "https://news.cnyes.com/news/id/6680756",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-04 20:04"
-  },
-  {
-   "title": "外陸資11月淨匯出82.78億美元　創單月新高",
-   "url": "https://www.cna.com.tw/news/afe/202612040274.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-04 20:02"
-  },
-  {
-   "title": "資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估",
-   "url": "https://www.cna.com.tw/news/afe/202612040272.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-04 20:00"
   },
   {
    "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",

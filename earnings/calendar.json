@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04 00:05:22",
+ "generated_at_utc": "2026-12-04 22:06:11",
  "problems": [
   "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
@@ -9,7 +9,6 @@
   "AMZN：70 天內查不到財報或法說會日期（不估算）",
   "CRWD：70 天內查不到財報或法說會日期（不估算）",
   "GOOG：70 天內查不到財報或法說會日期（不估算）",
-  "INTC：70 天內查不到財報或法說會日期（不估算）",
   "KLAC：70 天內查不到財報或法說會日期（不估算）",
   "LITE：70 天內查不到財報或法說會日期（不估算）",
   "NVDA：70 天內查不到財報或法說會日期（不估算）",
@@ -32,7 +31,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-04",
+ "today_tw": "2026-12-05",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
@@ -138,6 +137,19 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$0.24",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-01-28",
+   "date_us": "2027-01-28",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.15",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],
@@ -520,6 +532,19 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$0.24",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-01-28",
+   "date_us": "2027-01-28",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.15",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],

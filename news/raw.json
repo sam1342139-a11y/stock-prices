@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-03 22:54:07",
+ "generated_at_utc": "2026-12-04 00:02:48",
  "problems": [],
  "sources": [
   {
@@ -25,21 +25,157 @@
  ],
  "window_tw": [
   "2026-12-03 06:00",
-  "2026-12-04 06:53"
+  "2026-12-04 08:02"
  ],
- "count": 243,
- "count_with_tickers": 50,
- "movers_rule": "26 檔在 2026-12-02 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 250,
+ "count_with_tickers": 52,
+ "movers_rule": "26 檔在 2026-12-03 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
+   "ticker": "CRWD",
+   "date": "2026-12-03",
+   "prev_close": 239.25,
+   "close": 271.62,
+   "change_pct": 13.53
+  },
+  {
    "ticker": "SOXL",
-   "date": "2026-12-02",
-   "prev_close": 45.67,
-   "close": 42.1,
-   "change_pct": -7.82
+   "date": "2026-12-03",
+   "prev_close": 42.1,
+   "close": 47.62,
+   "change_pct": 13.11
+  },
+  {
+   "ticker": "SNDK",
+   "date": "2026-12-03",
+   "prev_close": 90.07,
+   "close": 101.12,
+   "change_pct": 12.27
+  },
+  {
+   "ticker": "NBIS",
+   "date": "2026-12-03",
+   "prev_close": 102.32,
+   "close": 114.85,
+   "change_pct": 12.25
+  },
+  {
+   "ticker": "ENTG",
+   "date": "2026-12-03",
+   "prev_close": 153.67,
+   "close": 170.78,
+   "change_pct": 11.13
+  },
+  {
+   "ticker": "AMD",
+   "date": "2026-12-03",
+   "prev_close": 457.75,
+   "close": 490.43,
+   "change_pct": 7.14
+  },
+  {
+   "ticker": "MU",
+   "date": "2026-12-03",
+   "prev_close": 719.51,
+   "close": 761.1,
+   "change_pct": 5.78
+  },
+  {
+   "ticker": "ASX",
+   "date": "2026-12-03",
+   "prev_close": 33.96,
+   "close": 35.69,
+   "change_pct": 5.09
   }
  ],
  "items": [
+  {
+   "title": "美股重點新聞摘要2026年12月04日",
+   "url": "https://news.cnyes.com/news/id/6679687",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-04 08:00"
+  },
+  {
+   "title": "OpenAI與SpaceX達成新協議Grok Build續用OpenAI模型，Astra將擴大開放",
+   "url": "https://news.cnyes.com/news/id/6679975",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-04 08:00"
+  },
+  {
+   "title": "營收速報 - 2026年12月4日台股中小型公司11月營收一覽（新增96家）",
+   "url": "https://news.cnyes.com/news/id/6679973",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-04 07:55"
+  },
+  {
+   "title": "營收速報 - 2026年12月4日台股大型公司11月營收一覽（新增6家）",
+   "url": "https://news.cnyes.com/news/id/6679972",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-04 07:55"
+  },
+  {
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-04 07:47"
+  },
+  {
+   "title": "蘋果20週年iPhone傳重返「鈦金屬」！鈦粉訂單大增、3D列印中框受矚目",
+   "url": "https://news.cnyes.com/news/id/6679913",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-04 07:42",
+   "tickers": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "股價重挫逾30%急留才！輝達罕見發放2年期特別股票獎勵 原定明年3月獎金也提前本月發",
+   "url": "https://news.cnyes.com/news/id/6679960",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-04 07:40",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-04 07:23",
+   "tickers": [
+    "TSLA"
+   ]
+  },
+  {
+   "title": "股神巴菲特辭世 留給散戶的最佳建議竟是「別學我」",
+   "url": "https://news.cnyes.com/news/id/6679727",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-04 07:20"
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-04 07:15"
+  },
+  {
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-04 07:12"
+  },
+  {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-04 07:00"
+  },
+  {
+   "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
+   "url": "https://www.cna.com.tw/news/aopl/202612040019.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-04 06:56"
+  },
   {
    "title": "〈紐約匯市〉Fed升息預期支撐美元連六升 比特幣重挫逾12%",
    "url": "https://news.cnyes.com/news/id/6679686",
@@ -222,21 +358,6 @@
    "published_tw": "2026-12-04 05:28"
   },
   {
-   "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
-   "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-04 05:26",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-   "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-04 05:22"
-  },
-  {
    "title": "〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高",
    "url": "https://news.cnyes.com/news/id/6679783",
    "source": "鉅亨網 台股",
@@ -262,24 +383,6 @@
    "tickers": [
     "AMZN"
    ]
-  },
-  {
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-04 04:49"
-  },
-  {
-   "title": "How Warren Buffett’s stock-selection strategy can live forever",
-   "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-04 04:36"
-  },
-  {
-   "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-   "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-04 04:32"
   },
   {
    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
@@ -825,12 +928,6 @@
    "url": "https://news.cnyes.com/news/id/6679545",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-03 19:17"
-  },
-  {
-   "title": "美科技巨頭聯手示警量子安全風險　加密貨幣價格重挫",
-   "url": "https://www.cna.com.tw/news/aopl/202612030277.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-03 19:15"
   },
   {
    "title": "〈醫療科技展〉醫療科技展登場 蕭美琴：打造智慧醫療與生醫業護體神山",
@@ -1550,7 +1647,7 @@
    "published_tw": "2026-12-03 08:00"
   },
   {
-   "title": "美股重點新聞摘要2026年12月3日",
+   "title": "美股重點新聞摘要2026年12月03日",
    "url": "https://news.cnyes.com/news/id/6678185",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-03 08:00"

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04 23:13:44",
+ "generated_at_utc": "2026-12-05 21:58:49",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,30 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
+    "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 17:57"
+   },
+   {
+    "title": "台積電美擴廠動土　魏哲家幽默要客戶向在場設備製造商要產能",
+    "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 17:37"
+   },
+   {
+    "title": "台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形",
+    "url": "https://www.cna.com.tw/news/afe/202612050105.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 13:39"
+   },
+   {
+    "title": "川普首訪台積電美國廠　讚美國史上規模最大工業投資案",
+    "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 10:15"
+   },
    {
     "title": "台積電美廠擴建動土典禮  科技巨頭同台向魏哲家爭取產能",
     "url": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
@@ -145,12 +169,6 @@
     "url": "https://news.cnyes.com/news/id/6674827",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-29 15:30"
-   },
-   {
-    "title": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
-    "url": "https://news.cnyes.com/news/id/6674562",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 20:00"
    }
   ],
   "2454": [
@@ -171,15 +189,21 @@
     "url": "https://news.cnyes.com/news/id/6676443",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-01 08:12"
-   },
-   {
-    "title": "Google第10代TPU傳採客製HBM5聯發科被點名為底層晶片設計候選",
-    "url": "https://news.cnyes.com/news/id/6674598",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 23:30"
    }
   ],
   "2317": [
+   {
+    "title": "鴻海前11月營收創高突破10兆　第4季估強勁成長",
+    "url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 16:33"
+   },
+   {
+    "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+    "url": "https://news.cnyes.com/news/id/6681535",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 15:56"
+   },
    {
     "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
     "url": "https://news.cnyes.com/news/id/6680689",
@@ -236,32 +260,13 @@
    }
   ],
   "2382": [],
-  "2303": [
-   {
-    "title": "聯電新加坡矽光子擴產推進亞翔集團承接367.64億元廠務工程及設備",
-    "url": "https://news.cnyes.com/news/id/6674466",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 14:30"
-   }
-  ],
+  "2303": [],
   "2308": [
    {
     "title": "台達電東莞擴產 斥14億元興建廠房",
     "url": "https://news.cnyes.com/news/id/6675993",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-30 20:22"
-   },
-   {
-    "title": "台達電跌破千、萬金股慘遭腰斬！基本面失靈真相曝光？老先覺杜金龍：股價領先4個月，長多只剩這3檔資優生！",
-    "url": "https://news.cnyes.com/news/id/6674568",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 20:30"
-   },
-   {
-    "title": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
-    "url": "https://news.cnyes.com/news/id/6674562",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 20:00"
    }
   ],
   "2412": [],
@@ -339,18 +344,6 @@
     "url": "https://news.cnyes.com/news/id/6675019",
     "source": "鉅亨網 台股",
     "published_tw": "2026-11-30 08:11"
-   },
-   {
-    "title": "〈國泰金法說〉AI重點筆記2026/11/27",
-    "url": "https://news.cnyes.com/news/id/6673135",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 10:38"
-   },
-   {
-    "title": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
-    "url": "https://news.cnyes.com/news/id/6674323",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 08:11"
    }
   ],
   "2891": [
@@ -403,7 +396,14 @@
     "published_tw": "2026-11-30 18:29"
    }
   ],
-  "2886": [],
+  "2886": [
+   {
+    "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
+    "url": "https://news.cnyes.com/news/id/6679589",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 10:00"
+   }
+  ],
   "2884": [
    {
     "title": "資安戒備！玉山金黃男州拋「AI+傳統」縱深防禦 台新銀林淑真籲防範合併假訊息",
@@ -420,22 +420,16 @@
   ],
   "2892": [
    {
+    "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
+    "url": "https://news.cnyes.com/news/id/6679589",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 10:00"
+   },
+   {
     "title": "〈ETF成分股調整〉00878歲末換股三進二出 納入永豐金、第一金、群聯",
     "url": "https://news.cnyes.com/news/id/6677892",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-02 10:13"
-   },
-   {
-    "title": "〈第一金法說〉AI重點筆記2026/11/27",
-    "url": "https://news.cnyes.com/news/id/6674426",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 13:14"
-   },
-   {
-    "title": "鉅亨速報 - Factset 最新調查：第一金(2892-TW)目標價調升至40元，幅度約8.11%",
-    "url": "https://news.cnyes.com/news/id/6674321",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 08:10"
    }
   ],
   "2880": [
@@ -446,14 +440,7 @@
     "published_tw": "2026-12-03 20:19"
    }
   ],
-  "2885": [
-   {
-    "title": "鉅亨速報 - Factset 最新調查：元大金(2885-TW)目標價調降至70元，幅度約5.41%",
-    "url": "https://news.cnyes.com/news/id/6674322",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-11-28 08:10"
-   }
-  ],
+  "2885": [],
   "5880": [
    {
     "title": "〈合庫金法說〉 AI重點筆記 2026/11/30",
@@ -641,10 +628,35 @@
     "published_tw": "2026-12-01 17:33"
    }
   ],
-  "3008": [],
+  "3008": [
+   {
+    "title": "大立光(3008)股價7,460元→4,425元，套牢族還有救嗎？分析師吐真言：很難！想解套必看「這關鍵價位」",
+    "url": "https://news.cnyes.com/news/id/6681641",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 20:00"
+   },
+   {
+    "title": "大立光11月營收49.79億元年月雙減　估12月動能下滑",
+    "url": "https://www.cna.com.tw/news/afe/202612050040.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-05 10:17"
+   },
+   {
+    "title": "大立光11月營收49.79億元呈月減、年減  估本月出貨動能再下滑",
+    "url": "https://news.cnyes.com/news/id/6681347",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 08:10"
+   }
+  ],
   "3017": [],
   "3034": [],
   "3231": [
+   {
+    "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
+    "url": "https://news.cnyes.com/news/id/6681476",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 12:30"
+   },
    {
     "title": "〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局 拓展智慧醫療版圖",
     "url": "https://news.cnyes.com/news/id/6679403",
@@ -656,6 +668,12 @@
   "3711": [],
   "6669": [
    {
+    "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
+    "url": "https://news.cnyes.com/news/id/6681476",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 12:30"
+   },
+   {
     "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
     "url": "https://news.cnyes.com/news/id/6680703",
     "source": "鉅亨網 台股",
@@ -663,6 +681,12 @@
    }
   ],
   "0050": [
+   {
+    "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+    "url": "https://news.cnyes.com/news/id/6680248",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-05 12:10"
+   },
    {
     "title": "0050換股增台塑、刪京元電 0056大舉增持AI股 12/18盤後生效",
     "url": "https://news.cnyes.com/news/id/6680598",

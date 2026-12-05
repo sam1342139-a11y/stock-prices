@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04 23:16:37",
+ "generated_at_utc": "2026-12-05 22:02:17",
  "problems": [],
  "sources": [
   {
@@ -524,11 +524,6 @@
    ],
    "monthly_revenue": [
     {
-     "month": "2025-11",
-     "revenue": 844275843000,
-     "yoy_pct": 25.53
-    },
-    {
      "month": "2025-12",
      "revenue": 862861362000,
      "yoy_pct": 31.77
@@ -582,6 +577,11 @@
      "month": "2026-10",
      "revenue": 1305319612000,
      "yoy_pct": 45.73
+    },
+    {
+     "month": "2026-11",
+     "revenue": 1260797140000,
+     "yoy_pct": 49.33
     }
    ]
   },

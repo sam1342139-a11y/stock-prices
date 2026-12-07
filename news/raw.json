@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-07 02:34:37",
+ "generated_at_utc": "2026-12-07 03:34:40",
  "problems": [],
  "sources": [
   {
@@ -25,7 +25,7 @@
  ],
  "window_tw": [
   "2026-12-04 06:00",
-  "2026-12-07 10:34"
+  "2026-12-07 11:34"
  ],
  "count": 349,
  "count_with_tickers": 78,
@@ -125,16 +125,49 @@
  ],
  "items": [
   {
+   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-07 11:22"
+  },
+  {
+   "title": "安邦生技新藥ABT-301「有效突破血腦屏障」重大發現受國際矚目",
+   "url": "https://news.cnyes.com/news/id/6682544",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-07 11:02"
+  },
+  {
+   "title": "銀彈加碼至1兆或2兆？國安基金修法爆程序戰 藍白喊先開公聽會再說",
+   "url": "https://news.cnyes.com/news/id/6682536",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-07 10:54"
+  },
+  {
+   "title": "外媒點名暫停出貨AI伺服器 法人指美系CSP拉貨正常對台系大廠衝擊有限",
+   "url": "https://news.cnyes.com/news/id/6682535",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-07 10:48"
+  },
+  {
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-07 10:47"
+  },
+  {
+   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-07 10:37",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
    "title": "黃仁勳本週再閉門、換盧特尼克上火線　出口管制權責恐轉交給財務部或國務卿？",
    "url": "https://news.cnyes.com/news/id/6682478",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-07 10:31"
-  },
-  {
-   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-07 10:30"
   },
   {
    "title": "〈焦點股〉藥華藥11月營收31億元連5個月創高 力守紅盤",
@@ -474,12 +507,6 @@
    "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
    "source": "CNBC Top News",
    "published_tw": "2026-12-07 01:21"
-  },
-  {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-07 00:45"
   },
   {
    "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
@@ -1244,15 +1271,6 @@
    "url": "https://news.cnyes.com/news/id/6681260",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-05 06:50"
-  },
-  {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-05 06:49",
-   "tickers": [
-    "NVDA"
-   ]
   },
   {
    "title": "美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點",
@@ -2256,12 +2274,6 @@
    "published_tw": "2026-12-04 11:11"
   },
   {
-   "title": "〈房產〉北市11月買賣移轉棟數年增月減 未來房市變數在利率及匯率壓力",
-   "url": "https://news.cnyes.com/news/id/6680172",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-04 10:53"
-  },
-  {
    "title": "美出口管制餘波 輝達背書也沒用 31億美元AI晶片貸款卡關",
    "url": "https://news.cnyes.com/news/id/6680165",
    "source": "鉅亨網 美股",
@@ -2269,18 +2281,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "title": "〈焦點股〉永豐金領漲近5%重返40元收復月線 近4日累計反彈16%",
-   "url": "https://news.cnyes.com/news/id/6679652",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-04 10:41"
-  },
-  {
-   "title": "〈焦點股〉合勤控AI資安網管平台題材發酵 放量漲逾半根停板站上40元大關",
-   "url": "https://news.cnyes.com/news/id/6674121",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-04 10:32"
   },
   {
    "title": "花旗看好2027年美股！標普500上看8300點 AI仍是主軸、景氣循環股接棒領漲",

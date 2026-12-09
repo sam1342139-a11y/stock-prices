@@ -1,8 +1,6 @@
 {
- "generated_at_utc": "2026-12-09 06:14:03",
- "problems": [
-  "AUD/TWD 抓取失敗：HTTP Error 429: Too Many Requests"
- ],
+ "generated_at_utc": "2026-12-09 07:13:37",
+ "problems": [],
  "sources": [
   {
    "name": "Twelve Data Time Series（日收盤）",
@@ -49,37 +47,37 @@
   "AUD_TWD": {
    "name": "澳幣兌台幣",
    "pair": "AUD/TWD",
-   "latest": 21.716,
-   "date": "2026-12-07",
+   "latest": 21.6908,
+   "date": "2026-12-08",
    "windows": {
     "1y": {
-     "from": "2025-12-07",
-     "percentile": 13.8,
+     "from": "2025-12-08",
+     "percentile": 13.7,
      "high": 23.03,
      "low": 20.6474,
-     "mean": 22.2398,
-     "n": 261
+     "mean": 22.2377,
+     "n": 262
     },
     "3y": {
-     "from": "2023-12-07",
-     "percentile": 67.2,
+     "from": "2023-12-08",
+     "percentile": 66.8,
      "high": 23.03,
      "low": 18.842,
-     "mean": 21.1684,
+     "mean": 21.1696,
      "n": 783
     },
     "5y": {
-     "from": "2021-12-07",
-     "percentile": 80.2,
+     "from": "2021-12-08",
+     "percentile": 79.8,
      "high": 23.03,
      "low": 18.842,
-     "mean": 20.9569,
+     "mean": 20.9584,
      "n": 1305
     }
    },
-   "change_20d_pct": -4.34,
-   "change_60d_pct": -4.26,
-   "summary": "澳幣兌台幣 目前 21.716，在近 3 年第 67 百分位（略高）"
+   "change_20d_pct": -4.33,
+   "change_60d_pct": -4.4,
+   "summary": "澳幣兌台幣 目前 21.6908，在近 3 年第 67 百分位（略高）"
   },
   "JPY100_TWD": {
    "name": "100 日圓兌台幣",

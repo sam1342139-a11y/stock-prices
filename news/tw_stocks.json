@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-09 05:49:32",
+ "generated_at_utc": "2026-12-09 07:00:26",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,12 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台股跌343點收38633點　台積電拉尾盤收2120元",
+    "url": "https://www.cna.com.tw/news/afe/202612090131.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-09 13:42"
+   },
    {
     "title": "特派現場／從70億美元開發案到台式便當　直擊台積電赴美投資效應",
     "url": "https://www.cna.com.tw/news/afe/202612090084.aspx",
@@ -163,12 +169,6 @@
     "url": "https://www.cna.com.tw/news/aopl/202612050006.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-05 04:04"
-   },
-   {
-    "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
-    "url": "https://news.cnyes.com/news/id/6680703",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-04 19:53"
    }
   ],
   "2454": [

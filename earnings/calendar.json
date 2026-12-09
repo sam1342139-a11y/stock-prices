@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08 07:49:06",
+ "generated_at_utc": "2026-12-09 05:52:47",
  "problems": [
   "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
@@ -31,22 +31,10 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-08",
+ "today_tw": "2026-12-09",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
-  {
-   "ticker": "2382",
-   "name": "廣達",
-   "market": "台股",
-   "period": null,
-   "event": "受邀參加券商論壇",
-   "date": "2026-12-09",
-   "time": "09:00",
-   "confirmed": "公司已公告",
-   "detail": "晶華酒店 本公司受邀參加凱基證券所舉辦之2026年第四季投資論壇就本公司目前之營運概況，作回顧及展望說明",
-   "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
-  },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc.",

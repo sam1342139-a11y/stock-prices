@@ -1,16 +1,14 @@
 {
- "generated_at_utc": "2026-12-09 07:04:06",
+ "generated_at_utc": "2026-12-10 09:44:38",
  "problems": [
   "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
-  "AMD：70 天內查不到財報或法說會日期（不估算）",
   "ARM：70 天內查不到財報或法說會日期（不估算）",
   "ASX：70 天內查不到財報或法說會日期（不估算）",
   "AMZN：70 天內查不到財報或法說會日期（不估算）",
   "CRWD：70 天內查不到財報或法說會日期（不估算）",
   "GOOG：70 天內查不到財報或法說會日期（不估算）",
   "KLAC：70 天內查不到財報或法說會日期（不估算）",
-  "LITE：70 天內查不到財報或法說會日期（不估算）",
   "NVDA：70 天內查不到財報或法說會日期（不估算）",
   "SNDK：70 天內查不到財報或法說會日期（不估算）",
   "ENTG：70 天內查不到財報或法說會日期（不估算）",
@@ -31,10 +29,9 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-09",
+ "today_tw": "2026-12-10",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
- "recent": [],
- "upcoming": [
+ "recent": [
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc.",
@@ -47,7 +44,9 @@
    "confirmed": "預估",
    "eps_forecast": "$3.45",
    "source": "https://www.nasdaq.com/market-activity/earnings"
-  },
+  }
+ ],
+ "upcoming": [
   {
    "ticker": "MU",
    "name": "Micron Technology, Inc.",
@@ -138,6 +137,32 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$0.15",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-02",
+   "date_us": "2027-02-02",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.59",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-02",
+   "date_us": "2027-02-02",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$4.86",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],
@@ -533,6 +558,32 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$0.15",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-02",
+   "date_us": "2027-02-02",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.59",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-02",
+   "date_us": "2027-02-02",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$4.86",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],

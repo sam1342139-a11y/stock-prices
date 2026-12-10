@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10 09:41:38",
+ "generated_at_utc": "2026-12-10 10:29:49",
  "problems": [],
  "sources": [
   {
@@ -51,6 +51,12 @@
  "by_code": {
   "2330": [
    {
+    "title": "營收速報  - 台積電(2330)11月營收5,619.07億元年增率高達63.53％",
+    "url": "https://news.cnyes.com/news/id/6688451",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 17:53"
+   },
+   {
     "title": "機器人突然全面暴漲！下一波主流股要換人了？台積電、升息藏著什麼訊號？",
     "url": "https://news.cnyes.com/news/id/6688371",
     "source": "鉅亨網 台股",
@@ -67,6 +73,12 @@
     "url": "https://news.cnyes.com/news/id/6688353",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-10 17:23"
+   },
+   {
+    "title": "全球十大晶圓代工廠第3季產值創高　台積電市占74%穩居龍頭",
+    "url": "https://www.cna.com.tw/news/afe/202612100236.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-10 17:17"
    },
    {
     "title": "台積電一度填息仍收黑外資賣超4,967張",
@@ -157,21 +169,15 @@
     "url": "https://news.cnyes.com/news/id/6685050",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-08 19:55"
-   },
-   {
-    "title": "台泥低碳混凝土逾4600個工程案採用 切入晶圓製造產業供貨台積電、ASML",
-    "url": "https://news.cnyes.com/news/id/6684942",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-08 19:22"
-   },
-   {
-    "title": "張忠謀最新致詞！從兩度博士考試落榜到創立台積電、揭成功背後3大關鍵",
-    "url": "https://news.cnyes.com/news/id/6684208",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-08 16:10"
    }
   ],
   "2454": [
+   {
+    "title": "聯發科11月營收715億元創歷史新高　AI ASIC大幅放量",
+    "url": "https://www.cna.com.tw/news/afe/202612100257.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-10 17:46"
+   },
    {
     "title": "法人動向｜外資賣台積電105億、轉買聯發科57億博通財報後AI資金換手",
     "url": "https://news.cnyes.com/news/id/6688369",
@@ -233,12 +239,6 @@
     "url": "https://news.cnyes.com/news/id/6680689",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-04 20:17"
-   },
-   {
-    "title": "鴻海研究院攜手美伊利諾大學香檳分校 合作前瞻技術研究與人才佈局",
-    "url": "https://news.cnyes.com/news/id/6679440",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-03 18:06"
    }
   ],
   "2382": [
@@ -289,6 +289,12 @@
   ],
   "2891": [
    {
+    "title": "鉅亨速報 - Factset 最新調查：中信金(2891-TW)EPS預估上修至4.19元，預估目標價為78.1元",
+    "url": "https://news.cnyes.com/news/id/6688556",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 18:10"
+   },
+   {
     "title": "金融併購案再添一樁？中信金安泰銀：不予評論",
     "url": "https://www.cna.com.tw/news/afe/202612100146.aspx",
     "source": "中央社 財經",
@@ -310,6 +316,12 @@
    }
   ],
   "2884": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%",
+    "url": "https://news.cnyes.com/news/id/6688555",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 18:10"
+   },
    {
     "title": "資安戒備！玉山金黃男州拋「AI+傳統」縱深防禦 台新銀林淑真籲防範合併假訊息",
     "url": "https://news.cnyes.com/news/id/6680611",
@@ -342,6 +354,12 @@
   "2885": [],
   "5880": [],
   "1216": [
+   {
+    "title": "營收速報  - 統一證(2855)11月營收10.16億元年增率高達27.33％",
+    "url": "https://news.cnyes.com/news/id/6688472",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 17:53"
+   },
    {
     "title": "統一FANG+通過分割案1拆6　每張價格可望降至約2萬元",
     "url": "https://www.cna.com.tw/news/afe/202612080060.aspx",
@@ -418,6 +436,12 @@
    }
   ],
   "2002": [
+   {
+    "title": "營收速報  - 中鋼(2002)11月營收320.63億元年增率高達26.39％",
+    "url": "https://news.cnyes.com/news/id/6688445",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 17:53"
+   },
    {
     "title": "中鋼看好明年鋼市回溫　推減法經營聚焦高值鋼品",
     "url": "https://www.cna.com.tw/news/afe/202612100205.aspx",
@@ -522,6 +546,12 @@
   ],
   "2603": [
    {
+    "title": "營收速報  - 長榮航(2618)11月營收233.99億元年增率高達26.61％",
+    "url": "https://news.cnyes.com/news/id/6688470",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 17:53"
+   },
+   {
     "title": "李長榮集團赴日發表半導體材料變革 向日廠提出三項合作策略",
     "url": "https://news.cnyes.com/news/id/6686436",
     "source": "鉅亨網 台股",
@@ -594,15 +624,15 @@
     "url": "https://news.cnyes.com/news/id/6681476",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-05 12:30"
-   },
-   {
-    "title": "〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局 拓展智慧醫療版圖",
-    "url": "https://news.cnyes.com/news/id/6679403",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-03 17:47"
    }
   ],
   "3661": [
+   {
+    "title": "營收速報  - 世芯-KY(3661)11月營收105.45億元年增率高達520.89％",
+    "url": "https://news.cnyes.com/news/id/6688489",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 17:53"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：世芯-KY(3661-TW)EPS預估上修至124.2元，預估目標價為5702元",
     "url": "https://news.cnyes.com/news/id/6683858",
@@ -639,6 +669,12 @@
    }
   ],
   "0050": [
+   {
+    "title": "外資賣超82.98億元連五賣 倒貨00981A 2.7萬張 0050 1.8萬張 台指期空單再破十萬口",
+    "url": "https://news.cnyes.com/news/id/6688520",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-10 18:03"
+   },
    {
     "title": "外資賣超83億元連5賣　減碼00981A、0050",
     "url": "https://www.cna.com.tw/news/afe/202612100216.aspx",

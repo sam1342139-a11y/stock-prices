@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-09 01:23:47",
+ "generated_at_utc": "2026-12-10 01:03:16",
  "problems": [],
  "sources": [
   {
@@ -12,7 +12,7 @@
   }
  ],
  "start": "2026-11-23",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "version": "v1.0",
  "initial_capital": 1000000,
  "rule": "每組 100 萬元；訊號用收盤後資料、隔天開盤成交；成本與回測相同；七三組合與長期每季（1、4、7、10 月 15 日後第一個交易日）換股",
@@ -20,24 +20,24 @@
  "portfolios": {
   "core_satellite": {
    "name": "七三組合（0050 70%＋長期 30%）",
-   "nav": 1004979,
-   "return_pct": 0.5,
+   "nav": 997588,
+   "return_pct": -0.24,
    "max_drawdown_pct": -4.57,
    "cash": 0,
    "holdings": [
     {
      "code": "0050",
      "name": "元大台灣50",
-     "value": 701726,
+     "value": 695193,
      "entry_date": "2026-11-24",
-     "return_pct": 0.16
+     "return_pct": -0.77
     },
     {
      "code": "2105",
      "name": "正新",
-     "value": 39191,
+     "value": 38857,
      "entry_date": "2026-11-24",
-     "return_pct": 4.42
+     "return_pct": 3.53
     },
     {
      "code": "1210",
@@ -56,16 +56,16 @@
     {
      "code": "2010",
      "name": "春源",
-     "value": 38171,
+     "value": 38260,
      "entry_date": "2026-11-24",
-     "return_pct": 1.7
+     "return_pct": 1.94
     },
     {
      "code": "9925",
      "name": "新保",
-     "value": 37892,
+     "value": 37796,
      "entry_date": "2026-11-24",
-     "return_pct": 0.96
+     "return_pct": 0.7
     },
     {
      "code": "2912",
@@ -77,16 +77,16 @@
     {
      "code": "2820",
      "name": "華票",
-     "value": 36957,
+     "value": 36725,
      "entry_date": "2026-11-24",
-     "return_pct": 0.76
+     "return_pct": 0.13
     },
     {
      "code": "1402",
      "name": "遠東新",
-     "value": 36551,
+     "value": 36267,
      "entry_date": "2026-11-24",
-     "return_pct": -2.61
+     "return_pct": -3.37
     }
    ],
    "trades": 0,
@@ -94,17 +94,17 @@
   },
   "long": {
    "name": "長期名單 100%",
-   "nav": 1012856,
-   "return_pct": 1.29,
+   "nav": 1009982,
+   "return_pct": 1.0,
    "max_drawdown_pct": -2.1,
    "cash": 0,
    "holdings": [
     {
      "code": "2105",
      "name": "正新",
-     "value": 130638,
+     "value": 129522,
      "entry_date": "2026-11-24",
-     "return_pct": 4.42
+     "return_pct": 3.53
     },
     {
      "code": "1210",
@@ -123,23 +123,23 @@
     {
      "code": "2010",
      "name": "春源",
-     "value": 127238,
+     "value": 127533,
      "entry_date": "2026-11-24",
-     "return_pct": 1.7
+     "return_pct": 1.94
     },
     {
      "code": "9925",
      "name": "新保",
-     "value": 126306,
+     "value": 125988,
      "entry_date": "2026-11-24",
-     "return_pct": 0.96
+     "return_pct": 0.7
     },
     {
      "code": "2820",
      "name": "華票",
-     "value": 125202,
+     "value": 124414,
      "entry_date": "2026-11-24",
-     "return_pct": 0.76
+     "return_pct": 0.13
     },
     {
      "code": "2912",
@@ -151,9 +151,9 @@
     {
      "code": "1402",
      "name": "遠東新",
-     "value": 121838,
+     "value": 120890,
      "entry_date": "2026-11-24",
-     "return_pct": -2.61
+     "return_pct": -3.37
     }
    ],
    "trades": 0,
@@ -161,17 +161,17 @@
   },
   "etf_0050": {
    "name": "0050 100%",
-   "nav": 1001609,
-   "return_pct": 0.16,
+   "nav": 992284,
+   "return_pct": -0.77,
    "max_drawdown_pct": -5.82,
    "cash": 0,
    "holdings": [
     {
      "code": "0050",
      "name": "元大台灣50",
-     "value": 1001609,
+     "value": 992284,
      "entry_date": "2026-11-24",
-     "return_pct": 0.16
+     "return_pct": -0.77
     }
    ],
    "trades": 0,
@@ -185,9 +185,9 @@
    "etf_0050": 1.07
   },
   "2026-12": {
-   "core_satellite": -0.48,
-   "long": 0.51,
-   "etf_0050": -0.9
+   "core_satellite": -1.21,
+   "long": 0.22,
+   "etf_0050": -1.82
   }
  },
  "note": "模擬資金，非真實帳戶；模型依公開資料與固定規則產生，回測與模擬不代表未來，非投資建議。"

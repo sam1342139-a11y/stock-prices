@@ -1,6 +1,9 @@
 {
- "generated_at_utc": "2026-12-10 10:00:13",
- "problems": [],
+ "generated_at_utc": "2026-12-10 10:53:04",
+ "problems": [
+  "AUD/TWD 抓取失敗：HTTP Error 429: Too Many Requests",
+  "JPY/TWD 抓取失敗：HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "name": "Twelve Data Time Series（日收盤）",

@@ -166,3 +166,4 @@
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
+- 每日美股收盤價：fetch_prices.py 遇到 Twelve Data 回傳 HTTP 429（次數過多）或連線錯誤時改為等待重試，最後仍失敗就寫進 problems，不再整支程式中斷（修正 12/10 排程失敗）

@@ -1,4 +1,4 @@
-import json, os, sys, time, urllib.request, urllib.parse, datetime
+import json, os, sys, time, urllib.request, urllib.parse, urllib.error, datetime
 
 SYMBOLS = ["AAPL","AMAT","AMD","ARM","ASML","ASX","AVGO",
            "AMZN","CRWD","GOOG","INTC","KLAC","LITE","MSFT",
@@ -17,13 +17,26 @@ def call_api(symbols):
 
 
 def fetch_group(symbols):
-    for attempt in range(3):
-        data = call_api(symbols)
-        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+    # Twelve Data reports rate limits either inside the JSON (code 429) or as a real
+    # HTTP 429; connection errors and timeouts also happen. Retry all of them instead
+    # of crashing, so latest.json is always written (with problems if still failing).
+    last = "unknown error"
+    for attempt in range(4):
+        if attempt:
             time.sleep(WAIT)
+        try:
+            data = call_api(symbols)
+        except urllib.error.HTTPError as e:
+            last = "HTTP %s %s" % (e.code, e.reason)
+            continue
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+            last = "%s: %s" % (type(e).__name__, e)
+            continue
+        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+            last = "rate limited"
             continue
         return data
-    return {"status": "error", "message": "rate limited"}
+    return {"status": "error", "message": last}
 
 
 def main():

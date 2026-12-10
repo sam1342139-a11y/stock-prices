@@ -21,6 +21,7 @@
 | 每日美股收盤價 | 週二～六 05:45（06:45 備援，前一次已成功就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
 | FCN 燈號監控 | 股價抓完後自動接著執行 | `fcn-monitor/monitor.py` | 寄 Email |
 | 總經數據 | 週二～六 05:50（06:50 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
+| 總經儀表板（FCN「總經」分頁） | 同上，接在總經數據後面 | `macro/fetch_dashboard.py` | `macro/dashboard.json` |
 | **匯率位置** | 週二～六 05:55（06:55 備援） | `fx/fetch_fx.py` | `fx/position.json`、`fx/history/*.csv` |
 | 財報日曆 | **自動排程已停用**，只能手動執行 | `calendar/fetch_earnings.py` | `calendar/earnings.json` |
 | **市場風險燈號** | 週二～六 06:05（07:05 備援） | `regime/fetch_regime.py` | `regime/regime.json`、`regime/history.csv`、`regime/spy_history.csv` |
@@ -92,6 +93,7 @@
 ### 總經數據（macro/）
 - DGS2、DGS10：美國財政部 Daily Treasury Par Yield Curve；VIX：CBOE 官方。抓不到才退回 FRED，`source` 欄位註明來源
 - 其餘：FRED；USDTWD：Twelve Data
+- 總經儀表板 `macro/dashboard.json`：26 個指標近 5 年走勢（FRED＋Twelve Data），欄位見 `macro/README.md`；不改動 macro.json
 
 ### FCN 燈號監控（fcn-monitor/）
 - 商品條件放在 GitHub 密鑰 `FCN_PRODUCTS`（只有商品代號與條件，**不含客戶姓名**）
@@ -162,3 +164,4 @@
 - 台股模型 v1.1 研究：tw-models/research/（v11.py、config_v11.json）、research-v11 排程（只在手動或改 RUN 檔時跑）、docs/RESEARCH_v1.1.md；正式規則 v1.0 不變
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md
+- 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變

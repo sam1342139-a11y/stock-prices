@@ -34,3 +34,14 @@
 - **VIXCLS**：CBOE 官方 VIX 每日收盤歷史檔
 - 以上三項官方來源抓不到時，**自動退回 FRED**，`source` 會顯示 `FRED`，原因記在 `problems`
 - 其餘指標：FRED（美國聯準會聖路易分行，免金鑰）；USDTWD：Twelve Data
+
+## 總經儀表板 `dashboard.json`（FCN 網頁「總經」分頁用）
+- 由 `fetch_dashboard.py` 產生，和 `macro.json` 同一個排程（台灣週二～六 05:50，06:50 備援）接著跑；**不改動 `macro.json`**。
+- 26 個指標，分 6 組（利率、通膨、就業、成長、市場、匯率），每個指標有最新值、前一期、變動與近 5 年走勢（日資料取每週最後一筆）。
+- 欄位：`generated_at_utc`、`fetched_at_utc`、`problems`、`sources`、`groups`（分組與代碼）、`indicators`（`name`、`unit`、`freq` D/W/M/Q、`transform` level/yoy/mom_diff、`source`、`date`、`value`、`prev`、`change`、`history`，有些指標另有 `note`）。
+- `transform`：`yoy` 是和去年同月／同季比的年增率 %；`mom_diff` 是和上一期的差（非農就業月增，千人）。`value`／`history` 都是轉換後的數字，小數兩位。
+- 注意：
+  - PCE 住房分項在 FRED 只有季資料（`DHUTRG3Q086SBEA`），另加月資料的 CPI 住房分項（`CUSR0000SAH1`）。
+  - 高收益債利差（`BAMLH0A0HYM2`）FRED 只提供約近 3 年，`note` 會註明。
+  - 去年同月在來源沒有資料（例如 2025-10 的 CPI）時，那一期算不出年增率，不估算，寫進 `problems`。
+  - 某一個指標失敗不影響其他指標；失敗的 `value` 是 `null`，原因在 `problems`。

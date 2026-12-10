@@ -37,11 +37,33 @@
 
 ## 總經儀表板 `dashboard.json`（FCN 網頁「總經」分頁用）
 - 由 `fetch_dashboard.py` 產生，和 `macro.json` 同一個排程（台灣週二～六 05:50，06:50 備援）接著跑；**不改動 `macro.json`**。
-- 26 個指標，分 6 組（利率、通膨、就業、成長、市場、匯率），每個指標有最新值、前一期、變動與近 5 年走勢（日資料取每週最後一筆）。
-- 欄位：`generated_at_utc`、`fetched_at_utc`、`problems`、`sources`、`groups`（分組與代碼）、`indicators`（`name`、`unit`、`freq` D/W/M/Q、`transform` level/yoy/mom_diff、`source`、`date`、`value`、`prev`、`change`、`history`，有些指標另有 `note`）。
+- 美國 26 個指標，分 6 組（利率、通膨、就業、成長、市場、匯率），每個指標有最新值、前一期、變動與近 5 年走勢（日資料取每週最後一筆）。
+- 欄位：`generated_at_utc`、`fetched_at_utc`、`problems`、`sources`、`groups`（分組、`region`＝`US`／`TW`、代碼）、`indicators`（`name`、`unit`、`freq` D/W/M/Q、`transform` level/yoy/mom_diff、`source`、`date`、`value`、`prev`、`change`、`history`，有些指標另有 `note`）。
 - `transform`：`yoy` 是和去年同月／同季比的年增率 %；`mom_diff` 是和上一期的差（非農就業月增，千人）。`value`／`history` 都是轉換後的數字，小數兩位。
 - 注意：
   - PCE 住房分項在 FRED 只有季資料（`DHUTRG3Q086SBEA`），另加月資料的 CPI 住房分項（`CUSR0000SAH1`）。
   - 高收益債利差（`BAMLH0A0HYM2`）FRED 只提供約近 3 年，`note` 會註明。
   - 去年同月在來源沒有資料（例如 2025-10 的 CPI）時，那一期算不出年增率，不估算，寫進 `problems`。
   - 某一個指標失敗不影響其他指標；失敗的 `value` 是 `null`，原因在 `problems`。
+
+### 台灣指標（`region: "TW"`，`fetch_dashboard_tw.py`）
+- 15 個指標，代碼都是 `TW_` 開頭，排在美國六組之後（美國的代碼、欄位、順序不變）。另有台灣匯率組 `tw_fx`，直接引用 `DEXTAUS`、`USDTWD`，不重抓。
+
+| 組 | 代碼 | 指標 | 頻率 | 來源 |
+|---|---|---|---|---|
+| 利率 | `TW_DISCOUNT` | 央行重貼現率（每月沿用最近一次調整，`note` 寫最近一次調整日） | 月 | 中央銀行 |
+| 利率 | `TW_GOV10Y` | 10 年期公債殖利率（次級市場月資料） | 月 | 中央銀行 |
+| 利率 | `TW_DEPOSIT1Y` | 一年期定存利率（五大銀行平均，固定） | 月 | 中央銀行 |
+| 通膨 | `TW_CPI`、`TW_CORE_CPI` | CPI、核心 CPI（不含蔬果及能源）年增率 | 月 | 主計總處 |
+| 就業 | `TW_UNEMP` | 失業率 | 月 | 主計總處 |
+| 成長 | `TW_GDP` | 經濟成長率（實質 GDP 年增率） | 季 | 主計總處 |
+| 成長 | `TW_EXPORT` | 出口金額年增率（美元） | 月 | 財政部 |
+| 成長 | `TW_ORDERS` | 外銷訂單年增率（美元） | 月 | 經濟部 |
+| 景氣 | `TW_SIGNAL` | 景氣對策信號分數（`note` 寫燈號，例如「10 月紅燈（40 分）」） | 月 | 國發會 |
+| 景氣 | `TW_PMI` | 製造業 PMI | 月 | 國發會 |
+| 資金 | `TW_M1B`、`TW_M2` | M1B、M2 年增率（日平均數） | 月 | 中央銀行 |
+| 市場 | `TW_TAIEX` | 加權指數 | 日（走勢取每週最後一筆） | FinMind |
+| 市場 | `TW_FOREIGN` | 外資買賣超（億元） | 日（同上） | FinMind |
+
+- 已知限制：央行「五大銀行存放款利率」從 2025-12 起只更新土地銀行，`TW_DEPOSIT1Y` 停在五家都有資料的最後一個月，原因寫在 `note` 與 `problems`。
+- 經濟部外銷訂單網站很慢（常要 60 秒以上），程式等待較久並重試；失敗只影響這一項。

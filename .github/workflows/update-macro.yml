@@ -26,6 +26,7 @@ jobs:
         run: python3 macro/fetch_dashboard.py
         env:
           TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }}
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
       - name: save result
         run: |
           git config user.name "macro-bot"

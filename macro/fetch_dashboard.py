@@ -107,6 +107,12 @@ def build(code, name, unit, freq, how, today, start):
     series = transform(rows, how, freq)
     if not series:
         raise RuntimeError("資料不足，算不出%s" % ("年增率" if how == "yoy" else "變動"))
+    return finalize(name, unit, freq, how, series, today, "Twelve Data" if code == "USDTWD" else "FRED",
+                    raw_last=rows[-1][0])
+
+
+def finalize(name, unit, freq, how, series, today, source, raw_last=None):
+    """series = [(YYYY-MM-DD, already transformed value)] oldest first -> indicator dict (shared by US and TW)."""
     cut = (today - datetime.timedelta(days=round(365.25 * YEARS))).isoformat()
     hist = [(d, v) for d, v in series if d >= cut]
     if freq == "D":
@@ -114,16 +120,15 @@ def build(code, name, unit, freq, how, today, start):
     r2 = lambda x: None if x is None else round(x, 2)
     date, value = series[-1]
     prev = series[-2][1] if len(series) > 1 else None
-    item = {"name": name, "unit": unit, "freq": freq, "transform": how,
-            "source": "Twelve Data" if code == "USDTWD" else "FRED",
+    item = {"name": name, "unit": unit, "freq": freq, "transform": how, "source": source,
             "date": date, "value": r2(value), "prev": r2(prev),
             "change": r2(value - prev) if prev is not None else None,
             "history": [[d, r2(v)] for d, v in hist]}
     if hist and hist[0][0] > (datetime.date.fromisoformat(cut) + datetime.timedelta(days=120)).isoformat():
         item["note"] = "資料來源只提供到 %s 起，走勢不足 %d 年" % (hist[0][0], YEARS)
-    if rows[-1][0] > date:   # newest raw figure exists but its change could not be computed (e.g. base month missing)
+    if raw_last and raw_last > date:   # newest raw figure exists but its change could not be computed (e.g. base month missing)
         item["problem"] = "最新一期 %s 算不出%s（比較基期在來源沒有資料），value 是 %s 的數字" % (
-            rows[-1][0], "年增率" if how == "yoy" else "變動", date)
+            raw_last, "年增率" if how == "yoy" else "變動", date)
     return item
 
 
@@ -132,7 +137,7 @@ def main():
     start = (today - datetime.timedelta(days=round(365.25 * (YEARS + 1)) + 31)).isoformat()  # extra year for yoy
     indicators, problems, groups = {}, [], []
     for key, gname, items in GROUPS:
-        groups.append({"key": key, "name": gname, "items": [c for c, *_ in items]})
+        groups.append({"key": key, "name": gname, "region": "US", "items": [c for c, *_ in items]})
         for code, name, unit, freq, how in items:
             try:
                 item = build(code, name, unit, freq, how, today, start)
@@ -146,10 +151,19 @@ def main():
                         "prev": None, "change": None, "history": []}
                 problems.append("%s（%s）：%s" % (code, name, e))
             indicators[code] = item
+    # Taiwan indicators (region TW): appended after the US groups, US codes / groups / order unchanged
+    try:
+        from fetch_dashboard_tw import taiwan
+        tw_groups, tw_items, tw_problems, tw_sources = taiwan(today)
+    except Exception as e:   # never let Taiwan break the US part
+        tw_groups, tw_items, tw_problems, tw_sources = [], {}, ["台灣指標整體失敗：%s" % e], []
+    groups += tw_groups
+    indicators.update(tw_items)
+    problems += tw_problems
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     result = {"generated_at_utc": now, "fetched_at_utc": now, "problems": problems,
               "sources": ["FRED（美國聯準會聖路易分行資料庫）https://fred.stlouisfed.org/",
-                          "Twelve Data（USD/TWD 週收盤）https://api.twelvedata.com/time_series"],
+                          "Twelve Data（USD/TWD 週收盤）https://api.twelvedata.com/time_series"] + tw_sources,
               "groups": groups, "indicators": indicators}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, separators=(",", ":"))

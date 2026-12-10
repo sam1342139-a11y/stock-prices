@@ -93,7 +93,7 @@
 ### 總經數據（macro/）
 - DGS2、DGS10：美國財政部 Daily Treasury Par Yield Curve；VIX：CBOE 官方。抓不到才退回 FRED，`source` 欄位註明來源
 - 其餘：FRED；USDTWD：Twelve Data
-- 總經儀表板 `macro/dashboard.json`：26 個指標近 5 年走勢（FRED＋Twelve Data），欄位見 `macro/README.md`；不改動 macro.json
+- 總經儀表板 `macro/dashboard.json`：美國 26 個指標（FRED＋Twelve Data）＋台灣 15 個指標（主計總處、央行、國發會、財政部、經濟部、FinMind），近 5 年走勢，欄位見 `macro/README.md`；不改動 macro.json
 
 ### FCN 燈號監控（fcn-monitor/）
 - 商品條件放在 GitHub 密鑰 `FCN_PRODUCTS`（只有商品代號與條件，**不含客戶姓名**）
@@ -165,3 +165,4 @@
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變
+- 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN

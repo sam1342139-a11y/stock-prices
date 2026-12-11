@@ -1,9 +1,11 @@
 name: update-prices
 on:
   schedule:
-    # 21:45 UTC (Taiwan 05:45) main run; 22:45 UTC backup only if the main run did not leave a fresh complete file
+    # 21:45 UTC (Taiwan 05:45) main run; 22:45 UTC and 01:15 UTC (Taiwan 06:45 / 09:15) backups run only if no fresh complete file from the last 6 hours
     - cron: '45 21 * * 1-5'
     - cron: '45 22 * * 1-5'
+    # late backup 01:15 UTC (Taiwan 09:15): GitHub sometimes delays or drops early schedules for hours
+    - cron: '15 1 * * 2-6'
   workflow_dispatch:
 # 與總經排程共用同一個群組：兩者排隊依序執行，避免同時寫入 main 造成推送失敗
 concurrency:
@@ -20,13 +22,13 @@ jobs:
           fetch-depth: 60
       - name: skip backup if already fresh
         id: fresh
-        if: github.event_name == 'schedule' && github.event.schedule == '45 22 * * 1-5'
+        if: github.event_name == 'schedule' && github.event.schedule != '45 21 * * 1-5'
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import datetime, json
           d = json.load(open('latest.json'))
           t = datetime.datetime.strptime(d.get('fetched_at_utc', '1970-01-01 00:00:00'), '%Y-%m-%d %H:%M:%S')
-          fresh = d.get('complete') and datetime.datetime.utcnow() - t < datetime.timedelta(hours=3)
+          fresh = d.get('complete') and datetime.datetime.utcnow() - t < datetime.timedelta(hours=6)
           print('skip=%s' % ('true' if fresh else 'false'))
           PY
       - run: python3 fetch_prices.py

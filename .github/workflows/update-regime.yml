@@ -5,6 +5,8 @@ on:
     # 22:05 UTC main, 23:05 UTC backup (Taiwan 06:05 / 07:05)
     - cron: '5 22 * * 1-5'
     - cron: '5 23 * * 1-5'
+    # late backup 01:45 UTC (Taiwan 09:45) in case GitHub delays or drops the early schedules
+    - cron: '45 1 * * 2-6'
   workflow_dispatch:
 permissions:
   contents: write

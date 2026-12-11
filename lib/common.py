@@ -54,7 +54,8 @@ def http_get(url, headers=None, retries=3, timeout=60):
                 body = e.read().decode("utf-8", "replace")[:300]
                 raise RuntimeError("HTTP %d：%s" % (e.code, body)) from None
             last = e
-            time.sleep(3 * (i + 1))
+            # 429 = per-minute quota used up (e.g. several delayed schedules running at once): wait out the minute
+            time.sleep(65 if e.code == 429 else 3 * (i + 1))
         except Exception as e:  # 網路偶發錯誤：稍等再試
             last = e
             time.sleep(3 * (i + 1))

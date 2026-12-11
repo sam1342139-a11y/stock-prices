@@ -18,13 +18,13 @@
 
 | 功能 | 執行時間（台灣） | 程式 | 輸出 |
 |---|---|---|---|
-| 每日美股收盤價 | 週二～六 05:45（06:45 備援，前一次已成功就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
+| 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，已有新資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
 | FCN 燈號監控 | 股價抓完後自動接著執行 | `fcn-monitor/monitor.py` | 寄 Email |
-| 總經數據 | 週二～六 05:50（06:50 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
+| 總經數據 | 週二～六 05:50（06:50、09:25 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
 | 總經儀表板（FCN「總經」分頁） | 同上，接在總經數據後面 | `macro/fetch_dashboard.py` | `macro/dashboard.json` |
-| **匯率位置** | 週二～六 05:55（06:55 備援） | `fx/fetch_fx.py` | `fx/position.json`、`fx/history/*.csv` |
+| **匯率位置** | 週二～六 05:55（06:55、09:35 備援） | `fx/fetch_fx.py` | `fx/position.json`、`fx/history/*.csv` |
 | 財報日曆 | **自動排程已停用**，只能手動執行 | `calendar/fetch_earnings.py` | `calendar/earnings.json` |
-| **市場風險燈號** | 週二～六 06:05（07:05 備援） | `regime/fetch_regime.py` | `regime/regime.json`、`regime/history.csv`、`regime/spy_history.csv` |
+| **市場風險燈號** | 週二～六 06:05（07:05、09:45 備援） | `regime/fetch_regime.py` | `regime/regime.json`、`regime/history.csv`、`regime/spy_history.csv` |
 | **台股每日資料** | 平日 17:30（沒抓到最新日期，18:00 再試一次） | `tw/fetch_tw.py` | `tw/latest.csv`、`tw/revenue.csv`、`tw/meta.json` |
 | **台股模型資料＋水位燈號** | 平日 18:30（21:30、23:30 備援） | `tw-models/update_daily.py`、`fetch_us_market.py`、`regime_tw.py` | `tw-models/data/daily/`、`tw-models/latest/regime_tw.json` |
 | **盤後籌碼整理** | 平日 18:30 排程內 | `tw-models/after_market.py` | `tw-models/latest/after_market.json` |
@@ -166,3 +166,4 @@
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
+- 排程穩定性（12/11）：美股收盤價、總經、匯率、燈號各加一次台灣 09:15～09:45 的較晚備援（GitHub 排程曾延遲 12 小時或整批沒跑）；Twelve Data 回 HTTP 429 時等一分鐘重試（共用下載函式、fetch_prices.py、收盤價檢查）；匯率單一幣別失敗時 problems 註明沿用前一次的值

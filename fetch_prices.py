@@ -1,4 +1,4 @@
-import json, os, sys, time, urllib.request, urllib.parse, datetime
+import json, os, sys, time, urllib.error, urllib.request, urllib.parse, datetime
 
 SYMBOLS = ["AAPL","AMAT","AMD","ARM","ASML","ASX","AVGO",
            "AMZN","CRWD","GOOG","INTC","KLAC","LITE","MSFT",
@@ -12,8 +12,13 @@ KEY = os.environ.get("TWELVEDATA_KEY", "").strip()
 def call_api(symbols):
     q = urllib.parse.urlencode({"symbol": ",".join(symbols), "interval": "1day",
                                 "outputsize": 10, "apikey": KEY})
-    with urllib.request.urlopen("https://api.twelvedata.com/time_series?" + q, timeout=60) as r:
-        return json.loads(r.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen("https://api.twelvedata.com/time_series?" + q, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code == 429:  # rate limit sent as an HTTP status (not in the JSON body): let fetch_group wait and retry
+            return {"status": "error", "code": 429, "message": "Too Many Requests"}
+        raise
 
 
 def fetch_group(symbols):

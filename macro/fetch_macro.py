@@ -152,8 +152,10 @@ def main():
     except Exception as e:
         problems.append(f"USDTWD: {e}")
 
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     result = {
-        "fetched_at_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
+        "generated_at_utc": now,   # same value as fetched_at_utc; added so every data file has generated_at_utc
+        "fetched_at_utc": now,
         "problems": problems,
         "indicators": out,
     }

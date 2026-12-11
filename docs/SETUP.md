@@ -167,3 +167,4 @@
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
 - 排程穩定性（12/11）：美股收盤價、總經、匯率、燈號各加一次台灣 09:15～09:45 的較晚備援（GitHub 排程曾延遲 12 小時或整批沒跑）；Twelve Data 回 HTTP 429 時等一分鐘重試（共用下載函式、fetch_prices.py、收盤價檢查）；匯率單一幣別失敗時 problems 註明沿用前一次的值
+- macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc

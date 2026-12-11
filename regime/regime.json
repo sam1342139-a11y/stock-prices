@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11 11:58:11",
+ "generated_at_utc": "2026-12-11 17:11:40",
  "problems": [],
  "sources": [
   {
@@ -31,19 +31,15 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2026-12-11",
+ "date_tw": "2026-12-12",
  "total": 6,
  "level": "黃",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-10",
+ "compared_with": "2026-12-11",
  "turned_yellow": [],
- "turned_red": [
-  "VIX 恐慌指數",
-  "SPY 相對 200 日均線",
-  "SOXX 相對 SPY 近 20 日"
- ],
+ "turned_red": [],
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
@@ -56,16 +52,16 @@
   },
   "spy_ma200": {
    "name": "SPY 相對 200 日均線",
-   "value": -4.32,
-   "date": "2026-12-10",
+   "value": -3.43,
+   "date": "2026-12-11",
    "score": 2,
    "color": "紅",
    "threshold": "綠：在均線之上且均線上升；黃：在均線之上但均線走平或下降，或低於均線 0～3%；紅：低於均線超過 3%（均線上升 = 200 日均線比 20 個交易日前高 0.1% 以上）",
    "source": "Twelve Data SPY",
    "unit": "%（SPY 高於均線的幅度）",
-   "spy": 703.5,
-   "ma200": 735.26,
-   "ma200_20d_change_pct": 0.54,
+   "spy": 710.16,
+   "ma200": 735.36,
+   "ma200_20d_change_pct": 0.51,
    "ma200_rising": true
   },
   "t10y3m": {
@@ -80,8 +76,8 @@
   },
   "hy_spread": {
    "name": "高收益債利差",
-   "value": 3.65,
-   "date": "2026-12-09",
+   "value": 3.76,
+   "date": "2026-12-10",
    "score": 0,
    "color": "綠",
    "threshold": "<4 綠；4～5.5 黃；>5.5 紅",
@@ -113,16 +109,16 @@
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": -9.74,
-   "date": "2026-12-10",
+   "value": -7.32,
+   "date": "2026-12-11",
    "score": 2,
    "color": "紅",
    "threshold": "SOXX 20 日報酬 − SPY 20 日報酬；>0 綠；−5%～0 黃；<−5% 紅",
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
-   "soxx_20d_pct": -17.16,
-   "spy_20d_pct": -7.41,
-   "from": "2026-11-11"
+   "soxx_20d_pct": -13.52,
+   "spy_20d_pct": -6.2,
+   "from": "2026-11-12"
   }
  }
 }

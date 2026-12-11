@@ -81,7 +81,8 @@ def main():
             else:
                 hist.update(fetch_pair(symbol, mult))
         except Exception as e:
-            problems.append("%s 抓取失敗：%s" % (symbol, e))
+            kept = max(hist) if hist else None
+            problems.append("%s 抓取失敗：%s；%s" % (symbol, e, "沿用前一次的值（資料日 %s）" % kept if kept else "沒有前一次的值"))
         if not hist:
             continue
         rows = sorted(hist.items())

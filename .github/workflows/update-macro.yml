@@ -6,6 +6,8 @@ on:
     # 21:50 UTC main, 22:50 UTC backup (Taiwan 05:50 / 06:50), so data is committed well before 07:15
     - cron: '50 21 * * 1-5'
     - cron: '50 22 * * 1-5'
+    # late backup 01:25 UTC (Taiwan 09:25) in case GitHub delays or drops the early schedules
+    - cron: '25 1 * * 2-6'
   workflow_dispatch:
 concurrency:
   group: write-main

@@ -12,7 +12,7 @@ Replaces the checks the morning Claude routine used to do by hand. Does not modi
   - Cathay United Bank board rate (spot buy USD/AUD/JPY), best effort -> fx
 Usage: python3 fcn/check_prices.py
 """
-import datetime, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "lib"))
 import common as C
@@ -75,7 +75,14 @@ def td_series(symbols, outputsize, adjust=None, start_date=None):
         if start_date:
             q["start_date"] = start_date
         req = urllib.request.Request(TD + "?" + urllib.parse.urlencode(q), headers={"Authorization": "apikey " + key})
-        data = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        for attempt in range(3):
+            try:
+                data = json.loads(urllib.request.urlopen(req, timeout=60).read())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 2:
+                    raise
+                time.sleep(65)  # another schedule used this minute's Twelve Data credits: wait and retry
         if len(syms[i:i + 7]) == 1:
             data = {syms[i]: data}
         for s_, d in data.items():

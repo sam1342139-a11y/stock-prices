@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-10 00:40:15",
+ "generated_at_utc": "2026-12-11 02:47:09",
  "problems": [
-  "證交所最新資料日期 2026-12-09 不是今天 2026-12-10（可能尚未更新或休市）",
-  "為控制 tw/latest.csv 在 90KB 內，省略成交金額最小的 69 檔（非一般股票優先省略）"
+  "證交所最新資料日期 2026-12-10 不是今天 2026-12-11（可能尚未更新或休市）",
+  "為控制 tw/latest.csv 在 90KB 內，省略成交金額最小的 65 檔（非一般股票優先省略）"
  ],
  "sources": [
   {
@@ -22,10 +22,10 @@
    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
   }
  ],
- "date": "2026-12-09",
- "rows": 1329,
- "omitted": 69,
- "latest_csv_bytes": 89488,
+ "date": "2026-12-10",
+ "rows": 1334,
+ "omitted": 65,
+ "latest_csv_bytes": 89456,
  "units": {
   "close/high/low": "元",
   "volume": "張（1 張 = 1,000 股）",

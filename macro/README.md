@@ -26,6 +26,7 @@
 | USDTWD | 美元兌台幣（Twelve Data） | 每日收盤匯率 |
 
 ## `macro.json` 欄位
+最上層：`generated_at_utc`（產生時間，UTC；12/11 新增，和 `fetched_at_utc` 同一個值）、`fetched_at_utc`、`problems`、`indicators`。
 每個指標都有：`name` 名稱、`date` 資料日期、`value` 最新值、`prev` 前一筆、`change` 變動、`history` 最近 30 筆，以及 `source` 實際資料來源。
 `problems` 列出抓取失敗的指標，正常時是空的。
 

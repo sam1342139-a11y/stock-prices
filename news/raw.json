@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11 10:56:10",
+ "generated_at_utc": "2026-12-11 11:36:49",
  "problems": [],
  "sources": [
   {
@@ -25,42 +25,190 @@
  ],
  "window_tw": [
   "2026-12-10 06:00",
-  "2026-12-11 18:55"
+  "2026-12-11 19:36"
  ],
- "count": 349,
- "count_with_tickers": 52,
- "movers_rule": "26 檔在 2026-12-09 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 350,
+ "count_with_tickers": 51,
+ "movers_rule": "26 檔在 2026-12-10 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
-   "ticker": "MU",
-   "date": "2026-12-09",
-   "prev_close": 665.15,
-   "close": 739.08,
-   "change_pct": 11.11
-  },
-  {
    "ticker": "SOXL",
-   "date": "2026-12-09",
-   "prev_close": 32.65,
-   "close": 36.05,
-   "change_pct": 10.41
+   "date": "2026-12-10",
+   "prev_close": 36.05,
+   "close": 30.56,
+   "change_pct": -15.23
   },
   {
    "ticker": "NBIS",
-   "date": "2026-12-09",
-   "prev_close": 92.53,
-   "close": 100.11,
-   "change_pct": 8.19
+   "date": "2026-12-10",
+   "prev_close": 100.11,
+   "close": 90.23,
+   "change_pct": -9.87
+  },
+  {
+   "ticker": "AMAT",
+   "date": "2026-12-10",
+   "prev_close": 325.98,
+   "close": 296.9,
+   "change_pct": -8.92
+  },
+  {
+   "ticker": "ENTG",
+   "date": "2026-12-10",
+   "prev_close": 147.39,
+   "close": 134.61,
+   "change_pct": -8.67
+  },
+  {
+   "ticker": "SNDK",
+   "date": "2026-12-10",
+   "prev_close": 93.42,
+   "close": 85.43,
+   "change_pct": -8.55
+  },
+  {
+   "ticker": "INTC",
+   "date": "2026-12-10",
+   "prev_close": 57.55,
+   "close": 53.28,
+   "change_pct": -7.42
+  },
+  {
+   "ticker": "AMD",
+   "date": "2026-12-10",
+   "prev_close": 437.85,
+   "close": 407.45,
+   "change_pct": -6.94
+  },
+  {
+   "ticker": "BE",
+   "date": "2026-12-10",
+   "prev_close": 193.59,
+   "close": 180.31,
+   "change_pct": -6.86
   },
   {
    "ticker": "ARM",
-   "date": "2026-12-09",
-   "prev_close": 153.43,
-   "close": 161.14,
-   "change_pct": 5.03
+   "date": "2026-12-10",
+   "prev_close": 161.14,
+   "close": 152.12,
+   "change_pct": -5.6
+  },
+  {
+   "ticker": "NVDA",
+   "date": "2026-12-10",
+   "prev_close": 132.82,
+   "close": 125.57,
+   "change_pct": -5.46
+  },
+  {
+   "ticker": "ASX",
+   "date": "2026-12-10",
+   "prev_close": 32.98,
+   "close": 31.22,
+   "change_pct": -5.34
+  },
+  {
+   "ticker": "LITE",
+   "date": "2026-12-10",
+   "prev_close": 582.62,
+   "close": 552.6,
+   "change_pct": -5.15
+  },
+  {
+   "ticker": "KLAC",
+   "date": "2026-12-10",
+   "prev_close": 143.6,
+   "close": 136.25,
+   "change_pct": -5.12
+  },
+  {
+   "ticker": "TSM",
+   "date": "2026-12-10",
+   "prev_close": 341.43,
+   "close": 324.26,
+   "change_pct": -5.03
+  },
+  {
+   "ticker": "SOXX",
+   "date": "2026-12-10",
+   "prev_close": 135.55,
+   "close": 128.74,
+   "change_pct": -5.02
   }
  ],
  "items": [
+  {
+   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-11 19:34"
+  },
+  {
+   "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+   "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-11 19:34"
+  },
+  {
+   "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
+   "url": "https://news.cnyes.com/news/id/6690985",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-11 19:32"
+  },
+  {
+   "title": "聖誕老人今年恐缺席 巴克萊警告股市下行風險 國防與防禦類股成為亮點",
+   "url": "https://news.cnyes.com/news/id/6690977",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-11 19:31"
+  },
+  {
+   "title": "〈麗臺法說〉美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
+   "url": "https://news.cnyes.com/news/id/6690960",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-11 19:31"
+  },
+  {
+   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-11 19:28"
+  },
+  {
+   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-11 19:24"
+  },
+  {
+   "title": "蘋果攜手LG進軍智慧家庭市場 推出全新軟硬體追趕亞馬遜、Google",
+   "url": "https://news.cnyes.com/news/id/6690972",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-11 19:00",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOG"
+   ]
+  },
+  {
+   "title": "智慧算力中心動土 賴清德：10年內帶動千億美元公司投資、建置2GW算力設備",
+   "url": "https://news.cnyes.com/news/id/6690995",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-11 18:59"
+  },
+  {
+   "title": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元",
+   "url": "https://news.cnyes.com/news/id/6684551",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-11 18:58"
+  },
+  {
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-11 18:58"
+  },
   {
    "title": "永捷前11月營收20.89億元、年增57.35％  單月、前11月營收雙雙創新高",
    "url": "https://news.cnyes.com/news/id/6691014",
@@ -72,12 +220,6 @@
    "url": "https://news.cnyes.com/news/id/6691013",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-11 18:53"
-  },
-  {
-   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-11 18:47"
   },
   {
    "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -185,7 +327,7 @@
    "published_tw": "2026-12-11 17:18"
   },
   {
-   "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行手阻貶力守33.1元防線收33.096元",
+   "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行阻貶力守33.1元防線收33.096元",
    "url": "https://news.cnyes.com/news/id/6673179",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-11 17:14"
@@ -393,12 +535,6 @@
    "url": "https://news.cnyes.com/news/id/6690675",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-11 15:33"
-  },
-  {
-   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-11 15:26"
   },
   {
    "title": "AI融資疑慮與Fed放鷹　日股瀉逾2000點韓股重挫5%以上",
@@ -728,6 +864,12 @@
    "published_tw": "2026-12-11 09:00"
   },
   {
+   "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+   "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-11 08:56"
+  },
+  {
    "title": "Fed放鷹後日元承壓逼近低位　日本央行下周升息成最後救命稻草？",
    "url": "https://news.cnyes.com/news/id/6689956",
    "source": "鉅亨網 外匯",
@@ -859,7 +1001,7 @@
   {
    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC Top News",
+   "source": "CNBC Markets",
    "published_tw": "2026-12-11 06:57"
   },
   {
@@ -925,15 +1067,6 @@
    "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
    "published_tw": "2026-12-11 06:26"
-  },
-  {
-   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-   "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-11 06:25",
-   "tickers": [
-    "NVDA"
-   ]
   },
   {
    "title": "別再指望Fed救股市！華許一句「沒那麼關注」打破華爾街期待",
@@ -1078,12 +1211,6 @@
    ]
   },
   {
-   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
-   "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-11 04:00"
-  },
-  {
    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
    "source": "CNBC Top News",
@@ -1201,31 +1328,10 @@
    "published_tw": "2026-12-11 00:18"
   },
   {
-   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-11 00:11"
-  },
-  {
-   "title": "〈分析〉CPI降了通膨仍難壓！華爾街有人主張Fed明年升息4次 有人憂衰退",
-   "url": "https://news.cnyes.com/news/id/6689570",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-11 00:10"
-  },
-  {
    "title": "接軌全球金融不打烊！元大期貨攜Cboe推美股周選 晚間7點半起即可下單",
    "url": "https://news.cnyes.com/news/id/6689573",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-10 23:54"
-  },
-  {
-   "title": "道瓊盤中重挫逾千點！AI融資疑慮撞上Fed升息壓力 博通大漲仍難救市",
-   "url": "https://news.cnyes.com/news/id/6689650",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-10 23:41",
-   "tickers": [
-    "AVGO"
-   ]
   },
   {
    "title": "美股早盤／博通漲逾8%帶動那指翻紅道瓊跌逾500點",
@@ -1279,21 +1385,9 @@
    "published_tw": "2026-12-10 22:12"
   },
   {
-   "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%",
-   "url": "https://news.cnyes.com/news/id/6689561",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-10 22:10"
-  },
-  {
    "title": "Ciena上修全年營收至86億美元舊產品庫存卻拖累上季獲利",
    "url": "https://news.cnyes.com/news/id/6689514",
    "source": "鉅亨網 美股",
-   "published_tw": "2026-12-10 22:00"
-  },
-  {
-   "title": "AI伺服器帶動營收近翻倍緯創、廣達獲利走勢卻大不同",
-   "url": "https://news.cnyes.com/news/id/6689515",
-   "source": "鉅亨網 台股",
    "published_tw": "2026-12-10 22:00"
   },
   {
@@ -1319,12 +1413,6 @@
    "url": "https://news.cnyes.com/news/id/6689193",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-10 21:34"
-  },
-  {
-   "title": "純網銀誰最賺？惠譽點名LINE Bank市佔最強 樂天銀、將來銀突圍關鍵曝光",
-   "url": "https://news.cnyes.com/news/id/6675578",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-10 21:03"
   },
   {
    "title": "Fed愈鷹華爾街愈安心？才暗示明年再升息2次 債市已在押降息",
@@ -1960,12 +2048,6 @@
   {
    "title": "營收速報  - 系統電(5309)11月營收5.53億元年增率高達91.99％",
    "url": "https://news.cnyes.com/news/id/6688499",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-10 17:54"
-  },
-  {
-   "title": "營收速報  - 亞昕(5213)11月營收1.86億元年增率高達299.12％",
-   "url": "https://news.cnyes.com/news/id/6688498",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-10 17:54"
   },

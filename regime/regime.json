@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10 11:11:02",
+ "generated_at_utc": "2026-12-11 11:27:52",
  "problems": [],
  "sources": [
   {
@@ -31,43 +31,47 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2026-12-10",
- "total": 3,
- "level": "綠",
+ "date_tw": "2026-12-11",
+ "total": 6,
+ "level": "黃",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-09",
+ "compared_with": "2026-12-10",
  "turned_yellow": [],
- "turned_red": [],
+ "turned_red": [
+  "VIX 恐慌指數",
+  "SPY 相對 200 日均線",
+  "SOXX 相對 SPY 近 20 日"
+ ],
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 20.73,
-   "date": "2026-12-09",
-   "score": 1,
-   "color": "黃",
+   "value": 26.23,
+   "date": "2026-12-10",
+   "score": 2,
+   "color": "紅",
    "threshold": "<18 綠；18～25 黃；>25 紅",
    "source": "CBOE 官方 VIX 每日收盤"
   },
   "spy_ma200": {
    "name": "SPY 相對 200 日均線",
-   "value": -1.42,
-   "date": "2026-12-09",
-   "score": 1,
-   "color": "黃",
+   "value": -4.32,
+   "date": "2026-12-10",
+   "score": 2,
+   "color": "紅",
    "threshold": "綠：在均線之上且均線上升；黃：在均線之上但均線走平或下降，或低於均線 0～3%；紅：低於均線超過 3%（均線上升 = 200 日均線比 20 個交易日前高 0.1% 以上）",
    "source": "Twelve Data SPY",
    "unit": "%（SPY 高於均線的幅度）",
-   "spy": 724.75,
-   "ma200": 735.21,
-   "ma200_20d_change_pct": 0.58,
+   "spy": 703.5,
+   "ma200": 735.26,
+   "ma200_20d_change_pct": 0.54,
    "ma200_rising": true
   },
   "t10y3m": {
    "name": "10 年減 3 個月利差",
-   "value": 0.54,
-   "date": "2026-12-09",
+   "value": 0.57,
+   "date": "2026-12-10",
    "score": 0,
    "color": "綠",
    "threshold": ">0.5 綠；0～0.5 黃；<0 紅",
@@ -76,8 +80,8 @@
   },
   "hy_spread": {
    "name": "高收益債利差",
-   "value": 3.6,
-   "date": "2026-12-08",
+   "value": 3.65,
+   "date": "2026-12-09",
    "score": 0,
    "color": "綠",
    "threshold": "<4 綠；4～5.5 黃；>5.5 紅",
@@ -109,16 +113,16 @@
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": -4.17,
-   "date": "2026-12-09",
-   "score": 1,
-   "color": "黃",
+   "value": -9.74,
+   "date": "2026-12-10",
+   "score": 2,
+   "color": "紅",
    "threshold": "SOXX 20 日報酬 − SPY 20 日報酬；>0 綠；−5%～0 黃；<−5% 紅",
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
-   "soxx_20d_pct": -7.53,
-   "spy_20d_pct": -3.36,
-   "from": "2026-11-10"
+   "soxx_20d_pct": -17.16,
+   "spy_20d_pct": -7.41,
+   "from": "2026-11-11"
   }
  }
 }

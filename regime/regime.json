@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12 12:15:04",
+ "generated_at_utc": "2026-12-12 16:07:17",
  "problems": [],
  "sources": [
   {
@@ -31,13 +31,13 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2026-12-12",
+ "date_tw": "2026-12-13",
  "total": 5,
  "level": "黃",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-11",
+ "compared_with": "2026-12-12",
  "turned_yellow": [],
  "turned_red": [],
  "items": {

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11 11:36:49",
+ "generated_at_utc": "2026-12-12 11:08:50",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,24 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電Q4財測達陣近7成、Fed升息1碼、11月CPI年增2.53%通膨拉警報 本周大事回顧",
+    "url": "https://news.cnyes.com/news/id/6684556",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-12 12:10"
+   },
+   {
+    "title": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
+    "url": "https://news.cnyes.com/news/id/6691090",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-12 08:30"
+   },
+   {
+    "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
+    "url": "https://news.cnyes.com/news/id/6690983",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-11 19:56"
+   },
    {
     "title": "聯準會1月升息機率衝上8成 態度更偏鷹 台積電又陷2000元保衛戰",
     "url": "https://news.cnyes.com/news/id/6690336",
@@ -151,24 +169,6 @@
     "url": "https://news.cnyes.com/news/id/6677981",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-10 05:10"
-   },
-   {
-    "title": "台股跌343點收38633點　台積電拉尾盤收2120元",
-    "url": "https://www.cna.com.tw/news/afe/202612090131.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-09 13:42"
-   },
-   {
-    "title": "特派現場／從70億美元開發案到台式便當　直擊台積電赴美投資效應",
-    "url": "https://www.cna.com.tw/news/afe/202612090084.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-09 11:54"
-   },
-   {
-    "title": "台股早盤跌近400點　台積電最低2105元",
-    "url": "https://www.cna.com.tw/news/afe/202612090029.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-09 09:14"
    }
   ],
   "2454": [
@@ -233,24 +233,6 @@
     "url": "https://news.cnyes.com/news/id/6683955",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-08 09:40"
-   },
-   {
-    "title": "鴻海前11月營收創高突破10兆　第4季估強勁成長",
-    "url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-05 16:33"
-   },
-   {
-    "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
-    "url": "https://news.cnyes.com/news/id/6681535",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 15:56"
-   },
-   {
-    "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
-    "url": "https://news.cnyes.com/news/id/6680689",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-04 20:17"
    }
   ],
   "2382": [
@@ -320,10 +302,10 @@
   ],
   "2886": [
    {
-    "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
-    "url": "https://news.cnyes.com/news/id/6679589",
+    "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利增逾4成",
+    "url": "https://news.cnyes.com/news/id/6691043",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 10:00"
+    "published_tw": "2026-12-11 20:13"
    }
   ],
   "2884": [
@@ -340,14 +322,7 @@
     "published_tw": "2026-12-10 18:10"
    }
   ],
-  "2892": [
-   {
-    "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
-    "url": "https://news.cnyes.com/news/id/6679589",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 10:00"
-   }
-  ],
+  "2892": [],
   "2880": [
    {
     "title": "華南金前11月獲利首破300億年增23%創3大新高！EPS 2.14元",
@@ -379,6 +354,12 @@
    }
   ],
   "1303": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：南亞科(2408-TW)目標價調降至640元，幅度約3.03%",
+    "url": "https://news.cnyes.com/news/id/6691463",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-12 08:10"
+   },
    {
     "title": "台化南亞結盟富邦砸300億建AIDC　預計2027年底供水電",
     "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
@@ -423,6 +404,12 @@
    }
   ],
   "2002": [
+   {
+    "title": "中鋼55週年廠慶 董座：同心協力今年順利轉盈 持續推動鋼品高值化",
+    "url": "https://news.cnyes.com/news/id/6691688",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-12 16:55"
+   },
    {
     "title": "中鋼11月營收創31個月新高 美國資料中心、基建需求強勁",
     "url": "https://news.cnyes.com/news/id/6689273",
@@ -581,18 +568,6 @@
     "url": "https://news.cnyes.com/news/id/6681641",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-05 20:00"
-   },
-   {
-    "title": "大立光11月營收49.79億元年月雙減　估12月動能下滑",
-    "url": "https://www.cna.com.tw/news/afe/202612050040.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-05 10:17"
-   },
-   {
-    "title": "大立光11月營收49.79億元呈月減、年減  估本月出貨動能再下滑",
-    "url": "https://news.cnyes.com/news/id/6681347",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 08:10"
    }
   ],
   "3017": [
@@ -629,12 +604,6 @@
     "url": "https://news.cnyes.com/news/id/6684673",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-08 19:24"
-   },
-   {
-    "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
-    "url": "https://news.cnyes.com/news/id/6681476",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 12:30"
    }
   ],
   "3661": [
@@ -671,18 +640,6 @@
     "url": "https://news.cnyes.com/news/id/6684929",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-08 19:05"
-   },
-   {
-    "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
-    "url": "https://news.cnyes.com/news/id/6681476",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 12:30"
-   },
-   {
-    "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
-    "url": "https://news.cnyes.com/news/id/6680703",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-04 19:53"
    }
   ],
   "0050": [
@@ -715,12 +672,6 @@
     "url": "https://news.cnyes.com/news/id/6682102",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-07 05:10"
-   },
-   {
-    "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
-    "url": "https://news.cnyes.com/news/id/6680248",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-05 12:10"
    }
   ]
  },

@@ -1,21 +1,14 @@
 {
- "generated_at_utc": "2026-12-11 11:45:51",
+ "generated_at_utc": "2026-12-12 11:17:42",
  "problems": [
-  "AAPL：70 天內查不到財報或法說會日期（不估算）",
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
-  "ASX：70 天內查不到財報或法說會日期（不估算）",
-  "AMZN：70 天內查不到財報或法說會日期（不估算）",
   "CRWD：70 天內查不到財報或法說會日期（不估算）",
-  "KLAC：70 天內查不到財報或法說會日期（不估算）",
   "NVDA：70 天內查不到財報或法說會日期（不估算）",
-  "SNDK：70 天內查不到財報或法說會日期（不估算）",
   "ENTG：70 天內查不到財報或法說會日期（不估算）",
   "NBIS：70 天內查不到財報或法說會日期（不估算）",
-  "BE：70 天內查不到財報或法說會日期（不估算）",
   "2454：70 天內查不到財報或法說會日期（不估算）",
   "2382：70 天內查不到財報或法說會日期（不估算）",
-  "2303：70 天內查不到財報或法說會日期（不估算）",
-  "3711：70 天內查不到財報或法說會日期（不估算）"
+  "2303：70 天內查不到財報或法說會日期（不估算）"
  ],
  "sources": [
   {
@@ -27,23 +20,9 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-11",
+ "today_tw": "2026-12-12",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
- "recent": [
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "market": "美股",
-   "period": "財報季末 Oct/2026",
-   "event": "財報",
-   "date": "2026-12-09",
-   "date_us": "2026-12-09",
-   "time": "公司未提供時間",
-   "confirmed": "預估",
-   "eps_forecast": "$3.45",
-   "source": "https://www.nasdaq.com/market-activity/earnings"
-  }
- ],
+ "recent": [],
  "upcoming": [
   {
    "ticker": "MU",
@@ -55,7 +34,7 @@
    "date_us": "2026-12-17",
    "time": "約 05:00 後（美股盤後公布）",
    "confirmed": "預估",
-   "eps_forecast": "$37.95",
+   "eps_forecast": "$38.01",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -187,6 +166,85 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$3.11",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "3711／ASX",
+   "name": "ASE Technology Holding Co., Ltd.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.45",
+   "source": "https://www.nasdaq.com/market-activity/earnings",
+   "merged_with": "3711"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.94",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.47",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.96",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation ",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$1.44",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$7.02",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],
@@ -502,7 +560,7 @@
    "date_us": "2026-12-17",
    "time": "約 05:00 後（美股盤後公布）",
    "confirmed": "預估",
-   "eps_forecast": "$37.95",
+   "eps_forecast": "$38.01",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -634,6 +692,85 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$3.11",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "3711／ASX",
+   "name": "ASE Technology Holding Co., Ltd.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.45",
+   "source": "https://www.nasdaq.com/market-activity/earnings",
+   "merged_with": "3711"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.94",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$2.47",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$0.96",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation ",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$1.44",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-04",
+   "date_us": "2027-02-04",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$7.02",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14 09:31:57",
+ "generated_at_utc": "2026-12-14 10:00:34",
  "problems": [],
  "sources": [
   {
@@ -25,10 +25,10 @@
  ],
  "window_tw": [
   "2026-12-11 06:00",
-  "2026-12-14 17:31"
+  "2026-12-14 18:00"
  ],
- "count": 310,
- "count_with_tickers": 48,
+ "count": 315,
+ "count_with_tickers": 49,
  "movers_rule": "26 檔在 2026-12-11 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
@@ -76,6 +76,51 @@
  ],
  "items": [
   {
+   "title": "超秦朝供應餐飲、家庭即食市場大力開發 下月IPO上市",
+   "url": "https://news.cnyes.com/news/id/6692968",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-14 17:59"
+  },
+  {
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-14 17:53"
+  },
+  {
+   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+   "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-14 17:49"
+  },
+  {
+   "title": "亞泥加入綠色成長聯盟參與ETS試行 迎接碳交易新制",
+   "url": "https://news.cnyes.com/news/id/6692947",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-14 17:47"
+  },
+  {
+   "title": "〈台幣〉觀望超級央行周各國最新決策 收升5.6分至33.04元",
+   "url": "https://news.cnyes.com/news/id/6692962",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-14 17:46"
+  },
+  {
+   "title": "研調：全球智慧型手機SoC出貨量預估年減20% 旗艦晶片價格持續上升",
+   "url": "https://news.cnyes.com/news/id/6692963",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-14 17:42"
+  },
+  {
+   "title": "AI長線需求從未消失、就待市場信心恢復、台積電、同亨、立端⊕",
+   "url": "https://news.cnyes.com/news/id/6692948",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-14 17:41",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
    "title": "US Treasurys edge higher as investors weigh further rates hikes",
    "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
    "source": "CNBC Top News",
@@ -85,12 +130,6 @@
    "title": "燿華完成發行CB募集10.05億元 按下來還有華通、金像電籌資案",
    "url": "https://news.cnyes.com/news/id/6692899",
    "source": "鉅亨網 台股",
-   "published_tw": "2026-12-14 17:17"
-  },
-  {
-   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "source": "CNBC Top News",
    "published_tw": "2026-12-14 17:17"
   },
   {
@@ -923,12 +962,6 @@
    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
    "published_tw": "2026-12-13 03:50"
-  },
-  {
-   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-13 03:16"
   },
   {
    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",

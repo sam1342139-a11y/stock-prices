@@ -1,7 +1,8 @@
 {
- "generated_at_utc": "2026-12-13 10:00:03",
+ "generated_at_utc": "2026-12-14 09:40:47",
  "problems": [
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
+  "AVGO：70 天內查不到財報或法說會日期（不估算）",
   "CRWD：70 天內查不到財報或法說會日期（不估算）",
   "NVDA：70 天內查不到財報或法說會日期（不估算）",
   "ENTG：70 天內查不到財報或法說會日期（不估算）",
@@ -20,7 +21,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-13",
+ "today_tw": "2026-12-14",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
@@ -536,19 +537,6 @@
    "confirmed": "公司已公告",
    "detail": "晶華酒店 本公司受邀參加凱基證券所舉辦之2026年第四季投資論壇就本公司目前之營運概況，作回顧及展望說明",
    "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
-  },
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "market": "美股",
-   "period": "財報季末 Oct/2026",
-   "event": "財報",
-   "date": "2026-12-09",
-   "date_us": "2026-12-09",
-   "time": "公司未提供時間",
-   "confirmed": "預估",
-   "eps_forecast": "$3.45",
-   "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
    "ticker": "MU",

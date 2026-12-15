@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14 10:09:19",
+ "generated_at_utc": "2026-12-15 15:29:55",
  "problems": [
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
   "AVGO：70 天內查不到財報或法說會日期（不估算）",
@@ -21,7 +21,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-14",
+ "today_tw": "2026-12-15",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
@@ -35,7 +35,7 @@
    "date_us": "2026-12-17",
    "time": "約 05:00 後（美股盤後公布）",
    "confirmed": "預估",
-   "eps_forecast": "$38.01",
+   "eps_forecast": "$38.22",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -48,7 +48,7 @@
    "date_us": "2027-01-19",
    "time": "公司未提供時間",
    "confirmed": "預估",
-   "eps_forecast": "$0.31",
+   "eps_forecast": "$0.30",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -75,7 +75,7 @@
    "date_us": "2027-01-27",
    "time": "公司未提供時間",
    "confirmed": "預估",
-   "eps_forecast": "$17.08",
+   "eps_forecast": "$16.98",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -548,7 +548,7 @@
    "date_us": "2026-12-17",
    "time": "約 05:00 後（美股盤後公布）",
    "confirmed": "預估",
-   "eps_forecast": "$38.01",
+   "eps_forecast": "$38.22",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -561,7 +561,7 @@
    "date_us": "2027-01-19",
    "time": "公司未提供時間",
    "confirmed": "預估",
-   "eps_forecast": "$0.31",
+   "eps_forecast": "$0.30",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {
@@ -588,7 +588,7 @@
    "date_us": "2027-01-27",
    "time": "公司未提供時間",
    "confirmed": "預估",
-   "eps_forecast": "$17.08",
+   "eps_forecast": "$16.98",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   },
   {

@@ -4,9 +4,15 @@ name: tw-models-backfill
 # and resumes from saved progress, so a late or skipped hourly schedule does not slow the backfill.
 # Each run stops before 10:20 / 13:20 / 15:20 UTC so it never blocks the daily update and its backup runs (same concurrency group).
 # Once everything is fetched, each hourly run exits within seconds.
+# 2026-12-15: the backfill is complete (each hourly run exited in ~10 s), so the hourly schedule was replaced by
+# runs on the 3 days after each quarterly-report deadline (4/1, 5/16, 8/15, 11/15), at 00:17 UTC (08:17 Taiwan,
+# far from the daily-update windows): hourly queued runs could cancel a waiting update-tw-models run (same group).
+# Those runs do the quarterly re-fetch of fin/dividends (fetch_history.apply_refresh). Manual run still works.
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: "17 0 1-3 4 *"
+    - cron: "17 0 16-18 5 *"
+    - cron: "17 0 15-17 8,11 *"
   workflow_dispatch:
 concurrency:
   group: tw-models-data
@@ -31,6 +37,15 @@ jobs:
           p = "tw-models/data/meta/backfill_state.json"
           s = json.load(open(p)) if os.path.exists(p) else {}
           done = bool(s) and all(v == 0 for v in s.get("remaining", {"x": 1}).values())
+          # quarterly refresh due? (same deadlines as fetch_history.latest_deadline; otherwise a finished
+          # backfill would skip fetch_history and the fin/dividends re-fetch would never start)
+          import datetime
+          t = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).date()
+          ld = max(x for x in (datetime.date(y, m, d) for y in (t.year - 1, t.year)
+                               for m, d in ((4, 1), (5, 16), (8, 15), (11, 15))) if x <= t).isoformat()
+          due = any(s.get("refreshed", {}).get(ds, "") < ld for ds in ("fin", "dividends"))
+          done = done and not due
+          print("latest deadline:", ld, "refreshed:", s.get("refreshed"), "refresh due:", due)
           open(os.environ["GITHUB_OUTPUT"], "a").write("done=%s\n" % ("true" if done else "false"))
           print("remaining:", s.get("remaining"))
           PY

@@ -28,6 +28,7 @@
 | `tw/closes/` | **上市全部證券每日收盤價**（每月一個檔），給台股儀表板逐日算帳戶價值 | ❌ 系統自動更新 |
 | `tw-models/` | **台股模型**：歷史資料、回測引擎、台股水位燈號、波段名單（每週五）、長期名單（每季），規則見 `docs/TW_MODELS.md`；最新名單在 `tw-models/latest/`（swing.json、long.json、core_satellite.json） | ❌ 系統自動更新 |
 | `lib/` | 各程式共用的小工具 | 要改請找 Claude |
+| `.github/workflows/morning-kick.yml` | **晨間補跑**：由外部定時服務（cron-job.org）每天早上呼叫，沒更新的收盤價／總經／匯率／燈號依序補跑，資料仍舊就寄信；設定步驟見 `docs/SETUP.md` | 要改請找 Claude |
 | `docs/SETUP.md` | **完整系統設定說明**（排程、資料來源、密鑰名稱、待辦），每次修改都會更新 | 要改請找 Claude |
 | `docs/REGIME.md` | 市場風險燈號的計分規則 | 要改請找 Claude |
 | `docs/RESEARCH_v1.1.md` | **台股模型 v1.1 研究報告**（滾動式驗證＋波段改版候選；只做研究，不影響正式規則） | ❌ 程式產生 |

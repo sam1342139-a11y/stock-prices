@@ -6,8 +6,10 @@ on:
     - cron: '20 21 * * *'
     - cron: '20 22 * * *'
   workflow_dispatch:
+# one group per workflow (was the shared write-main group): GitHub keeps only one waiting run per group,
+# so a shared group let a newly queued workflow cancel another workflow's waiting run; pushes retry instead
 concurrency:
-  group: write-main
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 permissions:
   contents: write

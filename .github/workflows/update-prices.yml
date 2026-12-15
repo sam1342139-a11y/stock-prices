@@ -7,9 +7,10 @@ on:
     # late backup 01:15 UTC (Taiwan 09:15): GitHub sometimes delays or drops early schedules for hours
     - cron: '15 1 * * 2-6'
   workflow_dispatch:
-# 與總經排程共用同一個群組：兩者排隊依序執行，避免同時寫入 main 造成推送失敗
+# one group per workflow (was the shared write-main group): GitHub keeps only one waiting run per group,
+# so a shared group let a newly queued workflow cancel another workflow's waiting run; pushes retry instead
 concurrency:
-  group: write-main
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 permissions:
   contents: write

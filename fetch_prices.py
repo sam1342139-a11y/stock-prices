@@ -22,13 +22,22 @@ def call_api(symbols):
 
 
 def fetch_group(symbols):
-    for attempt in range(3):
-        data = call_api(symbols)
-        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+    # rate limits (429 in the JSON or as HTTP status) and connection errors / timeouts are retried;
+    # if a group still fails, main() records it in problems and latest.json is still written
+    last = "rate limited"
+    for attempt in range(4):
+        if attempt:
             time.sleep(WAIT)
+        try:
+            data = call_api(symbols)
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+            last = "%s: %s" % (type(e).__name__, e)
+            continue
+        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+            last = "rate limited"
             continue
         return data
-    return {"status": "error", "message": "rate limited"}
+    return {"status": "error", "message": last}
 
 
 def main():

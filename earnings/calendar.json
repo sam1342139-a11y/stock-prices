@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15 15:29:55",
+ "generated_at_utc": "2026-12-15 16:06:46",
  "problems": [
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
   "AVGO：70 天內查不到財報或法說會日期（不估算）",
@@ -21,7 +21,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-15",
+ "today_tw": "2026-12-16",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [

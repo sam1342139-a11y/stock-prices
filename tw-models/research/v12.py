@@ -31,6 +31,7 @@ RC = json.load(open(os.path.join(HERE, "config_v12.json"), encoding="utf-8"))
 CFG = T.config()
 BOND = RC["defensive_etf"]
 FOOTER = "模型依公開資料與固定規則產生，回測不代表未來，非投資建議。"
+EMPTY = set()  # signal days on which the long list came back empty (would leave that sleeve in cash)
 
 
 # ------------------------------------------------------------------ data
@@ -87,6 +88,8 @@ def strategy(w_core, scheme, confirm, reg, rates, bond_start, cal):
             st["started"] = need = True
         if w_core < 1 and (st["picks"] is None or nxt.get(d) in rdays):
             st["picks"] = M.long_rank(d, CFG)[0]
+            if not st["picks"]:
+                EMPTY.add(d)
             need = True
         if scheme:
             if st["E"] is None:
@@ -148,6 +151,8 @@ def main():
         n = name(w, k, cf)
         res[n] = V.run(n, strategy(w, RC["regime_schemes"].get(k), cf, reg, rates, bond_start, cal), start, end, dl)
         groups[n] = g
+    if EMPTY:
+        problems.append("長期名單在 %d 個換股訊號日是空的（%s 等），那段期間衛星部位等於放現金" % (len(EMPTY), "、".join(sorted(EMPTY)[:3])))
     periods = {"full": start}
     if bond_start and bond_start > start:
         periods["bond"] = bond_start
@@ -177,9 +182,24 @@ def main():
     if not best:
         best = sorted([n for n, x in out["results"].items() if x["group"] == "B"],
                       key=lambda n: -out["results"][n]["stats"]["full"]["sharpe"])[:2]
-    V.chart({n: V.daily_returns(res[n]["curve"]) for n in show + best}, os.path.join(ROOT, "docs", "img", "RESEARCH_v12.png"))
+    chart({n: V.daily_returns(res[n]["curve"]) for n in show + best}, os.path.join(ROOT, "docs", "img", "RESEARCH_v12.png"),
+          "淨值（%s 起，對數刻度）" % start[:4])
     report(out, periods, best)
     print("done")
+
+
+def chart(curves, path, title):
+    """Same drawing as v11.chart, with a title that fits this study (no in/out-of-sample split here)."""
+    try:
+        import matplotlib.pyplot as plt
+    except Exception:
+        return
+    orig = plt.Axes.set_title
+    plt.Axes.set_title = lambda self, *a, **k: orig(self, title, **k)
+    try:
+        V.chart(curves, path)
+    finally:
+        plt.Axes.set_title = orig
 
 
 # ------------------------------------------------------------------ report (phone friendly)
@@ -194,7 +214,8 @@ def report(o, periods, featured):
          "- 期間：%s ～ %s。成本同 v1.0 回測（手續費、證交稅、滑價、隔天開盤成交）。" % (o["period"][0], o["period"][1]),
          "- 燈號調整：每月底看水位燈號，同色連續 2 個月才改總持股；沒投入的部分放 %s（含息）%s。" % (
              BOND, "；%s 上市前（%s 以前）放現金，按央行五大銀行一年期定存利率計息" % (BOND, o["bond_start"]) if o["bond_start"] and o["bond_start"] > o["period"][0] else ""),
-         "- 00719B 是美元計價的美國短天期公債 ETF，台幣報酬含匯率漲跌。水位燈號的「外資」項目 2019 年才有資料，之前的燈號少一項。", ""]
+         "- 00719B 是美元計價的美國短天期公債 ETF，台幣報酬含匯率漲跌。",
+         "- **為什麼從 2019 年起算**：長期名單 v1.0 的資料 2019 年才完整。第一次試跑從 2016 年起，發現 2016～2018 長期名單是空的（等於放現金，報酬每年約 1%），會讓組合看起來比較穩，所以改從 2019 年起算，並加上「名單空白」檢查。", ""]
     ok = [n for n, x in R.items() if x["meets_goal"]["full"]]
     L += ["## 結論", ""]
     if ok:

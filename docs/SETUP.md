@@ -30,7 +30,7 @@
 | **盤後籌碼整理** | 平日 18:30 排程內 | `tw-models/after_market.py` | `tw-models/latest/after_market.json` |
 | **33 檔觀察名單評分** | 平日 18:30 排程內 | `tw-models/models.py --screen` | `tw-models/latest/old_screen.json` |
 | **模擬資金追蹤** | 平日 18:30 排程內 | `tw-models/paper.py` | `tw-models/paper/latest.json`、`nav.csv`、`docs/PAPER.md` |
-| **波段／長期名單** | 每週五 18:30 排程內（約 18:45 完成）；手動執行也會產生 | `tw-models/models.py --latest` | `tw-models/latest/swing.json`、`long.json`、`core_satellite.json` |
+| **波段／長期名單** | 每個平日 18:30 排程內都重算（波段名單每週換一次，以最近一週的最後一個交易日計算） | `tw-models/models.py --latest` | `tw-models/latest/swing.json`、`long.json`、`core_satellite.json` |
 
 排程設定都在 `.github/workflows/`。所有排程寫入 main 時都會「先合併最新版本再推送，失敗重試 5 次」，避免互相衝突。
 每個排程各自一個 concurrency 群組（2026-12-15 起，原本幾個排程共用 `write-main`）：GitHub 同一群組只保留一個「等待中」的執行，共用群組時後排進來的排程會把別的排程擠掉（12/12 update-prices 就是這樣被取消）。
@@ -90,7 +90,7 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - **原始資料不公開**（FinMind 條款未明確允許公開轉載）：存在 GitHub Actions 快取，只公開計算結果與報告；回補排程 `tw-models-backfill` 已補完，2026-12-15 起取消每小時排程（會和 update-tw-models 共用群組、把它等待中的執行擠掉），改成只在季報期限後 3 天（4/1～3、5/16～18、8/15～17、11/15～17）台灣 08:17 各跑一次做季報重抓；可手動執行
 - 回測引擎 `tw-models/backtest.py`：隔天開盤成交、手續費 ×0.6 折、證交稅、滑價 0.1%、含息、樣本內 2019–2023／樣本外 2024～今分開報告
 - 台股水位燈號 `tw-models/latest/regime_tw.json`：5 項指標、總分換「參考水位」（樣本外擇時效果與固定比例幾乎相同：97.6% vs 97.2%）；回測報告 `docs/BACKTEST_regime_tw.md`
-- 選股模型 `tw-models/models.py`：D 波段（每週五名單、紅燈只列前 3 名）、E 長期（每季換股、同產業最多 3 檔）、F 舊篩選法（33 檔、每月前 8 名，只做回測）；回測報告 `docs/BACKTEST_swing.md`、`BACKTEST_long.md`、`BACKTEST_old_screen.md`、`BACKTEST_comparison.md`
+- 選股模型 `tw-models/models.py`：D 波段（每週一份名單，平日每天更新日期、紅燈只列前 3 名）、E 長期（每季換股、同產業最多 3 檔）、F 舊篩選法（33 檔、每月前 8 名，只做回測）；回測報告 `docs/BACKTEST_swing.md`、`BACKTEST_long.md`、`BACKTEST_old_screen.md`、`BACKTEST_comparison.md`
 - **開源套件**（`tw-models/requirements.txt`）：quantstats（進階績效報告）、pandera（欄位格式檢查）；每日排程會先安裝，裝不起來也不影響每日更新
 - **資料合理性檢查** `tw-models/sanity.py`：每日輸出 commit 前檢查；沒通過就維持前一次的檔案、在 problems 寫明原因，並開 GitHub issue。規則見 `docs/DATA_CHECKS.md`
 - 後續回測 `tw-models/extra_backtests.py`：波段低換手版 `docs/BACKTEST_swing_lowturn.md`、0050 70%＋長期 30% 組合 `docs/BACKTEST_combo.md`（手動執行，不排程）
@@ -178,5 +178,6 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
 - 排程穩定性（12/11）：美股收盤價、總經、匯率、燈號各加一次台灣 09:15～09:45 的較晚備援（GitHub 排程曾延遲 12 小時或整批沒跑）；Twelve Data 回 HTTP 429 時等一分鐘重試（共用下載函式、fetch_prices.py、收盤價檢查）；匯率單一幣別失敗時 problems 註明沿用前一次的值
+- 台股模型 v1.2 第一項（資料新鮮度）：名單改成每個交易日都產生（原本只在執行當下是週五才產生，週五排程延遲到週六就整週沒更新）；波段名單仍每週換一次，新增 signal_date；「不是週五」改放新欄位 info，不再列 problems；swing／long／core_satellite／regime_tw／paper 新增 stale_days 與 latest_trading_day，落後超過 3 個交易日才在 problems 寫「資料過舊」（tw-models/freshness.py）；after_market.json 不動
 - macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc
 - 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；美股盤中不收當天的日線（紐約時間 16:15 前，避免延遲的排程把盤中價當收盤價，12/15 曾發生；適用收盤價、收盤價檢查、風險燈號）；收盤價備援「已有新資料就略過」改成以美股收盤（UTC 21:00）後是否已更新為準；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變

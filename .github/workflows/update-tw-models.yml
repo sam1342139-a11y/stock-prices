@@ -1,6 +1,9 @@
 name: update-tw-models
 # Taiwan model data: weekdays 18:30 Taiwan (UTC 10:30). Appends today's data, refreshes SOXX/USD-TWD and regime_tw.
-# Fridays (or manual run): swing / long lists (tw-models/models.py --latest).
+# Every trading day: swing / long / core-satellite lists (tw-models/models.py --latest). The swing list itself only
+# changes weekly (ranked on the last trading day of the latest completed week, see models.week_signal_day); it used to
+# run only when the run started on a Friday (Taiwan time), so a delayed Friday run froze the lists (2026-12-11..15).
+# Last step: tw-models/freshness.py adds stale_days and flags files more than 3 trading days behind.
 # Raw data is NOT committed (FinMind terms do not clearly allow public redistribution); it lives in the Actions cache.
 # Only computed outputs (tw-models/latest/) are committed.
 on:
@@ -40,11 +43,8 @@ jobs:
           p = "tw-models/data/meta/backfill_state.json"
           s = json.load(open(p)) if os.path.exists(p) else {}
           done = bool(s) and (s.get("initial_complete") or all(v == 0 for v in s.get("remaining", {"x": 1}).values()))
-          import datetime
-          tw = datetime.datetime.utcnow() + datetime.timedelta(hours=8)
-          lists = tw.weekday() == 4 or os.environ.get("EVENT") == "workflow_dispatch"
-          open(os.environ["GITHUB_OUTPUT"], "a").write("ready=%s\nlists=%s\n" % ("true" if done else "false", "true" if lists else "false"))
-          print("backfill complete:", done, "| lists today:", lists)
+          open(os.environ["GITHUB_OUTPUT"], "a").write("ready=%s\n" % ("true" if done else "false"))
+          print("backfill complete:", done)
           PY
         env:
           EVENT: ${{ github.event_name }}
@@ -71,8 +71,8 @@ jobs:
         run: python3 tw-models/stock_analysis.py
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-      - name: swing / long lists (Fridays)
-        if: steps.chk.outputs.ready == 'true' && steps.chk.outputs.lists == 'true'
+      - name: swing / long / core-satellite lists (every trading day; swing list changes weekly)
+        if: steps.chk.outputs.ready == 'true'
         run: python3 tw-models/models.py --latest
       - name: paper trading (simulated money)
         if: steps.chk.outputs.ready == 'true'
@@ -89,6 +89,9 @@ jobs:
           git checkout HEAD -- tw-models/latest tw-models/paper
           if git cat-file -e HEAD:docs/PAPER.md 2>/dev/null; then git checkout HEAD -- docs/PAPER.md; fi
           python3 tw-models/sanity.py mark --report /tmp/sanity.json
+      - name: freshness (stale_days; problems only when more than 3 trading days behind)
+        if: ${{ !cancelled() && steps.chk.outputs.ready == 'true' }}
+        run: python3 tw-models/freshness.py
       - name: save raw data
         if: always()
         uses: actions/cache/save@v4

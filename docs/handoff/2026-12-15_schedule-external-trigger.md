@@ -18,5 +18,5 @@
 - 合併後第一個早上確認 Actions → morning-kick 有執行紀錄、latest.json asof 正確。
 - `lib/morning_kick.py` 的 NYSE 休市日只列到 2027，2027 年底要補 2028。
 - fine-grained 權杖到期前要換新。
-- fix/fetch-prices-retry 分支：使用者同意後已刪除（原 commit 4a2fe2b，內容已涵蓋）。
+- fix/fetch-prices-retry 分支：使用者同意刪除，但這邊沒有刪除分支的權限，請使用者在 GitHub → Branches 自行刪除（原 commit 4a2fe2b，內容已涵蓋）。
 - 下次季報期限（2027-04-01）後確認 tw-models-backfill 有重抓季報。

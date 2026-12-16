@@ -1,8 +1,6 @@
 {
- "generated_at_utc": "2026-12-11 07:45:01",
- "problems": [
-  "最新交易日 2026-12-10 不是週五，名單以最新交易日計算"
- ],
+ "generated_at_utc": "2026-12-16 05:25:09",
+ "problems": [],
  "sources": [
   {
    "name": "FinMind（歷史股價、本益比、法人、月營收、除權息、季報）",
@@ -13,7 +11,8 @@
    "url": "https://openapi.twse.com.tw/"
   }
  ],
- "date": "2026-12-10",
+ "date": "2026-12-15",
+ "info": [],
  "rule": "0050 占 70%、長期名單占 30%（平均分配）；每季（1、4、7、10 月 15 日後第一個交易日，與長期換股同一天）再平衡回目標比例",
  "target_allocation": [
   {
@@ -126,5 +125,7 @@
   }
  },
  "backtest_report": "docs/BACKTEST_combo.md",
- "footer": "模型依公開資料與固定規則產生，回測不代表未來，非投資建議。"
+ "footer": "模型依公開資料與固定規則產生，回測不代表未來，非投資建議。",
+ "stale_days": 0,
+ "latest_trading_day": "2026-12-15"
 }

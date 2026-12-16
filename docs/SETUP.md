@@ -18,7 +18,7 @@
 
 | 功能 | 執行時間（台灣） | 程式 | 輸出 |
 |---|---|---|---|
-| 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，已有新資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
+| 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，美股收盤後已有完整資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
 | FCN 燈號監控 | 股價抓完後自動接著執行 | `fcn-monitor/monitor.py` | 寄 Email |
 | 總經數據 | 週二～六 05:50（06:50、09:25 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
 | 總經儀表板（FCN「總經」分頁） | 同上，接在總經數據後面 | `macro/fetch_dashboard.py` | `macro/dashboard.json` |
@@ -179,4 +179,4 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
 - 排程穩定性（12/11）：美股收盤價、總經、匯率、燈號各加一次台灣 09:15～09:45 的較晚備援（GitHub 排程曾延遲 12 小時或整批沒跑）；Twelve Data 回 HTTP 429 時等一分鐘重試（共用下載函式、fetch_prices.py、收盤價檢查）；匯率單一幣別失敗時 problems 註明沿用前一次的值
 - macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc
-- 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變
+- 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；美股盤中不收當天的日線（紐約時間 16:15 前，避免延遲的排程把盤中價當收盤價，12/15 曾發生；適用收盤價、收盤價檢查、風險燈號）；收盤價備援「已有新資料就略過」改成以美股收盤（UTC 21:00）後是否已更新為準；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變

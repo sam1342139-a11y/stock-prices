@@ -87,7 +87,7 @@ def td_series(symbols, outputsize, adjust=None, start_date=None):
             data = {syms[i]: data}
         for s_, d in data.items():
             if isinstance(d, dict) and d.get("values"):
-                out[s_] = {r["datetime"]: float(r["close"]) for r in d["values"]}
+                out[s_] = {r["datetime"]: float(r["close"]) for r in d["values"] if C.us_bar_final(r["datetime"])}  # no intraday bar
     return out
 
 

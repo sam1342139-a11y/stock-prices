@@ -10,6 +10,7 @@
 - 五個原 write-main 排程改成各自的群組（`${{ github.workflow }}`）；update-macro 推送改為重試 5 次。
 - tw-models-backfill：每小時排程改為季報期限後 3 天各一次；修正「回補完成後季報重抓不會啟動」（檢查進度那步原本只看 remaining）。
 - fetch_prices.py：連線錯誤／逾時也會重試（從 fix/fetch-prices-retry 分支移植；HTTP 429 部分 #35 已處理）。
+- 12/16 追加：延遲的排程在美股盤中執行（12/15 15:45 UTC）把盤中價當 12/15 收盤價寫入、標 complete，之後的備援又因「6 小時內已更新」被略過。修正：`lib/common.py` 新增 `us_bar_final()`，紐約時間 16:15 前不收當天日線（fetch_prices.py、fcn/check_prices.py、regime/fetch_regime.py）；收盤價備援改成以 UTC 21:00 後是否已更新判斷。12/16 已手動重跑收盤價與燈號。
 - GitHub 內建排程全部保留當備援。晨間讀的檔案格式、路徑不變。
 
 ## 待辦
@@ -17,5 +18,5 @@
 - 合併後第一個早上確認 Actions → morning-kick 有執行紀錄、latest.json asof 正確。
 - `lib/morning_kick.py` 的 NYSE 休市日只列到 2027，2027 年底要補 2028。
 - fine-grained 權杖到期前要換新。
-- fix/fetch-prices-retry 分支：建議關閉不合併（內容已涵蓋），使用者同意後再刪。
+- fix/fetch-prices-retry 分支：使用者同意後已刪除（原 commit 4a2fe2b，內容已涵蓋）。
 - 下次季報期限（2027-04-01）後確認 tw-models-backfill 有重抓季報。

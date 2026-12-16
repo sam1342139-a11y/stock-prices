@@ -1,4 +1,6 @@
 import json, os, sys, time, urllib.error, urllib.request, urllib.parse, datetime
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from common import us_bar_final
 
 SYMBOLS = ["AAPL","AMAT","AMD","ARM","ASML","ASX","AVGO",
            "AMZN","CRWD","GOOG","INTC","KLAC","LITE","MSFT",
@@ -58,9 +60,14 @@ def main():
             if not d or d.get("status") != "ok" or not d.get("values"):
                 problems.append("%s no data" % s)
                 continue
-            for row in d["values"]:
+            # drop today's bar while the US session is still open (a late run would store an intraday price)
+            rows = [r for r in d["values"] if us_bar_final(r["datetime"])]
+            if not rows:
+                problems.append("%s no finished daily bar" % s)
+                continue
+            for row in rows:
                 hist.setdefault(row["datetime"], {})[s] = round(float(row["close"]), 2)
-            latest[s] = d["values"][0]["datetime"]
+            latest[s] = rows[0]["datetime"]
     asof = max(latest.values()) if latest else None
     for s in SYMBOLS:
         if s in latest and latest[s] != asof:

@@ -1,7 +1,7 @@
 name: update-prices
 on:
   schedule:
-    # 21:45 UTC (Taiwan 05:45) main run; 22:45 UTC and 01:15 UTC (Taiwan 06:45 / 09:15) backups run only if no fresh complete file from the last 6 hours
+    # 21:45 UTC (Taiwan 05:45) main run; 22:45 UTC and 01:15 UTC (Taiwan 06:45 / 09:15) backups run only if latest.json is not yet complete since the most recent US close (21:00 UTC)
     - cron: '45 21 * * 1-5'
     - cron: '45 22 * * 1-5'
     # late backup 01:15 UTC (Taiwan 09:15): GitHub sometimes delays or drops early schedules for hours
@@ -29,7 +29,13 @@ jobs:
           import datetime, json
           d = json.load(open('latest.json'))
           t = datetime.datetime.strptime(d.get('fetched_at_utc', '1970-01-01 00:00:00'), '%Y-%m-%d %H:%M:%S')
-          fresh = d.get('complete') and datetime.datetime.utcnow() - t < datetime.timedelta(hours=6)
+          # fresh = complete and fetched after the most recent 21:00 UTC (after the US close); the old
+          # "within 6 hours" rule let a delayed run during US trading hours block the later backups
+          now = datetime.datetime.utcnow()
+          close = now.replace(hour=21, minute=0, second=0, microsecond=0)
+          if close > now:
+              close -= datetime.timedelta(days=1)
+          fresh = d.get('complete') and t >= close
           print('skip=%s' % ('true' if fresh else 'false'))
           PY
       - run: python3 fetch_prices.py

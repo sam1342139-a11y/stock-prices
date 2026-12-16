@@ -1,0 +1,20 @@
+{
+ "_說明": "台股模型 v1.2 研究參數（只做研究，不影響正式規則 tw-models/config.json）。所有規則在跑之前固定，跑完不改。",
+ "start": "2016-01-04",
+ "goal": "年化報酬不低於 0050 的 85%，且最大回撤比 0050 小 5 個百分點以上",
+ "goal_cagr_ratio": 0.85,
+ "goal_mdd_better_pp": 5,
+ "core_weights": [0.5, 0.6, 0.7, 0.8],
+ "regime_schemes": {
+  "100/80/60": {"green": 1.0, "yellow": 0.8, "red": 0.6},
+  "100/70/40": {"green": 1.0, "yellow": 0.7, "red": 0.4}
+ },
+ "regime_colors": "水位燈號總分 0～2 綠、3～5 黃、6 以上紅（同正式規則 tw-models/config.json regime_tw.levels）",
+ "regime_check": "每月最後一個交易日收盤看燈號，下一個交易日開盤調整；燈號要連續 2 次（2 個月）同色才調整總持股",
+ "regime_confirm": 2,
+ "sensitivity": {"core_weight": 0.7, "confirm": 1},
+ "defensive_etf": "00719B",
+ "defensive_before_etf": "現金，按中央銀行五大銀行一年期定存固定利率（月資料）逐日計息",
+ "rebalance": "長期名單每季（1、4、7、10 月 15 日後第一個交易日）換股並再平衡回目標比例；燈號改變總持股時也再平衡；與目標差不到 2 個百分點不交易（同 v1.0 回測引擎）",
+ "costs": "同 v1.0 回測引擎（tw-models/config.json backtest：手續費 0.1425% × 6 折、證交稅股票 0.3%／ETF 0.1%、滑價 0.1%、隔天開盤成交）"
+}

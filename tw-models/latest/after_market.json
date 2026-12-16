@@ -1,8 +1,6 @@
 {
- "generated_at_utc": "2026-12-16 05:24:20",
- "problems": [
-  "資料檢查未通過（2026-12-15），本檔維持前一次的資料：tw-models/latest/core_satellite.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/long.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/regime_tw.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/swing.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/paper/latest.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）"
- ],
+ "generated_at_utc": "2026-12-16 06:17:39",
+ "problems": [],
  "sources": [
   {
    "name": "證交所 OpenAPI／三大法人買賣超（T86）、FinMind 市場層級資料",

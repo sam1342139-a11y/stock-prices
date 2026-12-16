@@ -1,8 +1,6 @@
 {
- "generated_at_utc": "2026-12-16 05:25:05",
- "problems": [
-  "資料檢查未通過（2026-12-15），本檔維持前一次的資料：tw-models/latest/core_satellite.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/long.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/regime_tw.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/swing.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/paper/latest.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）"
- ],
+ "generated_at_utc": "2026-12-16 06:18:20",
+ "problems": [],
  "sources": [
   {
    "name": "FinMind（歷史股價、本益比、法人、月營收、除權息、季報）",
@@ -18,6 +16,8 @@
  "info": [
   "波段名單每週換一次，以 2026-12-11（最近一週的最後一個交易日）收盤計算；資料已更新到 2026-12-15"
  ],
+ "status": "observe",
+ "status_note": "兩次回測（v1.0、v1.1 滾動驗證）皆未勝過 0050，僅供觀察，不建議依此操作",
  "trade_on": "下一個交易日開盤",
  "regime_total": 8,
  "red_light": true,

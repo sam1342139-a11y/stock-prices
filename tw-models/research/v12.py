@@ -175,6 +175,8 @@ def main():
             s = x["stats"][p]
             x.setdefault("meets_goal", {})[p] = bool(s and b and s["cagr_pct"] >= RC["goal_cagr_ratio"] * b["cagr_pct"]
                                                     and s["mdd_pct"] >= b["mdd_pct"] + RC["goal_mdd_better_pp"])
+    for n, r in res.items():
+        out["results"][n]["stress"] = {k: stress(r["curve"], v) for k, v in RC["stress_tests"].items()}
     json.dump(out, open(os.path.join(HERE, "results_v12.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     show = ["0050 100%", "0050 70%＋長期 30%", "長期 100%"]
     best = sorted([n for n, x in out["results"].items() if x["meets_goal"]["full"] and n not in show],
@@ -186,6 +188,25 @@ def main():
           "淨值（%s 起，對數刻度）" % start[:4])
     report(out, periods, best)
     print("done")
+
+
+def stress(curve, w):
+    """Drawdown episode: lowest NAV in [from, to] vs the highest NAV since peak_from before it; return over
+    [from, to]; trading days from the low until NAV is back at that high (None = not yet)."""
+    pts = [(d, v) for d, v in curve if w["peak_from"] <= d]
+    win = [(d, v) for d, v in pts if w["from"] <= d <= w["to"]]
+    if not win:
+        return {}
+    td, tv = min(win, key=lambda x: x[1])
+    pd, pv = max([(d, v) for d, v in pts if d <= td], key=lambda x: x[1])
+    after = [d for d, v in pts if d > td and v >= pv]
+    k = [d for d, _ in pts]
+    before = [v for d, v in curve if d < w["from"]]
+    base = before[-1] if before else win[0][1]
+    return {"peak_date": pd, "low_date": td, "drawdown_pct": round((tv / pv - 1) * 100, 2),
+            "period_return_pct": round((win[-1][1] / base - 1) * 100, 2),
+            "recovered_on": after[0] if after else None,
+            "recovery_trading_days": (k.index(after[0]) - k.index(td)) if after else None}
 
 
 def chart(curves, path, title):
@@ -251,6 +272,22 @@ def report(o, periods, featured):
     L += ["", "## 逐年報酬", "", "| 年 | " + " | ".join(pick) + " |", "|---" * (len(pick) + 1) + "|"]
     for y in years:
         L.append("| %s | %s |" % (y, " | ".join("%.1f%%" % R[n]["stats"]["full"]["yearly"].get(y, 0) for n in pick)))
+    for k in RC["stress_tests"]:
+        L += ["", "## 壓力測試：%s" % k, "",
+              "最大跌幅＝期間內最低點相對之前最高點；回到前高＝從最低點算幾個交易日（— 表示還沒回到）。", "",
+              "| 組合 | 期間報酬 | 最大跌幅 | 回到前高 |", "|---|---|---|---|"]
+        for n, x in R.items():
+            t = x["stress"][k]
+            if t:
+                L.append("| %s | %.2f%% | %.2f%% | %s |" % (n, t["period_return_pct"], t["drawdown_pct"],
+                         "%d 天" % t["recovery_trading_days"] if t["recovery_trading_days"] is not None else "—"))
+    bt = CFG["backtest"]
+    L += ["", "## 成本設定（所有組合都已扣除）", "",
+          "- 手續費 %.4f%% × %.0f 折，買賣都收" % (bt["commission_rate"] * 100, bt["commission_discount"] * 10),
+          "- 證交稅：股票 %.1f%%、ETF %.1f%%（賣出時收）" % (bt["tax_stock"] * 100, bt["tax_etf"] * 100),
+          "- 滑價 %.1f%%（買價加、賣價減）；訊號日收盤後下單，隔天開盤成交" % (bt["slippage"] * 100),
+          "- 股利再投入（用還原價）；與目標比例差不到 2 個百分點不交易",
+          "- 報告裡的年化、回撤、壓力測試數字都是扣完上述成本後的結果（引擎：tw-models/backtest.py，設定：tw-models/config.json backtest）"]
     L += ["", "## 參數敏感度", ""]
     for k in RC["regime_schemes"]:
         a = R.get(name(0.7, k, 2)); c = R.get(name(0.7, k, 1))

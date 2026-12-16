@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 00:47:11",
+ "generated_at_utc": "2026-12-16 09:44:25",
  "problems": [],
  "sources": [
   {
@@ -32,21 +32,23 @@
   }
  ],
  "date_tw": "2026-12-16",
- "total": 5,
+ "total": 6,
  "level": "黃",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
  "compared_with": "2026-12-15",
  "turned_yellow": [],
- "turned_red": [],
+ "turned_red": [
+  "VIX 恐慌指數"
+ ],
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 24.61,
-   "date": "2026-12-14",
-   "score": 1,
-   "color": "黃",
+   "value": 25.4,
+   "date": "2026-12-15",
+   "score": 2,
+   "color": "紅",
    "threshold": "<18 綠；18～25 黃；>25 紅",
    "source": "CBOE 官方 VIX 每日收盤"
   },

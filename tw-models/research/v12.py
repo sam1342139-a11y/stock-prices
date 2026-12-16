@@ -209,7 +209,7 @@ def report(o, periods, featured):
     L = ["# 台股模型 v1.2 研究（目標：報酬接近 0050、回撤明顯較小）", "",
          "> **只做研究，不改正式規則。** config.json、每日名單、模擬資金、排程都沒有動。" + FOOTER, "",
          "## 先講清楚",
-         "- **總共測 %d 組**（核心／衛星 4 組、加燈號調整 8 組、對照 2 組、敏感度 2 組；現行七三組合就是「0050 70%%＋長期 30%%」那組）。規則在跑之前寫進 `tw-models/research/config_v12.json`，跑完沒改。" % o["combinations_tested"],
+         "- **總共測 %d 組**（核心／衛星 4 組、加燈號調整 8 組、對照 2 組、敏感度 2 組；現行七三組合就是「0050 70%%＋長期 30%%」那組）。規則在跑之前寫進 `tw-models/research/config_v12.json`；跑完只改過一次起算日（原因見下），其他沒改。" % o["combinations_tested"],
          "- **評分標準**：年化報酬 ≥ 0050 的 85%%（≥ %.2f%%），**而且**最大回撤比 0050 小 5 個百分點以上（≥ %.2f%%）。" % (0.85 * b["cagr_pct"], b["mdd_pct"] + 5),
          "- 期間：%s ～ %s。成本同 v1.0 回測（手續費、證交稅、滑價、隔天開盤成交）。" % (o["period"][0], o["period"][1]),
          "- 燈號調整：每月底看水位燈號，同色連續 2 個月才改總持股；沒投入的部分放 %s（含息）%s。" % (
@@ -226,6 +226,15 @@ def report(o, periods, featured):
         ok2 = [n for n, x in R.items() if x["meets_goal"]["bond"]]
         L.append("")
         L.append("（只看 %s 起：%s）" % (o["bond_start"], "、".join(ok2) if ok2 else "也沒有組合達標"))
+    ov = [x for x in R.values() if x["group"] == "B"]
+    pl = [x for x in R.values() if x["group"] == "A"]
+    if ov and pl:
+        avg = lambda xs, k: sum(x["stats"]["full"][k] for x in xs) / len(xs)
+        L += ["", "**白話**：",
+              "- 只調核心／衛星比例（不看燈號）：平均年化 %.2f%%、最大回撤 %.2f%%。" % (avg(pl, "cagr_pct"), avg(pl, "mdd_pct")),
+              "- 加上燈號調整總持股：平均年化 %.2f%%、最大回撤 %.2f%%。回撤再小約 %.1f 個百分點，但年化少約 %.1f 個百分點，%s。" % (
+                  avg(ov, "cagr_pct"), avg(ov, "mdd_pct"), avg(ov, "mdd_pct") - avg(pl, "mdd_pct"), avg(pl, "cagr_pct") - avg(ov, "cagr_pct"),
+                  "有組合達標" if any(x["meets_goal"]["full"] for x in ov) else "所以沒有一組同時達標")]
     L += ["", "![淨值](img/RESEARCH_v12.png)", "", "## 全部組合（%s 起）" % o["period"][0], "",
           "| 組合 | 年化 | 最大回撤 | 夏普 | 年週轉 | 達標 |", "|---|---|---|---|---|---|"]
     for n, x in R.items():

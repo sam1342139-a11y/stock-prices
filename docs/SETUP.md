@@ -173,6 +173,7 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 台股儀表板改造第一步：tw/closes/（上市全部證券每日收盤價，自 2026-10-01）與 tw-models/build_dashboard.py；儀表板新增「帳戶每日價值（新算法）」與舊快照並行比較
 - 股票交易助手資料：新增 33 檔＋0050 個股分析、個股新聞標題、美股燈號併入儀表板資料檔；docs/DASHBOARD_DATA.md
 - 台股模型 v1.1 研究：tw-models/research/（v11.py、config_v11.json）、research-v11 排程（只在手動或改 RUN 檔時跑）、docs/RESEARCH_v1.1.md；正式規則 v1.0 不變
+- 台股模型 v1.2 研究（第三項）：目標改為「報酬接近 0050、回撤明顯較小」；tw-models/research/（v12.py、config_v12.json）、research-v12 排程（只在手動或改 RUN12 檔時跑，研究時另抓 00719B）、docs/RESEARCH_v1.2.md；正式規則、名單、模擬資金不變
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md
 - 總經儀表板資料檔：新增 macro/fetch_dashboard.py、macro/dashboard.json，update-macro 排程多一步；macro.json 不變

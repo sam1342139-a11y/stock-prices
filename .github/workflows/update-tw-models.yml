@@ -77,6 +77,12 @@ jobs:
       - name: paper trading (simulated money)
         if: steps.chk.outputs.ready == 'true'
         run: python3 tw-models/paper.py
+      - name: freshness before the data checks
+        # the data checks fail when an output loses a field its last committed version had; freshness.py adds
+        # stale_days / latest_trading_day, so it must run before the checks too (the run after them re-marks
+        # files kept from the previous version when a check fails)
+        if: steps.chk.outputs.ready == 'true'
+        run: python3 tw-models/freshness.py
       - name: data checks (docs/DATA_CHECKS.md)
         id: sanity
         if: steps.chk.outputs.ready == 'true'

@@ -482,6 +482,8 @@ def write_latest():
         changes = {"new": [c for c in cur if c not in prev_codes], "dropped": [c for c in prev_codes if c not in cur]}
     C.write_json("tw-models/latest/swing.json", {
         "date": d, "signal_date": sw, "info": info_msgs,
+        "status": "observe",
+        "status_note": "兩次回測（v1.0、v1.1 滾動驗證）皆未勝過 0050，僅供觀察，不建議依此操作",
         "trade_on": "下一個交易日開盤", "regime_total": reg["total"] if reg else None,
         "red_light": red, "note": "水位紅燈（總分 ≥ 6）時只列前 3 名" if red else "前 %d 名等權重" % n,
         "caution": "回測未勝過 0050，僅供觀察",

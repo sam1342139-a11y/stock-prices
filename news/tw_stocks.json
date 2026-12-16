@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15 16:04:20",
+ "generated_at_utc": "2026-12-16 09:30:36",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,36 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台股開低走高震盪2099點　台積電領軍收漲764點",
+    "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 14:48"
+   },
+   {
+    "title": "台積電遭錯殺？高盛逆勢上調獲利預測 目標價喊3500元",
+    "url": "https://news.cnyes.com/news/id/6695017",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 11:53"
+   },
+   {
+    "title": "台積電赴德州惹議 龔明鑫保證：1.6與1.4奈米根留台灣 2030年前不變",
+    "url": "https://news.cnyes.com/news/id/6694936",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 09:58"
+   },
+   {
+    "title": "台積電創對等關稅股災來新低價 台股台幣還在探底比11月慘",
+    "url": "https://news.cnyes.com/news/id/6694904",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 09:50"
+   },
+   {
+    "title": "〈台股開盤〉美國PPI超預期升息疑慮升溫 台積電跌破2000元 大盤跌逾千點失守3萬5",
+    "url": "https://news.cnyes.com/news/id/6694886",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 09:32"
+   },
    {
     "title": "〈台股盤後〉台積電跌50元退守2,000元 電金通殺大盤挫926點守3萬6",
     "url": "https://news.cnyes.com/news/id/6694216",
@@ -139,36 +169,6 @@
     "url": "https://news.cnyes.com/news/id/6689914",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-11 08:00"
-   },
-   {
-    "title": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
-    "url": "https://news.cnyes.com/news/id/6684487",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-11 05:10"
-   },
-   {
-    "title": "營收速報  - 台積電(2330)11月營收5,619.07億元年增率高達63.53％",
-    "url": "https://news.cnyes.com/news/id/6688451",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 17:53"
-   },
-   {
-    "title": "機器人突然全面暴漲！下一波主流股要換人了？台積電、升息藏著什麼訊號？",
-    "url": "https://news.cnyes.com/news/id/6688371",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 17:38"
-   },
-   {
-    "title": "法人動向｜外資賣台積電105億、轉買聯發科57億博通財報後AI資金換手",
-    "url": "https://news.cnyes.com/news/id/6688369",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 17:30"
-   },
-   {
-    "title": "集邦：Q3全球前十大晶圓代工產值創高 台積電市占飆74%穩居霸主 世界先進、力積電營收齊步增",
-    "url": "https://news.cnyes.com/news/id/6688353",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 17:23"
    }
   ],
   "2454": [
@@ -239,12 +239,6 @@
     "url": "https://news.cnyes.com/news/id/6689957",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-11 08:23"
-   },
-   {
-    "title": "中國智慧機10月出貨大增41% 高盛看好7檔供應鏈、鴻海列強力買入",
-    "url": "https://news.cnyes.com/news/id/6685559",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 12:14"
    }
   ],
   "2382": [
@@ -261,7 +255,14 @@
     "published_tw": "2026-12-10 22:00"
    }
   ],
-  "2303": [],
+  "2303": [
+   {
+    "title": "聯電攜手Silicon Box　推進面板級封裝解決方案",
+    "url": "https://www.cna.com.tw/news/afe/202612160181.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 14:58"
+   }
+  ],
   "2308": [
    {
     "title": "大漲快1000點 台積電、聯發科、台達電、鴻海、廣達今天能追嗎?",
@@ -291,6 +292,12 @@
    }
   ],
   "2881": [
+   {
+    "title": "〈台股盤前要聞〉富邦金11月所得稅費用高獲利僅2.2億元、國泰台大估明年GDP成長5.1%",
+    "url": "https://news.cnyes.com/news/id/6684586",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 05:10"
+   },
    {
     "title": "富邦金11月僅賺2.2億元有原因！前11月保留盈餘影響數達2663億元、每股18.73元",
     "url": "https://news.cnyes.com/news/id/6694409",
@@ -501,6 +508,12 @@
   ],
   "2345": [
    {
+    "title": "止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕",
+    "url": "https://news.cnyes.com/news/id/6695098",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 17:07"
+   },
+   {
     "title": "美國資安推進後量子密碼 集邦點名智邦、中磊、合勤控等臺系網通廠受惠升級潮",
     "url": "https://news.cnyes.com/news/id/6691309",
     "source": "鉅亨網 台股",
@@ -531,12 +544,6 @@
     "url": "https://news.cnyes.com/news/id/6690764",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-11 16:10"
-   },
-   {
-    "title": "華碩Healthcare AI Agent打通醫療數據斷點 革新健康照護模式",
-    "url": "https://news.cnyes.com/news/id/6685840",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 13:00"
    }
   ],
   "2379": [],
@@ -560,18 +567,6 @@
     "url": "https://news.cnyes.com/news/id/6686436",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-09 19:26"
-   },
-   {
-    "title": "長榮航共享帳戶服務上線 無限萬哩遊會員開放哩程共享",
-    "url": "https://news.cnyes.com/news/id/6685583",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 11:14"
-   },
-   {
-    "title": "營收速報  - 長榮(2603)11月營收507.25億元年增率高達83.57％",
-    "url": "https://news.cnyes.com/news/id/6685445",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 08:22"
    }
   ],
   "3008": [],
@@ -608,6 +603,12 @@
    }
   ],
   "6669": [
+   {
+    "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
+    "url": "https://news.cnyes.com/news/id/6684681",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 12:36"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：緯穎(6669-TW)EPS預估上修至137.78元，預估目標價為2600元",
     "url": "https://news.cnyes.com/news/id/6692351",

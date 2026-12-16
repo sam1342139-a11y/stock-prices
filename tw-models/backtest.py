@@ -110,15 +110,24 @@ class Broker:
         return {c: p["shares"] * (self.price(c, date) or 0) / n for c, p in self.pos.items()} if n else {}
 
 
-def run(strategy, start, end, bt=None, delisted=None):
-    """strategy(date, broker) -> list of orders, called after each close. Returns result dict."""
+def run(strategy, start, end, bt=None, delisted=None, contributions=None):
+    """strategy(date, broker) -> list of orders, called after each close. Returns result dict.
+    contributions: optional {date: amount} of new money added to cash before that day's open (research use;
+    default None leaves every existing result unchanged). Flows are returned as result["flows"]."""
     bt = bt or T.config()["backtest"]
     br = Broker(bt)
     cal = T.calendar(start, end)
     pending, curve, exposure = [], [], []
     delisted = delisted or {}
     daily_rate = float(bt.get("cash_interest", 0) or 0) / 252.0
+    contributions = contributions or {}
+    flows = []
     for d in cal:
+        # 0a) new money (only when contributions are given)
+        amt = contributions.get(d)
+        if amt:
+            br.cash += amt
+            flows.append((d, float(amt)))
         # 0) cash interest (per trading day, simple daily accrual of the annual rate / 252)
         if daily_rate and br.cash > 0:
             br.cash *= 1 + daily_rate
@@ -151,7 +160,7 @@ def run(strategy, start, end, bt=None, delisted=None):
         # 3) new signals
         pending += strategy(d, br) or []
     return {"curve": curve, "trades": br.trades, "sell_notional": br.sell_notional, "fees": br.fees, "slippage": br.slip,
-            "initial": float(bt["initial_capital"]), "exposure": exposure}
+            "initial": float(bt["initial_capital"]), "exposure": exposure, "flows": flows}
 
 
 def target_orders(br, date, targets, reason=""):

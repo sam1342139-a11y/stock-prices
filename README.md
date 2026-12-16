@@ -26,7 +26,7 @@
 | `fx/` | **匯率位置**：美元、澳幣、日圓兌台幣與澳幣兌美元，在近 1／3／5 年的高低位置 | ❌ 系統自動更新 |
 | `regime/` | **市場風險燈號**：7 項指標的綠／黃／紅燈號與總分，規則見 `docs/REGIME.md` | ❌ 系統自動更新 |
 | `tw/closes/` | **上市全部證券每日收盤價**（每月一個檔），給台股儀表板逐日算帳戶價值 | ❌ 系統自動更新 |
-| `tw-models/` | **台股模型**：歷史資料、回測引擎、台股水位燈號、波段名單（每週一份，平日每天更新）、長期名單（每季），規則見 `docs/TW_MODELS.md`；最新名單在 `tw-models/latest/`（swing.json、long.json、core_satellite.json） | ❌ 系統自動更新 |
+| `tw-models/` | **台股模型**：歷史資料、回測引擎、台股水位燈號、波段名單（觀察用，每週一份，平日每天更新）、長期名單（每季），規則見 `docs/TW_MODELS.md`；最新名單在 `tw-models/latest/`（swing.json、long.json、core_satellite.json） | ❌ 系統自動更新 |
 | `lib/` | 各程式共用的小工具 | 要改請找 Claude |
 | `.github/workflows/morning-kick.yml` | **晨間補跑**：由外部定時服務（cron-job.org）每天早上呼叫，沒更新的收盤價／總經／匯率／燈號依序補跑，資料仍舊就寄信；設定步驟見 `docs/SETUP.md` | 要改請找 Claude |
 | `docs/SETUP.md` | **完整系統設定說明**（排程、資料來源、密鑰名稱、待辦），每次修改都會更新 | 要改請找 Claude |

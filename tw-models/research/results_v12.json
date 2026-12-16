@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 05:34:43",
+ "generated_at_utc": "2026-12-16 06:01:57",
  "problems": [],
  "sources": [
   {
@@ -53,6 +53,24 @@
    },
    "meets_goal": {
     "full": true
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -23.0,
+     "period_return_pct": -9.26,
+     "recovered_on": "2023-03-23",
+     "recovery_trading_days": 96
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -27.65,
+     "period_return_pct": -2.68,
+     "recovered_on": "2020-07-06",
+     "recovery_trading_days": 72
+    }
    }
   },
   "0050 60%＋長期 40%": {
@@ -89,6 +107,24 @@
    },
    "meets_goal": {
     "full": true
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -25.24,
+     "period_return_pct": -11.77,
+     "recovered_on": "2023-05-16",
+     "recovery_trading_days": 130
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -27.65,
+     "period_return_pct": -2.94,
+     "recovered_on": "2020-07-06",
+     "recovery_trading_days": 72
+    }
    }
   },
   "0050 70%＋長期 30%": {
@@ -125,6 +161,24 @@
    },
    "meets_goal": {
     "full": true
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -27.56,
+     "period_return_pct": -14.3,
+     "recovered_on": "2023-05-26",
+     "recovery_trading_days": 138
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -27.71,
+     "period_return_pct": -3.24,
+     "recovered_on": "2020-07-08",
+     "recovery_trading_days": 74
+    }
    }
   },
   "0050 80%＋長期 20%": {
@@ -161,6 +215,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -29.7,
+     "period_return_pct": -16.6,
+     "recovered_on": "2023-06-13",
+     "recovery_trading_days": 150
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -27.85,
+     "period_return_pct": -3.57,
+     "recovered_on": "2020-07-08",
+     "recovery_trading_days": 74
+    }
    }
   },
   "0050 50%＋長期 50%・燈號 100/80/60": {
@@ -197,6 +269,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-26",
+     "drawdown_pct": -14.44,
+     "period_return_pct": -6.52,
+     "recovered_on": "2023-04-06",
+     "recovery_trading_days": 102
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -24.52,
+     "period_return_pct": -3.94,
+     "recovered_on": "2020-07-21",
+     "recovery_trading_days": 83
+    }
    }
   },
   "0050 50%＋長期 50%・燈號 100/70/40": {
@@ -233,6 +323,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-07-12",
+     "drawdown_pct": -10.44,
+     "period_return_pct": -4.01,
+     "recovered_on": "2023-03-31",
+     "recovery_trading_days": 175
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -23.32,
+     "period_return_pct": -5.06,
+     "recovered_on": "2020-07-27",
+     "recovery_trading_days": 87
+    }
    }
   },
   "0050 60%＋長期 40%・燈號 100/80/60": {
@@ -269,6 +377,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -15.95,
+     "period_return_pct": -8.05,
+     "recovered_on": "2023-05-17",
+     "recovery_trading_days": 131
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -25.18,
+     "period_return_pct": -4.31,
+     "recovered_on": "2020-07-21",
+     "recovery_trading_days": 83
+    }
    }
   },
   "0050 60%＋長期 40%・燈號 100/70/40": {
@@ -305,6 +431,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-07-12",
+     "drawdown_pct": -12.1,
+     "period_return_pct": -5.87,
+     "recovered_on": "2023-05-18",
+     "recovery_trading_days": 205
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -22.99,
+     "period_return_pct": -4.76,
+     "recovered_on": "2020-07-22",
+     "recovery_trading_days": 84
+    }
    }
   },
   "0050 70%＋長期 30%・燈號 100/80/60": {
@@ -341,6 +485,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -17.48,
+     "period_return_pct": -9.18,
+     "recovered_on": "2023-05-25",
+     "recovery_trading_days": 137
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -24.04,
+     "period_return_pct": -3.82,
+     "recovered_on": "2020-07-17",
+     "recovery_trading_days": 81
+    }
    }
   },
   "0050 70%＋長期 30%・燈號 100/70/40": {
@@ -377,6 +539,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-07-12",
+     "drawdown_pct": -12.93,
+     "period_return_pct": -7.74,
+     "recovered_on": "2023-06-02",
+     "recovery_trading_days": 216
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -22.13,
+     "period_return_pct": -4.61,
+     "recovered_on": "2020-07-21",
+     "recovery_trading_days": 83
+    }
    }
   },
   "0050 80%＋長期 20%・燈號 100/80/60": {
@@ -413,6 +593,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -18.1,
+     "period_return_pct": -11.14,
+     "recovered_on": "2023-07-13",
+     "recovery_trading_days": 170
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -24.72,
+     "period_return_pct": -5.94,
+     "recovered_on": "2020-07-27",
+     "recovery_trading_days": 87
+    }
    }
   },
   "0050 80%＋長期 20%・燈號 100/70/40": {
@@ -449,6 +647,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-07-06",
+     "drawdown_pct": -12.85,
+     "period_return_pct": -7.83,
+     "recovered_on": "2023-06-13",
+     "recovery_trading_days": 227
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -23.08,
+     "period_return_pct": -6.29,
+     "recovered_on": "2020-07-27",
+     "recovery_trading_days": 87
+    }
    }
   },
   "0050 100%": {
@@ -485,6 +701,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -33.96,
+     "period_return_pct": -21.37,
+     "recovered_on": "2024-02-15",
+     "recovery_trading_days": 313
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -28.22,
+     "period_return_pct": -4.26,
+     "recovered_on": "2020-07-13",
+     "recovery_trading_days": 77
+    }
    }
   },
   "長期 100%": {
@@ -521,6 +755,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-03-03",
+     "low_date": "2022-10-26",
+     "drawdown_pct": -14.35,
+     "period_return_pct": 4.23,
+     "recovered_on": "2022-12-14",
+     "recovery_trading_days": 35
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2019-07-25",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -30.77,
+     "period_return_pct": -2.82,
+     "recovered_on": "2020-08-06",
+     "recovery_trading_days": 95
+    }
    }
   },
   "0050 70%＋長期 30%・燈號 100/80/60（連 1 次就調）": {
@@ -557,6 +809,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -17.55,
+     "period_return_pct": -10.04,
+     "recovered_on": "2023-06-02",
+     "recovery_trading_days": 143
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -24.43,
+     "period_return_pct": -5.67,
+     "recovered_on": "2020-07-21",
+     "recovery_trading_days": 83
+    }
    }
   },
   "0050 70%＋長期 30%・燈號 100/70/40（連 1 次就調）": {
@@ -593,6 +863,24 @@
    },
    "meets_goal": {
     "full": false
+   },
+   "stress": {
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-07-12",
+     "drawdown_pct": -12.99,
+     "period_return_pct": -8.2,
+     "recovered_on": "2023-05-26",
+     "recovery_trading_days": 211
+    },
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -22.66,
+     "period_return_pct": -6.81,
+     "recovered_on": "2020-07-21",
+     "recovery_trading_days": 83
+    }
    }
   }
  }

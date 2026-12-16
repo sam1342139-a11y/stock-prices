@@ -1,4 +1,6 @@
 import json, os, sys, time, urllib.error, urllib.request, urllib.parse, datetime
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from common import us_bar_final
 
 SYMBOLS = ["AAPL","AMAT","AMD","ARM","ASML","ASX","AVGO",
            "AMZN","CRWD","GOOG","INTC","KLAC","LITE","MSFT",
@@ -22,13 +24,22 @@ def call_api(symbols):
 
 
 def fetch_group(symbols):
-    for attempt in range(3):
-        data = call_api(symbols)
-        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+    # rate limits (429 in the JSON or as HTTP status) and connection errors / timeouts are retried;
+    # if a group still fails, main() records it in problems and latest.json is still written
+    last = "rate limited"
+    for attempt in range(4):
+        if attempt:
             time.sleep(WAIT)
+        try:
+            data = call_api(symbols)
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+            last = "%s: %s" % (type(e).__name__, e)
+            continue
+        if isinstance(data, dict) and data.get("status") == "error" and data.get("code") == 429:
+            last = "rate limited"
             continue
         return data
-    return {"status": "error", "message": "rate limited"}
+    return {"status": "error", "message": last}
 
 
 def main():
@@ -49,9 +60,14 @@ def main():
             if not d or d.get("status") != "ok" or not d.get("values"):
                 problems.append("%s no data" % s)
                 continue
-            for row in d["values"]:
+            # drop today's bar while the US session is still open (a late run would store an intraday price)
+            rows = [r for r in d["values"] if us_bar_final(r["datetime"])]
+            if not rows:
+                problems.append("%s no finished daily bar" % s)
+                continue
+            for row in rows:
                 hist.setdefault(row["datetime"], {})[s] = round(float(row["close"]), 2)
-            latest[s] = d["values"][0]["datetime"]
+            latest[s] = rows[0]["datetime"]
     asof = max(latest.values()) if latest else None
     for s in SYMBOLS:
         if s in latest and latest[s] != asof:

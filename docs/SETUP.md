@@ -18,7 +18,7 @@
 
 | 功能 | 執行時間（台灣） | 程式 | 輸出 |
 |---|---|---|---|
-| 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，已有新資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
+| 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，美股收盤後已有完整資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
 | FCN 燈號監控 | 股價抓完後自動接著執行 | `fcn-monitor/monitor.py` | 寄 Email |
 | 總經數據 | 週二～六 05:50（06:50、09:25 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
 | 總經儀表板（FCN「總經」分頁） | 同上，接在總經數據後面 | `macro/fetch_dashboard.py` | `macro/dashboard.json` |
@@ -33,6 +33,17 @@
 | **波段／長期名單** | 每週五 18:30 排程內（約 18:45 完成）；手動執行也會產生 | `tw-models/models.py --latest` | `tw-models/latest/swing.json`、`long.json`、`core_satellite.json` |
 
 排程設定都在 `.github/workflows/`。所有排程寫入 main 時都會「先合併最新版本再推送，失敗重試 5 次」，避免互相衝突。
+每個排程各自一個 concurrency 群組（2026-12-15 起，原本幾個排程共用 `write-main`）：GitHub 同一群組只保留一個「等待中」的執行，共用群組時後排進來的排程會把別的排程擠掉（12/12 update-prices 就是這樣被取消）。
+
+### 晨間補跑（外部定時服務觸發，2026-12-15 起）
+GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整批沒觸發，所以早上改由**外部定時服務（cron-job.org）**呼叫 `morning-kick` 工作流程；GitHub 內建排程保留當備援（重複執行沒關係，資料已新會自動略過）。
+- `morning-kick`（`lib/morning_kick.py`）：檢查 `latest.json`、`macro/macro.json`、`fx/position.json`、`regime/regime.json` 是否在今天台灣 05:00 之後更新過；沒有的依序觸發 update-prices → update-macro → update-fx → update-regime（一個跑完再下一個，避免撞 Twelve Data 每分鐘額度）。最後檢查 `latest.json` 是否 `complete` 且資料日＝前一個美股交易日（跳過週末與 NYSE 休市日，休市日清單在程式裡，每年底要補下一年），不是就寄信提醒。手動執行可勾「force」全部重跑。不寫入任何檔案。
+- 外部服務設定（只做一次，權杖不放進存放庫）：
+  1. GitHub → 右上頭像 → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token：Repository access 選 **Only select repositories → stock-prices**；Permissions → Repository permissions → **Actions: Read and write**（其他都不要開）；期限建議 1 年，到期前要換新。
+  2. cron-job.org 註冊 → Create cronjob：URL `https://api.github.com/repos/sam1342139-a11y/stock-prices/actions/workflows/morning-kick.yml/dispatches`；Schedule 選自訂，時區 **Asia/Taipei**，星期二～星期六，**05:40**；Advanced → Request method **POST**；Headers：`Authorization: Bearer <權杖>`、`Accept: application/vnd.github+json`、`X-GitHub-Api-Version: 2022-11-28`；Request body：`{"ref":"main"}`。
+  3. 再建一個一樣的，時間 **06:50**（第二次檢查；第一次已補好就只檢查不重跑）。
+  4. 成功時 GitHub 回 204（cron-job.org 會顯示成功）；可在 GitHub → Actions → morning-kick 看到執行紀錄。
+- 限制：外部服務本身沒呼叫成功時不會寄信（GitHub 內建排程仍是備援）；權杖到期要記得換。
 共用工具在 `lib/common.py`。
 
 ## 各功能說明
@@ -76,7 +87,7 @@
 ### 台股模型（tw-models/）
 - **完整規則見 `docs/TW_MODELS.md`**；參數在 `tw-models/config.json`
 - 歷史資料（2019 起，暖身資料 2014 起）：FinMind 一次性回補（證交所網站會封鎖雲端主機的大量抓取）；之後每日 18:30 用證交所 OpenAPI 累加
-- **原始資料不公開**（FinMind 條款未明確允許公開轉載）：存在 GitHub Actions 快取，只公開計算結果與報告；回補排程 `tw-models-backfill` 每小時檢查一次，每次最多連續跑約 5.5 小時（18:20、21:20、23:20 前停下，不擋每日更新）
+- **原始資料不公開**（FinMind 條款未明確允許公開轉載）：存在 GitHub Actions 快取，只公開計算結果與報告；回補排程 `tw-models-backfill` 已補完，2026-12-15 起取消每小時排程（會和 update-tw-models 共用群組、把它等待中的執行擠掉），改成只在季報期限後 3 天（4/1～3、5/16～18、8/15～17、11/15～17）台灣 08:17 各跑一次做季報重抓；可手動執行
 - 回測引擎 `tw-models/backtest.py`：隔天開盤成交、手續費 ×0.6 折、證交稅、滑價 0.1%、含息、樣本內 2019–2023／樣本外 2024～今分開報告
 - 台股水位燈號 `tw-models/latest/regime_tw.json`：5 項指標、總分換「參考水位」（樣本外擇時效果與固定比例幾乎相同：97.6% vs 97.2%）；回測報告 `docs/BACKTEST_regime_tw.md`
 - 選股模型 `tw-models/models.py`：D 波段（每週五名單、紅燈只列前 3 名）、E 長期（每季換股、同產業最多 3 檔）、F 舊篩選法（33 檔、每月前 8 名，只做回測）；回測報告 `docs/BACKTEST_swing.md`、`BACKTEST_long.md`、`BACKTEST_old_screen.md`、`BACKTEST_comparison.md`
@@ -168,3 +179,4 @@
 - 總經儀表板第二階段：加入台灣 15 個指標（macro/fetch_dashboard_tw.py），groups 加 region（US／TW）；update-macro 的儀表板步驟加 FINMIND_TOKEN
 - 排程穩定性（12/11）：美股收盤價、總經、匯率、燈號各加一次台灣 09:15～09:45 的較晚備援（GitHub 排程曾延遲 12 小時或整批沒跑）；Twelve Data 回 HTTP 429 時等一分鐘重試（共用下載函式、fetch_prices.py、收盤價檢查）；匯率單一幣別失敗時 problems 註明沿用前一次的值
 - macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc
+- 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；美股盤中不收當天的日線（紐約時間 16:15 前，避免延遲的排程把盤中價當收盤價，12/15 曾發生；適用收盤價、收盤價檢查、風險燈號）；收盤價備援「已有新資料就略過」改成以美股收盤（UTC 21:00）後是否已更新為準；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變

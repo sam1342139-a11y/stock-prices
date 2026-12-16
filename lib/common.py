@@ -40,6 +40,17 @@ def tw_today():
     return utc_now().astimezone(TW).date()
 
 
+def us_bar_final(date_str, now=None):
+    """False for a US-stock daily bar whose session has not finished yet (bar date = today in New York
+    and New York time is before 16:15). A delayed run during US trading hours would otherwise store an
+    intraday price as that day's close. Bars from earlier days are always final."""
+    from zoneinfo import ZoneInfo
+    ny = (now or datetime.datetime.now(datetime.timezone.utc)).astimezone(ZoneInfo("America/New_York"))
+    if date_str[:10] != ny.date().isoformat():
+        return True
+    return (ny.hour, ny.minute) >= (16, 15)
+
+
 def http_get(url, headers=None, retries=3, timeout=60):
     h = {"User-Agent": UA}
     h.update(headers or {})

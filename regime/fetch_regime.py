@@ -48,7 +48,8 @@ def vix_series():
 
 def td_closes(symbol, n):
     data = C.twelvedata("time_series", symbol=symbol, interval="1day", outputsize=n)
-    return sorted((v["datetime"][:10], float(v["close"])) for v in data.get("values", []))
+    return sorted((v["datetime"][:10], float(v["close"])) for v in data.get("values", [])
+                  if C.us_bar_final(v["datetime"]))  # no intraday bar for US symbols
 
 
 def phi(x):

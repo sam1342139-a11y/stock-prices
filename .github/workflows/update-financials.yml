@@ -11,8 +11,10 @@ on:
         description: '臨時查詢的台股代號（空白分隔，留空＝追蹤清單）'
         required: false
         default: ''
+# one group per workflow (was the shared write-main group): GitHub keeps only one waiting run per group,
+# so a shared group let a newly queued workflow cancel another workflow's waiting run; pushes retry instead
 concurrency:
-  group: write-main
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 permissions:
   contents: write

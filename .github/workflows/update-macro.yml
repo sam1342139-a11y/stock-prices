@@ -1,6 +1,5 @@
 name: update-macro
 # 每個平日 UTC 21:50（台灣時間週二～週六 05:50）抓總經數據，22:50 備援
-# 與每日股價排程（06:30）共用同一個 concurrency 群組：兩者排隊依序執行，不會同時寫入造成衝突
 on:
   schedule:
     # 21:50 UTC main, 22:50 UTC backup (Taiwan 05:50 / 06:50), so data is committed well before 07:15
@@ -9,8 +8,10 @@ on:
     # late backup 01:25 UTC (Taiwan 09:25) in case GitHub delays or drops the early schedules
     - cron: '25 1 * * 2-6'
   workflow_dispatch:
+# one group per workflow (was the shared write-main group): GitHub keeps only one waiting run per group,
+# so a shared group let a newly queued workflow cancel another workflow's waiting run; pushes retry instead
 concurrency:
-  group: write-main
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -35,5 +36,8 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add macro/macro.json macro/dashboard.json
           git commit -m "update macro" || exit 0
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

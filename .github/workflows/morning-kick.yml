@@ -1,0 +1,35 @@
+name: morning-kick
+# Morning catch-up, started from OUTSIDE GitHub (cron-job.org, Taiwan time Tue-Sat ~05:40 and ~06:50),
+# because GitHub's own schedule was 12-15 hours late or skipped in 2026-12.
+# lib/morning_kick.py dispatches update-prices -> update-macro -> update-fx -> update-regime one after another,
+# but only those whose file was not refreshed this morning (after 05:00 Taiwan time); then it checks that
+# latest.json is complete and dated the previous US trading day, and mails if not. It commits nothing.
+# The external service needs a fine-grained token limited to this repository with "Actions: Read and write";
+# the token lives only in the external service, never in this repository (see docs/SETUP.md).
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "rerun all four even if the files are already fresh"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: morning-kick
+  cancel-in-progress: false
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 lib/morning_kick.py ${{ inputs.force && '--force' || '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}

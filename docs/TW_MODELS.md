@@ -294,4 +294,5 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 - `tw-models/paper/latest.json`（每個交易日：模擬資金三組的淨值與持股）
 - `tw-models/latest/core_satellite.json`（每個交易日：0050 70%＋長期 30% 目標配置、下次再平衡日、回測摘要）
 - 新鮮度（2026-12-16 起，`tw-models/freshness.py`）：swing、long、core_satellite、regime_tw、paper/latest.json 都有 `stale_days`（資料日落後最新台股交易日幾個交易日）與 `latest_trading_day`；超過 3 個交易日才在 `problems` 寫「資料過舊」。after_market.json 不加（晨間讀取格式不變）
+- `tw-models/latest/market_overview.json`（2026-12-16 起，每個交易日，`tw-models/market_overview.py`）：FCN「台股」分頁的大盤總覽。`index`：加權指數對季線（60 日）、年線（240 日）乖離；`chips`：外資、投信當日／近 5 日／近 20 日買賣超（億元）、融資餘額與近 20 日變化；`breadth`：上市個股站上 20 日線比例（附近 20 日走勢）與站上 60 日線比例；`data_health`：各輸出檔 stale_days 的總燈號（全部 0～1 天綠、2～3 天黃、超過 3 天紅）與落後的檔案
 - 頁尾註明：「模型依公開資料與固定規則產生，回測不代表未來，非投資建議。」

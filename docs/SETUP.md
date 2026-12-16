@@ -30,6 +30,7 @@
 | **盤後籌碼整理** | 平日 18:30 排程內 | `tw-models/after_market.py` | `tw-models/latest/after_market.json` |
 | **33 檔觀察名單評分** | 平日 18:30 排程內 | `tw-models/models.py --screen` | `tw-models/latest/old_screen.json` |
 | **模擬資金追蹤** | 平日 18:30 排程內 | `tw-models/paper.py` | `tw-models/paper/latest.json`、`nav.csv`、`docs/PAPER.md` |
+| **大盤總覽** | 每個平日 18:30 排程內 | `tw-models/market_overview.py` | `tw-models/latest/market_overview.json`（大盤位置、籌碼、市場寬度、資料健康燈號） |
 | **波段／長期名單** | 每個平日 18:30 排程內都重算（波段名單每週換一次，以最近一週的最後一個交易日計算） | `tw-models/models.py --latest` | `tw-models/latest/swing.json`、`long.json`、`core_satellite.json` |
 
 排程設定都在 `.github/workflows/`。所有排程寫入 main 時都會「先合併最新版本再推送，失敗重試 5 次」，避免互相衝突。
@@ -174,6 +175,7 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 股票交易助手資料：新增 33 檔＋0050 個股分析、個股新聞標題、美股燈號併入儀表板資料檔；docs/DASHBOARD_DATA.md
 - 台股模型 v1.1 研究：tw-models/research/（v11.py、config_v11.json）、research-v11 排程（只在手動或改 RUN 檔時跑）、docs/RESEARCH_v1.1.md；正式規則 v1.0 不變
 - 台股模型 v1.2 研究（第三項）：目標改為「報酬接近 0050、回撤明顯較小」；tw-models/research/（v12.py、config_v12.json）、research-v12 排程（只在手動或改 RUN12 檔時跑，研究時另抓 00719B）、docs/RESEARCH_v1.2.md；正式規則、名單、模擬資金不變
+- 台股儀表板大盤總覽（優化第 2 項）：新增 tw-models/latest/market_overview.json（加權指數對季線／年線、外資投信買賣超、融資、站上 20／60 日線比例、資料健康燈號），update-tw-models 排程多一步（失敗不影響其他輸出）；現有檔案欄位不變
 - v1.2 研究補充：2022 空頭與 2020 疫情急跌壓力測試（最大跌幅、期間報酬、回到前高天數）、成本設定說明，寫在 docs/RESEARCH_v1.2.md
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md

@@ -92,6 +92,10 @@ jobs:
       - name: freshness (stale_days; problems only when more than 3 trading days behind)
         if: ${{ !cancelled() && steps.chk.outputs.ready == 'true' }}
         run: python3 tw-models/freshness.py
+      - name: market overview (FCN 台股 tab, new file tw-models/latest/market_overview.json)
+        if: ${{ !cancelled() && steps.chk.outputs.ready == 'true' }}
+        continue-on-error: true
+        run: python3 tw-models/market_overview.py
       - name: save raw data
         if: always()
         uses: actions/cache/save@v4

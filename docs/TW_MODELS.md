@@ -157,7 +157,7 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 
 ---
 
-## D. 波段（swing）（`tw-models/latest/swing.json`，每週五）
+## D. 波段（swing）（`tw-models/latest/swing.json`，每週一份名單，平日每天更新）
 參數在 `config.json` 的 `swing`。
 
 **選股池**：上市普通股（含 2019 年後下市股），股價 > 10 元、近 20 日平均成交量 > 1,000 張。
@@ -240,7 +240,7 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 - 出場 A 搭配每月重排很差：A 的出場很頻繁，但每月才補股票，現金閒置很久。
 
 ### 2. 組合：0050 70%＋長期 30%（每季再平衡）→ `tw-models/latest/core_satellite.json`
-每週五與名單一起更新：目標配置（0050 70%、長期名單 8 檔各 3.75%）、上次與下次再平衡日（與長期換股同一天）、回測摘要（樣本內／外的總報酬、最大回撤、夏普值，含 0050 與長期 100% 對照）。
+每個交易日與名單一起更新：目標配置（0050 70%、長期名單 8 檔各 3.75%）、上次與下次再平衡日（與長期換股同一天）、回測摘要（樣本內／外的總報酬、最大回撤、夏普值，含 0050 與長期 100% 對照）。
 | | 0050 70%＋長期 30% | 長期 100% | 0050 100% |
 |---|---|---|---|
 | 樣本內 總報酬 | 134.7% | 170.0% | 118.6% |
@@ -285,10 +285,11 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 
 ## 輸出給理專助手讀
 - `tw-models/latest/regime_tw.json`（每個交易日；整體燈號 `overall_light`；`reference_exposure_pct` = 參考水位，回測擇時效果不明顯）
-- `tw-models/latest/swing.json`（每週五：名單、上榜原因、預估停損價 `stop_price_est`（訊號日收盤 × 0.92，實際以進場成交價 × 0.92）、20 日均線、新進／剔除；`caution`：回測未勝過 0050，僅供觀察）
+- `tw-models/latest/swing.json`（每週一份名單、平日每天更新；`date` 是資料日，`signal_date` 是名單計算日（最近一週的最後一個交易日），`info` 是一般說明（不是問題）；名單、上榜原因、預估停損價 `stop_price_est`（訊號日收盤 × 0.92，實際以進場成交價 × 0.92）、20 日均線、新進／剔除；`caution`：回測未勝過 0050，僅供觀察）
 - `tw-models/latest/long.json`（每季：名單、產業、上榜原因、下次換股日、新進／剔除）
 - `tw-models/latest/after_market.json`（每個交易日：三大法人、融資餘額、個股法人買賣超排行）
 - `tw-models/latest/old_screen.json`（每個交易日：33 檔固定名單的 4 項評分，與 §F 同規則）
 - `tw-models/paper/latest.json`（每個交易日：模擬資金三組的淨值與持股）
-- `tw-models/latest/core_satellite.json`（每週五：0050 70%＋長期 30% 目標配置、下次再平衡日、回測摘要）
+- `tw-models/latest/core_satellite.json`（每個交易日：0050 70%＋長期 30% 目標配置、下次再平衡日、回測摘要）
+- 新鮮度（2026-12-16 起，`tw-models/freshness.py`）：swing、long、core_satellite、regime_tw、paper/latest.json 都有 `stale_days`（資料日落後最新台股交易日幾個交易日）與 `latest_trading_day`；超過 3 個交易日才在 `problems` 寫「資料過舊」。after_market.json 不加（晨間讀取格式不變）
 - 頁尾註明：「模型依公開資料與固定規則產生，回測不代表未來，非投資建議。」

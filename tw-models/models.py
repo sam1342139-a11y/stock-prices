@@ -2,7 +2,7 @@
 
 Usage:
   python3 tw-models/models.py --backtest [--dry-run]   write reports + docs for swing / long / old_screen / comparison
-  python3 tw-models/models.py --latest   [--dry-run]   write tw-models/latest/swing.json and long.json
+  python3 tw-models/models.py --latest   [--dry-run]   write tw-models/latest/swing.json, long.json, core_satellite.json (every trading day)
 No look-ahead: every feature at signal day d uses data dated <= d (revenue/financials by their `available` date);
 orders fill at the next trading day's open (engine).
 """
@@ -454,10 +454,15 @@ def write_latest():
     n_fin = len([c for c in universe_codes() if os.path.exists(os.path.join(T.DATA, "fin", c + ".csv.gz"))])
     if n_fin < 0.8 * len(universe_codes()):
         problems.append("季報資料只有 %d／%d 檔（回補中），長期名單的「毛利率穩定」暫時不完整" % (n_fin, len(universe_codes())))
-    if datetime.date.fromisoformat(d).weekday() != 4:
-        problems.append("最新交易日 %s 不是週五，名單以最新交易日計算" % d)
-    ranked, score, P, raw = swing_rank(d, cfg)
-    reg = regime_map().get(d)
+    # Swing list is weekly: ranked on the last trading day of the latest completed week (Friday, or the
+    # last trading day before a Friday holiday). The file is rewritten every trading day (date = the day the
+    # data reaches) so a late or skipped Friday run no longer freezes it; the list only changes with the week.
+    info_msgs = []
+    sw = week_signal_day(cal, d)
+    if sw != d:
+        info_msgs.append("波段名單每週換一次，以 %s（最近一週的最後一個交易日）收盤計算；資料已更新到 %s" % (sw, d))
+    ranked, score, P, raw = swing_rank(sw, cfg)
+    reg = regime_map().get(sw)
     red = bool(reg and reg["total"] >= 6)
     n = cfg["swing"]["red_light_top_n"] if red else cfg["swing"]["top_n"]
     prev = C.read_json("tw-models/latest/swing.json", {}) or {}
@@ -465,20 +470,25 @@ def write_latest():
     lst = []
     for k, c in enumerate(ranked[:n]):
         s = F.of(c).s
-        i = s.idx[d]
+        i = s.idx[sw]
         lst.append({"rank": k + 1, "code": c, "name": info(c).get("name"), "score": round(score[c], 3),
                     "reason": reason_swing(P, raw, c), "close": s.close[i],
                     "stop_price_est": round(s.close[i] * (1 - cfg["swing"]["exit_a"]["stop_loss_pct"] / 100), 2),
                     "ma20": round(sum(s.close[i - 19:i + 1]) / 20, 2)})
     cur = [x["code"] for x in lst]
+    if prev.get("signal_date") == sw and isinstance(prev.get("changes"), dict):
+        changes = prev["changes"]  # same week: keep the changes against the previous week's list
+    else:
+        changes = {"new": [c for c in cur if c not in prev_codes], "dropped": [c for c in prev_codes if c not in cur]}
     C.write_json("tw-models/latest/swing.json", {
-        "date": d, "trade_on": "下一個交易日開盤", "regime_total": reg["total"] if reg else None,
+        "date": d, "signal_date": sw, "info": info_msgs,
+        "trade_on": "下一個交易日開盤", "regime_total": reg["total"] if reg else None,
         "red_light": red, "note": "水位紅燈（總分 ≥ 6）時只列前 3 名" if red else "前 %d 名等權重" % n,
         "caution": "回測未勝過 0050，僅供觀察",
         "stop_rule": "實際停損 = 進場成交價（隔天開盤價含滑價）× 0.92，收盤跌破就隔天開盤賣出，與回測相同；或收盤跌破 20 日均線；或持有滿 20 個交易日",
         "stop_price_est_note": "stop_price_est 是用訊號日收盤價 × 0.92 預估（進場價要隔天開盤才知道），實際停損價以進場成交價計算",
         "list": lst,
-        "changes": {"new": [c for c in cur if c not in prev_codes], "dropped": [c for c in prev_codes if c not in cur]},
+        "changes": changes,
         "footer": FOOTER}, problems, SOURCES)
     # long: as of the latest rebalance signal day
     days = rebalance_days(cfg)
@@ -508,6 +518,7 @@ def write_latest():
                   "score": round(score_l[c], 3), "top_factors": top3, "reason": "；".join(why)})
     cl = [x["code"] for x in L]
     C.write_json("tw-models/latest/long.json", {
+        "date": d, "info": [],
         "signal_date": sig, "trade_on": [x for x in days if x > sig][0] if [x for x in days if x > sig] else None,
         "next_rebalance": "%s 月 %d 日後第一個交易日" % (next((m for m in cfg["long"]["rebalance_months"] if m > int(d[5:7]) or (m == int(d[5:7]) and int(d[8:]) <= cfg["long"]["rebalance_day"])), cfg["long"]["rebalance_months"][0]), cfg["long"]["rebalance_day"]),
         "rule": "每季（1、4、7、10 月 15 日後第一個交易日）換股；前 8 名等權重，同產業最多 3 檔；股利再投入",
@@ -515,6 +526,19 @@ def write_latest():
         "footer": FOOTER}, problems, SOURCES)
     write_core_satellite(cfg, d, sig, L, days, problems)
     print("swing", d, cur, "| long", sig, cl)
+
+
+def week_signal_day(cal, d):
+    """Last trading day of the latest completed week up to d: d itself on a Friday, otherwise the last
+    trading day of the previous week (a week is complete once a later trading day falls in a new week)."""
+    if datetime.date.fromisoformat(d).weekday() == 4:
+        return d
+    wk = lambda x: datetime.date.fromisoformat(x).isocalendar()[:2]
+    days = [x for x in cal if x <= d]
+    for k in range(len(days) - 1, 0, -1):
+        if wk(days[k - 1]) != wk(days[k]):
+            return days[k - 1]
+    return d
 
 
 def next_rebalance_date(cfg, d):
@@ -552,7 +576,7 @@ def write_core_satellite(cfg, d, sig, long_list, days, problems):
         probs.append("找不到 tw-models/reports/combo_backtest.json，回測摘要從缺")
     past = [x for x in days if x > sig]
     C.write_json("tw-models/latest/core_satellite.json", {
-        "date": d,
+        "date": d, "info": [],
         "rule": "0050 占 70%、長期名單占 30%（平均分配）；每季（1、4、7、10 月 15 日後第一個交易日，與長期換股同一天）再平衡回目標比例",
         "target_allocation": alloc,
         "long_list_signal_date": sig,

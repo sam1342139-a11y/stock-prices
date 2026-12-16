@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 09:30:36",
+ "generated_at_utc": "2026-12-16 09:52:10",
  "problems": [],
  "sources": [
   {
@@ -25,13 +25,31 @@
  ],
  "window_tw": [
   "2026-12-15 06:00",
-  "2026-12-16 17:30"
+  "2026-12-16 17:51"
  ],
- "count": 319,
+ "count": 322,
  "count_with_tickers": 59,
  "movers_rule": "26 檔在 2026-12-15 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [],
  "items": [
+  {
+   "title": "核三研議公投通過 三三會提三建言籲核二、三廠應儘快落地重啟",
+   "url": "https://news.cnyes.com/news/id/6695118",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-16 17:46"
+  },
+  {
+   "title": "全台房市10月預售成交量回升並創近19個月新高　北部有雙位數年增",
+   "url": "https://news.cnyes.com/news/id/6695119",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-16 17:44"
+  },
+  {
+   "title": "聯電攜手Silicon Box搶攻AI商機 面板級封裝整合達里程碑",
+   "url": "https://news.cnyes.com/news/id/6695117",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-16 17:31"
+  },
   {
    "title": "AI行情瓦解！全球股市再跌不到1%就吐光今年漲幅 台日韓中港全陷熊市",
    "url": "https://news.cnyes.com/news/id/6694796",

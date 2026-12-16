@@ -1,6 +1,8 @@
 {
  "generated_at_utc": "2026-12-16 05:23:58",
- "problems": [],
+ "problems": [
+  "資料檢查未通過（2026-12-15），本檔維持前一次的資料：tw-models/latest/core_satellite.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/long.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/regime_tw.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/latest/swing.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）；tw-models/paper/latest.json 少了欄位：latest_trading_day、stale_days（欄位結構改變）"
+ ],
  "sources": [
   {
    "name": "FinMind（加權指數、三大法人買賣金額、融資餘額，歷史）",

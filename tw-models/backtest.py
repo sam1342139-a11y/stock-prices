@@ -35,6 +35,7 @@ class Broker:
         self.sell_notional = 0.0
         self.fees = 0.0     # commission + tax
         self.slip = 0.0     # slippage cost (price impact vs open)
+        self.fills = []     # every fill, for trade logs only (never read by the engine)
 
     def _comm(self, notional):
         return notional * self.bt["commission_rate"] * self.bt["commission_discount"]
@@ -61,7 +62,10 @@ class Broker:
         sh = p["shares"] * frac
         self.slip += sh * (op - px)
         gross = sh * px
-        fee = self._comm(gross) + self._tax(code, gross)
+        comm, tax = self._comm(gross), self._tax(code, gross)
+        fee = comm + tax
+        self.fills.append({"date": date, "side": "sell", "code": code, "shares_adj": sh, "px_adj": px, "amount": gross,
+                           "fee": comm, "tax": tax, "slippage": sh * (op - px), "frac": frac, "reason": reason})
         self.cash += gross - fee
         self.fees += fee
         self.sell_notional += gross
@@ -76,7 +80,7 @@ class Broker:
             p["cost"] -= cost
         return True
 
-    def buy(self, code, value, date):
+    def buy(self, code, value, date, reason=""):
         if not self.traded_on(code, date) or value <= 0:
             return
         s = T.prices(code)
@@ -88,6 +92,8 @@ class Broker:
         sh = value / px
         self.slip += sh * (px - s.open_adj[s.idx[date]])
         fee = self._comm(value)
+        self.fills.append({"date": date, "side": "buy", "code": code, "shares_adj": sh, "px_adj": px, "amount": value,
+                           "fee": fee, "tax": 0.0, "slippage": sh * (px - s.open_adj[s.idx[date]]), "frac": None, "reason": reason})
         self.cash -= value + fee
         self.fees += fee
         p = self.pos.get(code)
@@ -137,7 +143,7 @@ def run(strategy, start, end, bt=None, delisted=None, contributions=None):
             if not br.sell(o.code, o.frac, d, o.reason):
                 keep.append(o)
         for o in [o for o in pending if isinstance(o, Buy)]:
-            br.buy(o.code, o.value, d)
+            br.buy(o.code, o.value, d, o.reason)
         pending = keep
         # 2) bookkeeping at close
         for c, p in list(br.pos.items()):
@@ -150,6 +156,8 @@ def run(strategy, start, end, bt=None, delisted=None, contributions=None):
                 last = s.close_adj[-1] if s.close_adj else 0
                 gross = p["shares"] * last
                 br.cash += gross
+                br.fills.append({"date": d, "side": "sell", "code": c, "shares_adj": p["shares"], "px_adj": last, "amount": gross,
+                                 "fee": 0.0, "tax": 0.0, "slippage": 0.0, "frac": 1.0, "reason": "下市，以最後收盤價結算"})
                 br.trades.append({"code": c, "entry_date": p["entry_date"], "exit_date": d, "days": p["days"],
                                   "pnl": gross - p["cost"], "ret_pct": gross / p["cost"] * 100 - 100 if p["cost"] else 0,
                                   "frac": 1.0, "reason": "下市，以最後收盤價結算"})
@@ -160,7 +168,7 @@ def run(strategy, start, end, bt=None, delisted=None, contributions=None):
         # 3) new signals
         pending += strategy(d, br) or []
     return {"curve": curve, "trades": br.trades, "sell_notional": br.sell_notional, "fees": br.fees, "slippage": br.slip,
-            "initial": float(bt["initial_capital"]), "exposure": exposure, "flows": flows}
+            "initial": float(bt["initial_capital"]), "exposure": exposure, "flows": flows, "fills": br.fills}
 
 
 def target_orders(br, date, targets, reason=""):

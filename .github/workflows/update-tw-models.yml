@@ -93,6 +93,7 @@ jobs:
         if: steps.chk.outputs.ready == 'true' && steps.sanity.outputs.ok == 'false'
         run: |
           git checkout HEAD -- tw-models/latest tw-models/paper
+          git clean -fq -- tw-models/paper   # a trades.csv that is not committed yet (first run)
           if git cat-file -e HEAD:docs/PAPER.md 2>/dev/null; then git checkout HEAD -- docs/PAPER.md; fi
           python3 tw-models/sanity.py mark --report /tmp/sanity.json
       - name: freshness (stale_days; problems only when more than 3 trading days behind)

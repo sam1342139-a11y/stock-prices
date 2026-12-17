@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 22:43:50",
+ "generated_at_utc": "2026-12-17 16:47:48",
  "problems": [],
  "sources": [
   {
@@ -19,7 +19,7 @@
    "name": "緯穎",
    "score": 4,
    "close": 1505.0,
-   "ret20_pct": 11.72,
+   "ret20_pct": 2.03,
    "pe": 13.28,
    "dy": 10.91,
    "rev_yoy_pct": 77.08,
@@ -34,9 +34,9 @@
   {
    "code": "2382",
    "name": "廣達",
-   "score": 4,
+   "score": 3,
    "close": 264.0,
-   "ret20_pct": 3.64,
+   "ret20_pct": -0.38,
    "pe": 10.77,
    "dy": 5.91,
    "rev_yoy_pct": 91.89,
@@ -44,16 +44,16 @@
     "營收年增≥10%": true,
     "本益比<20": true,
     "殖利率≥3%": true,
-    "近20日上漲": true
+    "近20日上漲": false
    },
    "top8": true
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "score": 4,
+   "score": 3,
    "close": 212.0,
-   "ret20_pct": 0.87,
+   "ret20_pct": -4.07,
    "pe": 12.83,
    "dy": 3.38,
    "rev_yoy_pct": 49.33,
@@ -61,7 +61,7 @@
     "營收年增≥10%": true,
     "本益比<20": true,
     "殖利率≥3%": true,
-    "近20日上漲": true
+    "近20日上漲": false
    },
    "top8": true
   },
@@ -70,7 +70,7 @@
    "name": "長榮",
    "score": 3,
    "close": 243.5,
-   "ret20_pct": -2.69,
+   "ret20_pct": -5.44,
    "pe": 6.63,
    "dy": 6.57,
    "rev_yoy_pct": 83.57,
@@ -87,10 +87,27 @@
    "name": "聯詠",
    "score": 3,
    "close": 429.0,
-   "ret20_pct": -3.67,
+   "ret20_pct": -6.33,
    "pe": 13.21,
    "dy": 5.36,
    "rev_yoy_pct": 26.42,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": true,
+    "殖利率≥3%": true,
+    "近20日上漲": false
+   },
+   "top8": true
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "score": 3,
+   "close": 82.6,
+   "ret20_pct": -11.18,
+   "pe": 12.2,
+   "dy": 3.16,
+   "rev_yoy_pct": 17.5,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": true,
@@ -104,7 +121,7 @@
    "name": "緯創",
    "score": 3,
    "close": 143.0,
-   "ret20_pct": -4.86,
+   "ret20_pct": -11.73,
    "pe": 9.61,
    "dy": 3.85,
    "rev_yoy_pct": 99.86,
@@ -121,27 +138,10 @@
    "name": "華碩",
    "score": 3,
    "close": 737.0,
-   "ret20_pct": -5.06,
+   "ret20_pct": -12.37,
    "pe": 8.85,
    "dy": 5.7,
    "rev_yoy_pct": 43.63,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": true,
-    "殖利率≥3%": true,
-    "近20日上漲": false
-   },
-   "top8": true
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
-   "score": 3,
-   "close": 82.6,
-   "ret20_pct": -6.09,
-   "pe": 12.2,
-   "dy": 3.16,
-   "rev_yoy_pct": 17.5,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": true,
@@ -155,27 +155,10 @@
    "name": "智邦",
    "score": 2,
    "close": 1700.0,
-   "ret20_pct": 37.48,
+   "ret20_pct": 19.72,
    "pe": 23.27,
    "dy": 0.88,
    "rev_yoy_pct": 106.61,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": false,
-    "殖利率≥3%": false,
-    "近20日上漲": true
-   },
-   "top8": false
-  },
-  {
-   "code": "3661",
-   "name": "世芯-KY",
-   "score": 2,
-   "close": 4495.0,
-   "ret20_pct": 29.17,
-   "pe": 49.76,
-   "dy": 0.72,
-   "rev_yoy_pct": 520.89,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": false,
@@ -189,10 +172,27 @@
    "name": "研華",
    "score": 2,
    "close": 687.0,
-   "ret20_pct": 24.02,
+   "ret20_pct": 16.64,
    "pe": 34.78,
    "dy": 1.62,
    "rev_yoy_pct": 97.54,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": false,
+    "殖利率≥3%": false,
+    "近20日上漲": true
+   },
+   "top8": false
+  },
+  {
+   "code": "3661",
+   "name": "世芯-KY",
+   "score": 2,
+   "close": 4495.0,
+   "ret20_pct": 13.8,
+   "pe": 49.76,
+   "dy": 0.72,
+   "rev_yoy_pct": 520.89,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": false,
@@ -206,27 +206,10 @@
    "name": "台光電",
    "score": 2,
    "close": 3775.0,
-   "ret20_pct": 18.43,
+   "ret20_pct": 8.95,
    "pe": 40.44,
    "dy": 0.66,
    "rev_yoy_pct": 226.14,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": false,
-    "殖利率≥3%": false,
-    "近20日上漲": true
-   },
-   "top8": false
-  },
-  {
-   "code": "3017",
-   "name": "奇鋐",
-   "score": 2,
-   "close": 2360.0,
-   "ret20_pct": 6.14,
-   "pe": 26.09,
-   "dy": 0.88,
-   "rev_yoy_pct": 38.82,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": false,
@@ -240,7 +223,7 @@
    "name": "中華電",
    "score": 2,
    "close": 173.5,
-   "ret20_pct": 2.29,
+   "ret20_pct": 5.47,
    "pe": 31.83,
    "dy": 3.0,
    "rev_yoy_pct": 8.81,
@@ -253,62 +236,11 @@
    "top8": false
   },
   {
-   "code": "2308",
-   "name": "台達電",
-   "score": 2,
-   "close": 971.0,
-   "ret20_pct": 2.26,
-   "pe": 29.16,
-   "dy": 1.19,
-   "rev_yoy_pct": 42.37,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": false,
-    "殖利率≥3%": false,
-    "近20日上漲": true
-   },
-   "top8": false
-  },
-  {
-   "code": "3711",
-   "name": "日月光投控",
-   "score": 2,
-   "close": 492.0,
-   "ret20_pct": 1.07,
-   "pe": 28.24,
-   "dy": 1.34,
-   "rev_yoy_pct": 61.56,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": false,
-    "殖利率≥3%": false,
-    "近20日上漲": true
-   },
-   "top8": false
-  },
-  {
-   "code": "2327",
-   "name": "國巨*",
-   "score": 2,
-   "close": 336.5,
-   "ret20_pct": -0.71,
-   "pe": 19.16,
-   "dy": 1.78,
-   "rev_yoy_pct": 47.01,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": true,
-    "殖利率≥3%": false,
-    "近20日上漲": false
-   },
-   "top8": false
-  },
-  {
    "code": "1216",
    "name": "統一",
    "score": 2,
    "close": 77.4,
-   "ret20_pct": -2.27,
+   "ret20_pct": -1.78,
    "pe": 18.34,
    "dy": 3.88,
    "rev_yoy_pct": 6.42,
@@ -321,11 +253,28 @@
    "top8": false
   },
   {
+   "code": "2327",
+   "name": "國巨*",
+   "score": 2,
+   "close": 336.5,
+   "ret20_pct": -4.4,
+   "pe": 19.16,
+   "dy": 1.78,
+   "rev_yoy_pct": 47.01,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": true,
+    "殖利率≥3%": false,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
    "code": "2379",
    "name": "瑞昱",
    "score": 2,
    "close": 669.0,
-   "ret20_pct": -6.16,
+   "ret20_pct": -8.86,
    "pe": 23.12,
    "dy": 3.74,
    "rev_yoy_pct": 55.15,
@@ -342,7 +291,7 @@
    "name": "合庫金",
    "score": 2,
    "close": 24.8,
-   "ret20_pct": -11.07,
+   "ret20_pct": -9.82,
    "pe": 16.1,
    "dy": 4.23,
    "rev_yoy_pct": -21.74,
@@ -359,10 +308,44 @@
    "name": "兆豐金",
    "score": 2,
    "close": 46.95,
-   "ret20_pct": -12.23,
+   "ret20_pct": -10.74,
    "pe": 17.58,
    "dy": 3.73,
    "rev_yoy_pct": -16.64,
+   "checks": {
+    "營收年增≥10%": false,
+    "本益比<20": true,
+    "殖利率≥3%": true,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
+   "code": "2884",
+   "name": "玉山金",
+   "score": 2,
+   "close": 37.4,
+   "ret20_pct": -11.27,
+   "pe": 16.26,
+   "dy": 3.74,
+   "rev_yoy_pct": -16.03,
+   "checks": {
+    "營收年增≥10%": false,
+    "本益比<20": true,
+    "殖利率≥3%": true,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
+   "code": "2885",
+   "name": "元大金",
+   "score": 2,
+   "close": 55.0,
+   "ret20_pct": -15.25,
+   "pe": 11.78,
+   "dy": 4.0,
+   "rev_yoy_pct": 0.3,
    "checks": {
     "營收年增≥10%": false,
     "本益比<20": true,
@@ -376,7 +359,7 @@
    "name": "第一金",
    "score": 2,
    "close": 34.5,
-   "ret20_pct": -14.45,
+   "ret20_pct": -15.85,
    "pe": 15.75,
    "dy": 3.77,
    "rev_yoy_pct": -10.19,
@@ -393,7 +376,7 @@
    "name": "國泰金",
    "score": 2,
    "close": 90.8,
-   "ret20_pct": -15.85,
+   "ret20_pct": -17.45,
    "pe": 10.66,
    "dy": 3.85,
    "rev_yoy_pct": -52.27,
@@ -406,62 +389,11 @@
    "top8": false
   },
   {
-   "code": "2885",
-   "name": "元大金",
-   "score": 2,
-   "close": 55.0,
-   "ret20_pct": -15.95,
-   "pe": 11.78,
-   "dy": 4.0,
-   "rev_yoy_pct": 0.3,
-   "checks": {
-    "營收年增≥10%": false,
-    "本益比<20": true,
-    "殖利率≥3%": true,
-    "近20日上漲": false
-   },
-   "top8": false
-  },
-  {
-   "code": "2884",
-   "name": "玉山金",
-   "score": 2,
-   "close": 37.4,
-   "ret20_pct": -16.8,
-   "pe": 16.26,
-   "dy": 3.74,
-   "rev_yoy_pct": -16.03,
-   "checks": {
-    "營收年增≥10%": false,
-    "本益比<20": true,
-    "殖利率≥3%": true,
-    "近20日上漲": false
-   },
-   "top8": false
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "score": 2,
-   "close": 196.0,
-   "ret20_pct": -16.83,
-   "pe": 18.33,
-   "dy": 0.41,
-   "rev_yoy_pct": 80.46,
-   "checks": {
-    "營收年增≥10%": true,
-    "本益比<20": true,
-    "殖利率≥3%": false,
-    "近20日上漲": false
-   },
-   "top8": false
-  },
-  {
    "code": "2881",
    "name": "富邦金",
    "score": 2,
    "close": 122.5,
-   "ret20_pct": -18.6,
+   "ret20_pct": -17.79,
    "pe": 12.15,
    "dy": 3.47,
    "rev_yoy_pct": -74.48,
@@ -478,7 +410,7 @@
    "name": "華南金",
    "score": 2,
    "close": 39.0,
-   "ret20_pct": -20.97,
+   "ret20_pct": -19.09,
    "pe": 16.67,
    "dy": 3.72,
    "rev_yoy_pct": 8.55,
@@ -491,11 +423,28 @@
    "top8": false
   },
   {
+   "code": "1303",
+   "name": "南亞",
+   "score": 2,
+   "close": 196.0,
+   "ret20_pct": -22.68,
+   "pe": 18.33,
+   "dy": 0.41,
+   "rev_yoy_pct": 80.46,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": true,
+    "殖利率≥3%": false,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
    "code": "2891",
    "name": "中信金",
    "score": 2,
    "close": 54.6,
-   "ret20_pct": -27.14,
+   "ret20_pct": -25.61,
    "pe": 13.25,
    "dy": 4.58,
    "rev_yoy_pct": -31.41,
@@ -508,11 +457,28 @@
    "top8": false
   },
   {
+   "code": "2002",
+   "name": "中鋼",
+   "score": 1,
+   "close": 16.95,
+   "ret20_pct": -5.57,
+   "pe": 423.75,
+   "dy": 0.88,
+   "rev_yoy_pct": 26.39,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": false,
+    "殖利率≥3%": false,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
    "code": "2330",
    "name": "台積電",
    "score": 1,
    "close": 2020.0,
-   "ret20_pct": -1.69,
+   "ret20_pct": -7.13,
    "pe": 20.56,
    "dy": 1.09,
    "rev_yoy_pct": 63.53,
@@ -525,14 +491,31 @@
    "top8": false
   },
   {
-   "code": "2002",
-   "name": "中鋼",
+   "code": "2308",
+   "name": "台達電",
    "score": 1,
-   "close": 16.95,
-   "ret20_pct": -4.75,
-   "pe": 423.75,
-   "dy": 0.88,
-   "rev_yoy_pct": 26.39,
+   "close": 971.0,
+   "ret20_pct": -8.4,
+   "pe": 29.16,
+   "dy": 1.19,
+   "rev_yoy_pct": 42.37,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": false,
+    "殖利率≥3%": false,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "score": 1,
+   "close": 492.0,
+   "ret20_pct": -10.22,
+   "pe": 28.24,
+   "dy": 1.34,
+   "rev_yoy_pct": 61.56,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": false,
@@ -546,10 +529,27 @@
    "name": "聯發科",
    "score": 1,
    "close": 3510.0,
-   "ret20_pct": -5.53,
+   "ret20_pct": -10.91,
    "pe": 56.46,
    "dy": 1.52,
    "rev_yoy_pct": 52.48,
+   "checks": {
+    "營收年增≥10%": true,
+    "本益比<20": false,
+    "殖利率≥3%": false,
+    "近20日上漲": false
+   },
+   "top8": false
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "score": 1,
+   "close": 2360.0,
+   "ret20_pct": -13.08,
+   "pe": 26.09,
+   "dy": 0.88,
+   "rev_yoy_pct": 38.82,
    "checks": {
     "營收年增≥10%": true,
     "本益比<20": false,
@@ -563,7 +563,7 @@
    "name": "大立光",
    "score": 0,
    "close": 4050.0,
-   "ret20_pct": -3.31,
+   "ret20_pct": -8.16,
    "pe": 23.34,
    "dy": 1.98,
    "rev_yoy_pct": -6.11,

@@ -197,3 +197,4 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 永豐 Shioaji 模擬下單測試：新增 `tools/shioaji_sim_test.py` 與 `shioaji-sim-test` 排程（只能手動執行、平日 08:00～18:00 台灣時間；模擬模式登入後下一筆「買 2890 一張、限價、ROD、整股」，只印委託狀態；金鑰放 GitHub Secrets `SHIOAJI_API_KEY`／`SHIOAJI_SECRET_KEY`，不印出、不寫檔）
 - 盤中模擬下單系統建置計畫：新增 `docs/PLAN_intraday_sim.md`（只有文件，不建主機、不改程式）
 - 波段出場研究第 1 步：新增 `tw-models/research/touch.py`、`config_touch.json`、`research-touch` 排程（只在 claude/* 分支改 RUN_TOUCH 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_touch_exit.md`、`tw-models/research/results_touch.json`；不改正式規則、latest/、paper/，不碰 pending_orders
+- 衛星拆解研究：新增 `tw-models/research/satellite.py`、`config_satellite.json`、`research-satellite` 排程（只在 claude/* 分支改 RUN_SAT 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_satellite.md`、`tw-models/research/results_satellite.json`；不新增指標，只比較「拿掉現有四個分數之一」；不改正式規則、latest/、paper/，不碰 pending_orders

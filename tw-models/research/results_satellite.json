@@ -1,0 +1,11006 @@
+{
+ "generated_at_utc": "2026-12-17T13:30:18Z",
+ "problems": [],
+ "sources": [
+  "tw-models/data（FinMind 公開資料：股價、本益比、股利、月營收、季報）",
+  "tw-models/research/config_satellite.json"
+ ],
+ "periods": {
+  "in_sample": [
+   "2019-01-01",
+   "2023-12-31"
+  ],
+  "out_of_sample": [
+   "2024-01-01",
+   "2026-12-16"
+  ],
+  "full": [
+   "2019-01-01",
+   "2026-12-16"
+  ]
+ },
+ "results": {
+  "in_sample": {
+   "0050": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 118.55,
+    "cagr_pct": 17.6,
+    "max_drawdown_pct": -33.95,
+    "sharpe": 0.97,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.2,
+    "final_nav": 2185466,
+    "yearly_return_pct": {
+     "2019": 36.34,
+     "2020": 31.14,
+     "2021": 21.92,
+     "2022": -21.37,
+     "2023": 27.51
+    }
+   },
+   "satellite": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 169.98,
+    "cagr_pct": 22.87,
+    "max_drawdown_pct": -30.77,
+    "sharpe": 1.59,
+    "annual_turnover_x": 2.39,
+    "cost_share_pct": 6.2,
+    "final_nav": 2699792,
+    "yearly_return_pct": {
+     "2019": 6.43,
+     "2020": 11.59,
+     "2021": 31.45,
+     "2022": 4.23,
+     "2023": 65.93
+    }
+   },
+   "combo": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 134.66,
+    "cagr_pct": 19.35,
+    "max_drawdown_pct": -27.65,
+    "sharpe": 1.21,
+    "annual_turnover_x": 0.75,
+    "cost_share_pct": 2.9,
+    "final_nav": 2346643,
+    "yearly_return_pct": {
+     "2019": 24.67,
+     "2020": 25.9,
+     "2021": 25.1,
+     "2022": -14.3,
+     "2023": 39.45
+    }
+   },
+   "sat_drop_value": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 223.16,
+    "cagr_pct": 27.54,
+    "max_drawdown_pct": -28.05,
+    "sharpe": 1.66,
+    "annual_turnover_x": 2.32,
+    "cost_share_pct": 5.2,
+    "final_nav": 3231591,
+    "yearly_return_pct": {
+     "2019": 14.31,
+     "2020": 18.59,
+     "2021": 32.07,
+     "2022": -6.62,
+     "2023": 93.31
+    }
+   },
+   "combo_drop_value": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 149.37,
+    "cagr_pct": 20.87,
+    "max_drawdown_pct": -27.62,
+    "sharpe": 1.26,
+    "annual_turnover_x": 0.72,
+    "cost_share_pct": 2.6,
+    "final_nav": 2493728,
+    "yearly_return_pct": {
+     "2019": 27.15,
+     "2020": 27.15,
+     "2021": 25.52,
+     "2022": -16.69,
+     "2023": 47.51
+    }
+   },
+   "sat_drop_yield": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 150.49,
+    "cagr_pct": 20.98,
+    "max_drawdown_pct": -25.77,
+    "sharpe": 1.52,
+    "annual_turnover_x": 2.48,
+    "cost_share_pct": 6.8,
+    "final_nav": 2504919,
+    "yearly_return_pct": {
+     "2019": 7.86,
+     "2020": -2.12,
+     "2021": 33.53,
+     "2022": 11.45,
+     "2023": 59.44
+    }
+   },
+   "combo_drop_yield": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 127.2,
+    "cagr_pct": 18.56,
+    "max_drawdown_pct": -27.54,
+    "sharpe": 1.17,
+    "annual_turnover_x": 0.78,
+    "cost_share_pct": 3.1,
+    "final_nav": 2272017,
+    "yearly_return_pct": {
+     "2019": 25.27,
+     "2020": 20.28,
+     "2021": 25.07,
+     "2022": -11.91,
+     "2023": 36.87
+    }
+   },
+   "sat_drop_quality": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 130.71,
+    "cagr_pct": 18.93,
+    "max_drawdown_pct": -31.43,
+    "sharpe": 1.34,
+    "annual_turnover_x": 2.49,
+    "cost_share_pct": 7.2,
+    "final_nav": 2307133,
+    "yearly_return_pct": {
+     "2019": 3.71,
+     "2020": -0.43,
+     "2021": 23.39,
+     "2022": 0.31,
+     "2023": 80.51
+    }
+   },
+   "combo_drop_quality": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 122.91,
+    "cagr_pct": 18.09,
+    "max_drawdown_pct": -28.64,
+    "sharpe": 1.13,
+    "annual_turnover_x": 0.78,
+    "cost_share_pct": 3.1,
+    "final_nav": 2229081,
+    "yearly_return_pct": {
+     "2019": 23.81,
+     "2020": 21.16,
+     "2021": 22.74,
+     "2022": -15.54,
+     "2023": 43.34
+    }
+   },
+   "sat_drop_risk": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 171.89,
+    "cagr_pct": 23.05,
+    "max_drawdown_pct": -37.03,
+    "sharpe": 1.36,
+    "annual_turnover_x": 2.67,
+    "cost_share_pct": 7.0,
+    "final_nav": 2718944,
+    "yearly_return_pct": {
+     "2019": 27.82,
+     "2020": 3.19,
+     "2021": 19.94,
+     "2022": -3.74,
+     "2023": 78.54
+    }
+   },
+   "combo_drop_risk": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "total_return_pct": 131.94,
+    "cagr_pct": 19.06,
+    "max_drawdown_pct": -30.78,
+    "sharpe": 1.14,
+    "annual_turnover_x": 0.82,
+    "cost_share_pct": 3.2,
+    "final_nav": 2319436,
+    "yearly_return_pct": {
+     "2019": 31.47,
+     "2020": 22.13,
+     "2021": 21.39,
+     "2022": -16.36,
+     "2023": 42.29
+    }
+   }
+  },
+  "out_of_sample": {
+   "0050": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 176.74,
+    "cagr_pct": 43.16,
+    "max_drawdown_pct": -27.51,
+    "sharpe": 1.38,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.1,
+    "final_nav": 2767446,
+    "yearly_return_pct": {
+     "2024": 50.3,
+     "2025": 36.86,
+     "2026": 34.53
+    }
+   },
+   "satellite": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 37.24,
+    "cagr_pct": 11.8,
+    "max_drawdown_pct": -14.36,
+    "sharpe": 0.88,
+    "annual_turnover_x": 2.07,
+    "cost_share_pct": 12.9,
+    "final_nav": 1372448,
+    "yearly_return_pct": {
+     "2024": 31.09,
+     "2025": 9.24,
+     "2026": -4.16
+    }
+   },
+   "combo": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 132.71,
+    "cagr_pct": 34.67,
+    "max_drawdown_pct": -22.42,
+    "sharpe": 1.43,
+    "annual_turnover_x": 0.64,
+    "cost_share_pct": 1.7,
+    "final_nav": 2327099,
+    "yearly_return_pct": {
+     "2024": 46.4,
+     "2025": 29.64,
+     "2026": 22.61
+    }
+   },
+   "sat_drop_value": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": -3.43,
+    "cagr_pct": -1.22,
+    "max_drawdown_pct": -29.78,
+    "sharpe": 0.01,
+    "annual_turnover_x": 2.03,
+    "cost_share_pct": 410.7,
+    "final_nav": 965696,
+    "yearly_return_pct": {
+     "2024": 24.38,
+     "2025": -15.27,
+     "2026": -8.36
+    }
+   },
+   "combo_drop_value": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 108.97,
+    "cagr_pct": 29.66,
+    "max_drawdown_pct": -25.3,
+    "sharpe": 1.22,
+    "annual_turnover_x": 0.63,
+    "cost_share_pct": 1.9,
+    "final_nav": 2089678,
+    "yearly_return_pct": {
+     "2024": 43.6,
+     "2025": 19.93,
+     "2026": 21.33
+    }
+   },
+   "sat_drop_yield": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 9.19,
+    "cagr_pct": 3.15,
+    "max_drawdown_pct": -25.02,
+    "sharpe": 0.3,
+    "annual_turnover_x": 2.21,
+    "cost_share_pct": 35.3,
+    "final_nav": 1091872,
+    "yearly_return_pct": {
+     "2024": 21.86,
+     "2025": -11.17,
+     "2026": 0.87
+    }
+   },
+   "combo_drop_yield": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 116.79,
+    "cagr_pct": 31.35,
+    "max_drawdown_pct": -24.02,
+    "sharpe": 1.32,
+    "annual_turnover_x": 0.67,
+    "cost_share_pct": 1.9,
+    "final_nav": 2167879,
+    "yearly_return_pct": {
+     "2024": 43.19,
+     "2025": 21.57,
+     "2026": 24.54
+    }
+   },
+   "sat_drop_quality": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 30.69,
+    "cagr_pct": 9.89,
+    "max_drawdown_pct": -15.94,
+    "sharpe": 0.8,
+    "annual_turnover_x": 2.16,
+    "cost_share_pct": 14.6,
+    "final_nav": 1306931,
+    "yearly_return_pct": {
+     "2024": 16.72,
+     "2025": 9.43,
+     "2026": 2.32
+    }
+   },
+   "combo_drop_quality": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 127.83,
+    "cagr_pct": 33.67,
+    "max_drawdown_pct": -22.24,
+    "sharpe": 1.4,
+    "annual_turnover_x": 0.68,
+    "cost_share_pct": 1.8,
+    "final_nav": 2278341,
+    "yearly_return_pct": {
+     "2024": 41.33,
+     "2025": 29.08,
+     "2026": 24.89
+    }
+   },
+   "sat_drop_risk": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 38.65,
+    "cagr_pct": 12.21,
+    "max_drawdown_pct": -23.53,
+    "sharpe": 0.75,
+    "annual_turnover_x": 2.57,
+    "cost_share_pct": 15.2,
+    "final_nav": 1386450,
+    "yearly_return_pct": {
+     "2024": 36.9,
+     "2025": 2.13,
+     "2026": -0.84
+    }
+   },
+   "combo_drop_risk": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 133.98,
+    "cagr_pct": 34.93,
+    "max_drawdown_pct": -24.26,
+    "sharpe": 1.39,
+    "annual_turnover_x": 0.79,
+    "cost_share_pct": 2.0,
+    "final_nav": 2339764,
+    "yearly_return_pct": {
+     "2024": 48.06,
+     "2025": 27.46,
+     "2026": 23.98
+    }
+   }
+  },
+  "full": {
+   "0050": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 498.14,
+    "cagr_pct": 26.29,
+    "max_drawdown_pct": -33.95,
+    "sharpe": 1.13,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.0,
+    "final_nav": 5981401,
+    "yearly_return_pct": {
+     "2019": 36.34,
+     "2020": 31.14,
+     "2021": 21.92,
+     "2022": -21.37,
+     "2023": 27.51,
+     "2024": 48.64,
+     "2025": 36.86,
+     "2026": 34.53
+    }
+   },
+   "satellite": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 263.27,
+    "cagr_pct": 18.33,
+    "max_drawdown_pct": -30.77,
+    "sharpe": 1.31,
+    "annual_turnover_x": 2.27,
+    "cost_share_pct": 9.1,
+    "final_nav": 3632654,
+    "yearly_return_pct": {
+     "2019": 6.43,
+     "2020": 11.59,
+     "2021": 31.45,
+     "2022": 4.23,
+     "2023": 65.93,
+     "2024": 29.02,
+     "2025": 8.96,
+     "2026": -4.29
+    }
+   },
+   "combo": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 433.22,
+    "cagr_pct": 24.41,
+    "max_drawdown_pct": -27.65,
+    "sharpe": 1.27,
+    "annual_turnover_x": 0.7,
+    "cost_share_pct": 2.0,
+    "final_nav": 5332177,
+    "yearly_return_pct": {
+     "2019": 24.67,
+     "2020": 25.9,
+     "2021": 25.1,
+     "2022": -14.3,
+     "2023": 39.45,
+     "2024": 42.9,
+     "2025": 29.61,
+     "2026": 22.68
+    }
+   },
+   "sat_drop_value": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 212.01,
+    "cagr_pct": 16.01,
+    "max_drawdown_pct": -29.77,
+    "sharpe": 1.02,
+    "annual_turnover_x": 2.2,
+    "cost_share_pct": 11.3,
+    "final_nav": 3120089,
+    "yearly_return_pct": {
+     "2019": 14.31,
+     "2020": 18.59,
+     "2021": 32.07,
+     "2022": -6.62,
+     "2023": 93.31,
+     "2024": 24.35,
+     "2025": -15.27,
+     "2026": -8.36
+    }
+   },
+   "combo_drop_value": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 411.56,
+    "cagr_pct": 23.74,
+    "max_drawdown_pct": -27.62,
+    "sharpe": 1.21,
+    "annual_turnover_x": 0.67,
+    "cost_share_pct": 2.1,
+    "final_nav": 5115608,
+    "yearly_return_pct": {
+     "2019": 27.15,
+     "2020": 27.15,
+     "2021": 25.52,
+     "2022": -16.69,
+     "2023": 47.51,
+     "2024": 41.13,
+     "2025": 19.82,
+     "2026": 21.31
+    }
+   },
+   "sat_drop_yield": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 173.44,
+    "cagr_pct": 14.03,
+    "max_drawdown_pct": -25.77,
+    "sharpe": 1.05,
+    "annual_turnover_x": 2.4,
+    "cost_share_pct": 12.0,
+    "final_nav": 2734435,
+    "yearly_return_pct": {
+     "2019": 7.86,
+     "2020": -2.12,
+     "2021": 33.53,
+     "2022": 11.45,
+     "2023": 59.44,
+     "2024": 21.5,
+     "2025": -11.04,
+     "2026": 1.0
+    }
+   },
+   "combo_drop_yield": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 383.11,
+    "cagr_pct": 22.82,
+    "max_drawdown_pct": -27.54,
+    "sharpe": 1.21,
+    "annual_turnover_x": 0.73,
+    "cost_share_pct": 2.3,
+    "final_nav": 4831145,
+    "yearly_return_pct": {
+     "2019": 25.27,
+     "2020": 20.28,
+     "2021": 25.07,
+     "2022": -11.91,
+     "2023": 36.87,
+     "2024": 40.26,
+     "2025": 21.62,
+     "2026": 24.66
+    }
+   },
+   "sat_drop_quality": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 197.96,
+    "cagr_pct": 15.31,
+    "max_drawdown_pct": -31.43,
+    "sharpe": 1.13,
+    "annual_turnover_x": 2.38,
+    "cost_share_pct": 10.2,
+    "final_nav": 2979631,
+    "yearly_return_pct": {
+     "2019": 3.71,
+     "2020": -0.43,
+     "2021": 23.39,
+     "2022": 0.31,
+     "2023": 80.51,
+     "2024": 15.12,
+     "2025": 9.63,
+     "2026": 2.33
+    }
+   },
+   "combo_drop_quality": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 397.59,
+    "cagr_pct": 23.29,
+    "max_drawdown_pct": -28.64,
+    "sharpe": 1.22,
+    "annual_turnover_x": 0.74,
+    "cost_share_pct": 2.2,
+    "final_nav": 4975900,
+    "yearly_return_pct": {
+     "2019": 23.81,
+     "2020": 21.16,
+     "2021": 22.74,
+     "2022": -15.54,
+     "2023": 43.34,
+     "2024": 38.3,
+     "2025": 29.17,
+     "2026": 24.96
+    }
+   },
+   "sat_drop_risk": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 269.54,
+    "cagr_pct": 18.6,
+    "max_drawdown_pct": -37.03,
+    "sharpe": 1.11,
+    "annual_turnover_x": 2.66,
+    "cost_share_pct": 10.5,
+    "final_nav": 3695394,
+    "yearly_return_pct": {
+     "2019": 27.82,
+     "2020": 3.19,
+     "2021": 19.94,
+     "2022": -3.74,
+     "2023": 78.54,
+     "2024": 34.35,
+     "2025": 2.09,
+     "2026": -0.91
+    }
+   },
+   "combo_drop_risk": {
+    "start": "2019-01-02",
+    "end": "2026-12-16",
+    "total_return_pct": 429.82,
+    "cagr_pct": 24.31,
+    "max_drawdown_pct": -30.78,
+    "sharpe": 1.22,
+    "annual_turnover_x": 0.81,
+    "cost_share_pct": 2.4,
+    "final_nav": 5298235,
+    "yearly_return_pct": {
+     "2019": 31.47,
+     "2020": 22.13,
+     "2021": 21.39,
+     "2022": -16.36,
+     "2023": 42.29,
+     "2024": 44.5,
+     "2025": 27.5,
+     "2026": 23.98
+    }
+   }
+  }
+ },
+ "cross_check": [
+  {
+   "what": "七三組合",
+   "metric": "total_return_pct",
+   "report": 134.66,
+   "this": 134.66,
+   "ok": true
+  },
+  {
+   "what": "七三組合",
+   "metric": "cagr_pct",
+   "report": 19.35,
+   "this": 19.35,
+   "ok": true
+  },
+  {
+   "what": "七三組合",
+   "metric": "max_drawdown_pct",
+   "report": -27.65,
+   "this": -27.65,
+   "ok": true
+  },
+  {
+   "what": "衛星（長期 100%）",
+   "metric": "total_return_pct",
+   "report": 169.98,
+   "this": 169.98,
+   "ok": true
+  },
+  {
+   "what": "衛星（長期 100%）",
+   "metric": "cagr_pct",
+   "report": 22.87,
+   "this": 22.87,
+   "ok": true
+  },
+  {
+   "what": "衛星（長期 100%）",
+   "metric": "max_drawdown_pct",
+   "report": -30.77,
+   "this": -30.77,
+   "ok": true
+  }
+ ],
+ "quarters": [
+  {
+   "signal_date": "2019-01-15",
+   "to": "2019-04-15",
+   "pool_size": 237,
+   "picks": [
+    {
+     "code": "1434",
+     "name": "福懋",
+     "industry": "紡織纖維",
+     "rank": 1,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.76,
+      "品質": 0.41,
+      "風險": 0.9
+     },
+     "ret_pct": 2.7
+    },
+    {
+     "code": "1303",
+     "name": "南亞",
+     "industry": "塑膠工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.85,
+      "品質": 0.41,
+      "風險": 0.85
+     },
+     "ret_pct": 1.2
+    },
+    {
+     "code": "2441",
+     "name": "超豐",
+     "industry": "半導體業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.9,
+      "品質": 0.46,
+      "風險": 0.48
+     },
+     "ret_pct": 3.5
+    },
+    {
+     "code": "2607",
+     "name": "榮運",
+     "industry": "航運業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.54,
+      "品質": 0.34,
+      "風險": 0.94
+     },
+     "ret_pct": 1.9
+    },
+    {
+     "code": "2204",
+     "name": "中華",
+     "industry": "汽車工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.91,
+      "品質": 0.04,
+      "風險": 0.82
+     },
+     "ret_pct": 16.4
+    },
+    {
+     "code": "1326",
+     "name": "台化",
+     "industry": "塑膠工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.81,
+      "品質": 0.4,
+      "風險": 0.69
+     },
+     "ret_pct": 2.4
+    },
+    {
+     "code": "8112",
+     "name": "至上",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.99,
+      "品質": 0.5,
+      "風險": 0.61
+     },
+     "ret_pct": 10.4
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.42,
+      "品質": 0.48,
+      "風險": 0.83
+     },
+     "ret_pct": 6.3
+    }
+   ],
+   "picks_avg_ret_pct": 5.6,
+   "etf_ret_pct": 11.5,
+   "winners": [
+    {
+     "code": "3037",
+     "name": "欣興",
+     "industry": "電子工業",
+     "rank": 209,
+     "factors": {
+      "價值": 0.46,
+      "收益": 0.03,
+      "品質": 0.08,
+      "風險": 0.51
+     },
+     "ret_pct": 75.8
+    },
+    {
+     "code": "4426",
+     "name": "利勤",
+     "industry": "紡織纖維",
+     "rank": 231,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.08,
+      "品質": 0.1,
+      "風險": 0.23
+     },
+     "ret_pct": 71.7
+    },
+    {
+     "code": "2392",
+     "name": "正崴",
+     "industry": "電子零組件業",
+     "rank": 145,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.3,
+      "品質": 0.17,
+      "風險": 0.1
+     },
+     "ret_pct": 71.1
+    },
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "industry": "電子工業",
+     "rank": 113,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.78,
+      "品質": 0.34,
+      "風險": 0.14
+     },
+     "ret_pct": 69.4
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "industry": "電子工業",
+     "rank": 80,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.69,
+      "品質": 0.46,
+      "風險": 0.41
+     },
+     "ret_pct": 66.9
+    },
+    {
+     "code": "3338",
+     "name": "泰碩",
+     "industry": "電子工業",
+     "rank": 225,
+     "factors": {
+      "價值": 0.06,
+      "收益": 0.29,
+      "品質": 0.17,
+      "風險": 0.36
+     },
+     "ret_pct": 52.8
+    },
+    {
+     "code": "6278",
+     "name": "台表科",
+     "industry": "光電業",
+     "rank": 205,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.26,
+      "品質": 0.17,
+      "風險": 0.59
+     },
+     "ret_pct": 51.5
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "industry": "電子工業",
+     "rank": 234,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.15,
+      "品質": 0.13,
+      "風險": 0.25
+     },
+     "ret_pct": 49.7
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "industry": "電子工業",
+     "rank": 128,
+     "factors": {
+      "價值": 0.36,
+      "收益": 0.8,
+      "品質": 0.28,
+      "風險": 0.17
+     },
+     "ret_pct": 48.0
+    },
+    {
+     "code": "4958",
+     "name": "臻鼎-KY",
+     "industry": "電子工業",
+     "rank": 68,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.28,
+      "品質": 0.05,
+      "風險": 0.75
+     },
+     "ret_pct": 46.6
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.43,
+    "收益": 0.37,
+    "品質": 0.2,
+    "風險": 0.35
+   },
+   "picks_factor_avg": {
+    "價值": 0.83,
+    "收益": 0.77,
+    "品質": 0.38,
+    "風險": 0.76
+   },
+   "universe_top20_excluded": 10,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3406",
+     "name": "玉晶光",
+     "industry": "光電業"
+    },
+    {
+     "code": "3535",
+     "name": "晶彩科",
+     "industry": "光電業"
+    },
+    {
+     "code": "3049",
+     "name": "精金",
+     "industry": "光電業"
+    },
+    {
+     "code": "6451",
+     "name": "訊芯-KY",
+     "industry": "電子工業"
+    },
+    {
+     "code": "8215",
+     "name": "明基材",
+     "industry": "光電業"
+    },
+    {
+     "code": "2388",
+     "name": "威盛",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3704",
+     "name": "合勤控",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "4766",
+     "name": "南寶",
+     "industry": "化學工業"
+    },
+    {
+     "code": "6552",
+     "name": "易華電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3504",
+     "name": "揚明光",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 85,
+    "pool": 237,
+    "factors": {
+     "價值": 0.26,
+     "收益": 0.61,
+     "品質": 0.29,
+     "風險": 0.73
+    },
+    "ret_pct": 15.6
+   }
+  },
+  {
+   "signal_date": "2019-04-15",
+   "to": "2019-07-15",
+   "pool_size": 267,
+   "picks": [
+    {
+     "code": "1434",
+     "name": "福懋",
+     "industry": "紡織纖維",
+     "rank": 1,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.77,
+      "品質": 0.31,
+      "風險": 0.88
+     },
+     "ret_pct": 9.0
+    },
+    {
+     "code": "1303",
+     "name": "南亞",
+     "industry": "塑膠工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.85,
+      "收益": 0.86,
+      "品質": 0.2,
+      "風險": 0.83
+     },
+     "ret_pct": 0.3
+    },
+    {
+     "code": "2002",
+     "name": "中鋼",
+     "industry": "鋼鐵工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.58,
+      "品質": 0.33,
+      "風險": 0.98
+     },
+     "ret_pct": -1.4
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.41,
+      "品質": 0.49,
+      "風險": 0.88
+     },
+     "ret_pct": 6.2
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.4,
+      "品質": 0.5,
+      "風險": 0.81
+     },
+     "ret_pct": 2.6
+    },
+    {
+     "code": "1722",
+     "name": "台肥",
+     "industry": "化學工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.61,
+      "收益": 0.79,
+      "品質": 0.37,
+      "風險": 0.88
+     },
+     "ret_pct": 6.9
+    },
+    {
+     "code": "8112",
+     "name": "至上",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.62,
+      "收益": 0.98,
+      "品質": 0.5,
+      "風險": 0.54
+     },
+     "ret_pct": 4.6
+    },
+    {
+     "code": "9904",
+     "name": "寶成",
+     "industry": "其他",
+     "rank": 8,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.7,
+      "品質": 0.46,
+      "風險": 0.67
+     },
+     "ret_pct": 9.1
+    }
+   ],
+   "picks_avg_ret_pct": 4.7,
+   "etf_ret_pct": 1.6,
+   "winners": [
+    {
+     "code": "1736",
+     "name": "喬山",
+     "industry": "生技醫療業",
+     "rank": 229,
+     "factors": {
+      "價值": 0.4,
+      "收益": 0.03,
+      "品質": 0.18,
+      "風險": 0.59
+     },
+     "ret_pct": 86.1
+    },
+    {
+     "code": "2404",
+     "name": "漢唐",
+     "industry": "其他電子業",
+     "rank": 31,
+     "factors": {
+      "價值": 0.27,
+      "收益": 0.99,
+      "品質": 0.17,
+      "風險": 0.87
+     },
+     "ret_pct": 45.7
+    },
+    {
+     "code": "2903",
+     "name": "遠百",
+     "industry": "貿易百貨",
+     "rank": 72,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.34,
+      "品質": 0.24,
+      "風險": 0.67
+     },
+     "ret_pct": 43.1
+    },
+    {
+     "code": "2520",
+     "name": "冠德",
+     "industry": "建材營造",
+     "rank": 225,
+     "factors": {
+      "價值": 0.35,
+      "收益": 0.23,
+      "品質": 0.2,
+      "風險": 0.45
+     },
+     "ret_pct": 33.6
+    },
+    {
+     "code": "1215",
+     "name": "卜蜂",
+     "industry": "食品工業",
+     "rank": 143,
+     "factors": {
+      "價值": 0.2,
+      "收益": 0.8,
+      "品質": 0.3,
+      "風險": 0.3
+     },
+     "ret_pct": 31.7
+    },
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "industry": "電子工業",
+     "rank": 210,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.77,
+      "品質": 0.4,
+      "風險": 0.09
+     },
+     "ret_pct": 31.4
+    },
+    {
+     "code": "6278",
+     "name": "台表科",
+     "industry": "光電業",
+     "rank": 251,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.21,
+      "品質": 0.18,
+      "風險": 0.6
+     },
+     "ret_pct": 31.2
+    },
+    {
+     "code": "3056",
+     "name": "富華新",
+     "industry": "建材營造",
+     "rank": 204,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.5,
+      "品質": 0.1,
+      "風險": 0.4
+     },
+     "ret_pct": 26.2
+    },
+    {
+     "code": "4536",
+     "name": "拓凱",
+     "industry": "其他",
+     "rank": 139,
+     "factors": {
+      "價值": 0.3,
+      "收益": 0.25,
+      "品質": 0.15,
+      "風險": 0.91
+     },
+     "ret_pct": 25.4
+    },
+    {
+     "code": "2453",
+     "name": "凌群",
+     "industry": "資訊服務業",
+     "rank": 121,
+     "factors": {
+      "價值": 0.16,
+      "收益": 0.72,
+      "品質": 0.3,
+      "風險": 0.52
+     },
+     "ret_pct": 25.0
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.29,
+    "收益": 0.48,
+    "品質": 0.22,
+    "風險": 0.54
+   },
+   "picks_factor_avg": {
+    "價值": 0.79,
+    "收益": 0.69,
+    "品質": 0.39,
+    "風險": 0.81
+   },
+   "universe_top20_excluded": 10,
+   "universe_top20_excluded_list": [
+    {
+     "code": "4968",
+     "name": "立積",
+     "industry": "半導體業"
+    },
+    {
+     "code": "1201",
+     "name": "味全",
+     "industry": "食品工業"
+    },
+    {
+     "code": "6443",
+     "name": "元晶",
+     "industry": "光電業"
+    },
+    {
+     "code": "2337",
+     "name": "旺宏",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3312",
+     "name": "弘憶股",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2406",
+     "name": "國碩",
+     "industry": "光電業"
+    },
+    {
+     "code": "6670",
+     "name": "復盛應用",
+     "industry": "其他"
+    },
+    {
+     "code": "2633",
+     "name": "台灣高鐵",
+     "industry": "航運業"
+    },
+    {
+     "code": "3038",
+     "name": "全台",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 109,
+    "pool": 267,
+    "factors": {
+     "價值": 0.12,
+     "收益": 0.61,
+     "品質": 0.35,
+     "風險": 0.66
+    },
+    "ret_pct": 2.9
+   }
+  },
+  {
+   "signal_date": "2019-07-15",
+   "to": "2019-10-15",
+   "pool_size": 267,
+   "picks": [
+    {
+     "code": "9904",
+     "name": "寶成",
+     "industry": "其他",
+     "rank": 1,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.71,
+      "品質": 0.47,
+      "風險": 0.75
+     },
+     "ret_pct": 2.2
+    },
+    {
+     "code": "1303",
+     "name": "南亞",
+     "industry": "塑膠工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.87,
+      "品質": 0.16,
+      "風險": 0.82
+     },
+     "ret_pct": -2.4
+    },
+    {
+     "code": "2002",
+     "name": "中鋼",
+     "industry": "鋼鐵工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.59,
+      "品質": 0.31,
+      "風險": 0.98
+     },
+     "ret_pct": -2.2
+    },
+    {
+     "code": "6214",
+     "name": "精誠",
+     "industry": "資訊服務業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.99,
+      "品質": 0.43,
+      "風險": 0.97
+     },
+     "ret_pct": -1.5
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.4,
+      "品質": 0.48,
+      "風險": 0.88
+     },
+     "ret_pct": -8.5
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.49,
+      "收益": 0.95,
+      "品質": 0.32,
+      "風險": 0.88
+     },
+     "ret_pct": -4.5
+    },
+    {
+     "code": "9933",
+     "name": "中鼎",
+     "industry": "其他",
+     "rank": 7,
+     "factors": {
+      "價值": 0.52,
+      "收益": 0.86,
+      "品質": 0.42,
+      "風險": 0.83
+     },
+     "ret_pct": -5.8
+    },
+    {
+     "code": "9907",
+     "name": "統一實",
+     "industry": "其他",
+     "rank": 8,
+     "factors": {
+      "價值": 1.0,
+      "收益": 0.58,
+      "品質": 0.29,
+      "風險": 0.75
+     },
+     "ret_pct": -7.8
+    }
+   ],
+   "picks_avg_ret_pct": -3.8,
+   "etf_ret_pct": 6.3,
+   "winners": [
+    {
+     "code": "4935",
+     "name": "茂林-KY",
+     "industry": "光電業",
+     "rank": 204,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.27,
+      "品質": 0.37,
+      "風險": 0.47
+     },
+     "ret_pct": 79.4
+    },
+    {
+     "code": "2387",
+     "name": "精元",
+     "industry": "電子工業",
+     "rank": 244,
+     "factors": {
+      "價值": 0.12,
+      "收益": 0.05,
+      "品質": 0.22,
+      "風險": 0.64
+     },
+     "ret_pct": 69.8
+    },
+    {
+     "code": "2204",
+     "name": "中華",
+     "industry": "汽車工業",
+     "rank": 58,
+     "factors": {
+      "價值": 0.29,
+      "收益": 0.91,
+      "品質": 0.09,
+      "風險": 0.83
+     },
+     "ret_pct": 63.4
+    },
+    {
+     "code": "2345",
+     "name": "智邦",
+     "industry": "通信網路業",
+     "rank": 167,
+     "factors": {
+      "價值": 0.15,
+      "收益": 0.66,
+      "品質": 0.34,
+      "風險": 0.39
+     },
+     "ret_pct": 51.2
+    },
+    {
+     "code": "3338",
+     "name": "泰碩",
+     "industry": "電子工業",
+     "rank": 255,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.18,
+      "品質": 0.26,
+      "風險": 0.32
+     },
+     "ret_pct": 49.4
+    },
+    {
+     "code": "2313",
+     "name": "華通",
+     "industry": "電子工業",
+     "rank": 256,
+     "factors": {
+      "價值": 0.27,
+      "收益": 0.17,
+      "品質": 0.26,
+      "風險": 0.11
+     },
+     "ret_pct": 44.5
+    },
+    {
+     "code": "2327",
+     "name": "國巨*",
+     "industry": "電子工業",
+     "rank": 168,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.71,
+      "品質": 0.01,
+      "風險": 0.0
+     },
+     "ret_pct": 38.5
+    },
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "industry": "電子工業",
+     "rank": 239,
+     "factors": {
+      "價值": 0.02,
+      "收益": 0.76,
+      "品質": 0.28,
+      "風險": 0.04
+     },
+     "ret_pct": 33.8
+    },
+    {
+     "code": "9802",
+     "name": "鈺齊-KY",
+     "industry": "其他",
+     "rank": 56,
+     "factors": {
+      "價值": 0.42,
+      "收益": 0.82,
+      "品質": 0.25,
+      "風險": 0.62
+     },
+     "ret_pct": 31.4
+    },
+    {
+     "code": "2392",
+     "name": "正崴",
+     "industry": "電子零組件業",
+     "rank": 130,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.31,
+      "品質": 0.23,
+      "風險": 0.24
+     },
+     "ret_pct": 28.7
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.33,
+    "收益": 0.48,
+    "品質": 0.23,
+    "風險": 0.37
+   },
+   "picks_factor_avg": {
+    "價值": 0.71,
+    "收益": 0.74,
+    "品質": 0.36,
+    "風險": 0.86
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "4968",
+     "name": "立積",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2316",
+     "name": "楠梓電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "9935",
+     "name": "慶豐富",
+     "industry": "其他"
+    },
+    {
+     "code": "1417",
+     "name": "嘉裕",
+     "industry": "紡織纖維"
+    },
+    {
+     "code": "2323",
+     "name": "中環",
+     "industry": "光電業"
+    },
+    {
+     "code": "2367",
+     "name": "燿華",
+     "industry": "電子工業"
+    },
+    {
+     "code": "5258",
+     "name": "虹堡",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2504",
+     "name": "國產",
+     "industry": "建材營造"
+    },
+    {
+     "code": "2101",
+     "name": "南港",
+     "industry": "橡膠工業"
+    },
+    {
+     "code": "6669",
+     "name": "緯穎",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "5469",
+     "name": "瀚宇博",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6451",
+     "name": "訊芯-KY",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 152,
+    "pool": 267,
+    "factors": {
+     "價值": 0.21,
+     "收益": 0.6,
+     "品質": 0.15,
+     "風險": 0.62
+    },
+    "ret_pct": 16.2
+   }
+  },
+  {
+   "signal_date": "2019-10-15",
+   "to": "2020-01-15",
+   "pool_size": 271,
+   "picks": [
+    {
+     "code": "9904",
+     "name": "寶成",
+     "industry": "其他",
+     "rank": 1,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.72,
+      "品質": 0.47,
+      "風險": 0.91
+     },
+     "ret_pct": -1.0
+    },
+    {
+     "code": "1434",
+     "name": "福懋",
+     "industry": "紡織纖維",
+     "rank": 2,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.81,
+      "品質": 0.34,
+      "風險": 0.86
+     },
+     "ret_pct": -1.7
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.53,
+      "收益": 0.95,
+      "品質": 0.45,
+      "風險": 0.85
+     },
+     "ret_pct": 0.0
+    },
+    {
+     "code": "2015",
+     "name": "豐興",
+     "industry": "鋼鐵工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.9,
+      "品質": 0.26,
+      "風險": 0.77
+     },
+     "ret_pct": 3.4
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.42,
+      "品質": 0.48,
+      "風險": 0.87
+     },
+     "ret_pct": 6.7
+    },
+    {
+     "code": "5534",
+     "name": "長虹",
+     "industry": "建材營造",
+     "rank": 6,
+     "factors": {
+      "價值": 0.66,
+      "收益": 0.97,
+      "品質": 0.19,
+      "風險": 0.88
+     },
+     "ret_pct": 3.9
+    },
+    {
+     "code": "9933",
+     "name": "中鼎",
+     "industry": "其他",
+     "rank": 7,
+     "factors": {
+      "價值": 0.67,
+      "收益": 0.87,
+      "品質": 0.38,
+      "風險": 0.78
+     },
+     "ret_pct": -9.3
+    },
+    {
+     "code": "2002",
+     "name": "中鋼",
+     "industry": "鋼鐵工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.61,
+      "品質": 0.24,
+      "風險": 0.98
+     },
+     "ret_pct": 3.7
+    }
+   ],
+   "picks_avg_ret_pct": 0.7,
+   "etf_ret_pct": 11.3,
+   "winners": [
+    {
+     "code": "3653",
+     "name": "健策",
+     "industry": "電子工業",
+     "rank": 263,
+     "factors": {
+      "價值": 0.24,
+      "收益": 0.07,
+      "品質": 0.38,
+      "風險": 0.06
+     },
+     "ret_pct": 60.6
+    },
+    {
+     "code": "6278",
+     "name": "台表科",
+     "industry": "光電業",
+     "rank": 209,
+     "factors": {
+      "價值": 0.24,
+      "收益": 0.16,
+      "品質": 0.41,
+      "風險": 0.49
+     },
+     "ret_pct": 57.8
+    },
+    {
+     "code": "9802",
+     "name": "鈺齊-KY",
+     "industry": "其他",
+     "rank": 48,
+     "factors": {
+      "價值": 0.23,
+      "收益": 0.84,
+      "品質": 0.25,
+      "風險": 0.87
+     },
+     "ret_pct": 48.8
+    },
+    {
+     "code": "8210",
+     "name": "勤誠",
+     "industry": "電子工業",
+     "rank": 73,
+     "factors": {
+      "價值": 0.4,
+      "收益": 0.92,
+      "品質": 0.21,
+      "風險": 0.48
+     },
+     "ret_pct": 46.1
+    },
+    {
+     "code": "2393",
+     "name": "億光",
+     "industry": "電子工業",
+     "rank": 38,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.47,
+      "品質": 0.39,
+      "風險": 0.63
+     },
+     "ret_pct": 43.4
+    },
+    {
+     "code": "2456",
+     "name": "奇力新",
+     "industry": "電子零組件業",
+     "rank": 205,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.26,
+      "品質": 0.03,
+      "風險": 0.13
+     },
+     "ret_pct": 42.8
+    },
+    {
+     "code": "2478",
+     "name": "大毅",
+     "industry": "電子零組件業",
+     "rank": 225,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.52,
+      "品質": 0.01,
+      "風險": 0.0
+     },
+     "ret_pct": 41.0
+    },
+    {
+     "code": "5269",
+     "name": "祥碩",
+     "industry": "半導體業",
+     "rank": 238,
+     "factors": {
+      "價值": 0.65,
+      "收益": 0.01,
+      "品質": 0.3,
+      "風險": 0.16
+     },
+     "ret_pct": 40.6
+    },
+    {
+     "code": "6415",
+     "name": "矽力*-KY",
+     "industry": "半導體業",
+     "rank": 182,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.5,
+      "品質": 0.42,
+      "風險": 0.14
+     },
+     "ret_pct": 37.1
+    },
+    {
+     "code": "3056",
+     "name": "富華新",
+     "industry": "建材營造",
+     "rank": 175,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.5,
+      "品質": 0.23,
+      "風險": 0.7
+     },
+     "ret_pct": 35.0
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.45,
+    "收益": 0.42,
+    "品質": 0.26,
+    "風險": 0.37
+   },
+   "picks_factor_avg": {
+    "價值": 0.78,
+    "收益": 0.78,
+    "品質": 0.35,
+    "風險": 0.86
+   },
+   "universe_top20_excluded": 8,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2705",
+     "name": "六福",
+     "industry": "觀光事業"
+    },
+    {
+     "code": "2406",
+     "name": "國碩",
+     "industry": "光電業"
+    },
+    {
+     "code": "6669",
+     "name": "緯穎",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業"
+    },
+    {
+     "code": "4934",
+     "name": "太極",
+     "industry": "光電業"
+    },
+    {
+     "code": "2448",
+     "name": "晶電",
+     "industry": "光電業"
+    },
+    {
+     "code": "2537",
+     "name": "聯上發",
+     "industry": "建材營造"
+    },
+    {
+     "code": "6288",
+     "name": "聯嘉",
+     "industry": "汽車工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 213,
+    "pool": 271,
+    "factors": {
+     "價值": 0.0,
+     "收益": 0.59,
+     "品質": 0.12,
+     "風險": 0.55
+    },
+    "ret_pct": 16.7
+   }
+  },
+  {
+   "signal_date": "2020-01-15",
+   "to": "2020-04-15",
+   "pool_size": 296,
+   "picks": [
+    {
+     "code": "2929",
+     "name": "淘帝-KY",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.82,
+      "品質": 0.98,
+      "風險": 0.77
+     },
+     "ret_pct": -25.7
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.93,
+      "品質": 0.82,
+      "風險": 0.66
+     },
+     "ret_pct": -21.0
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.91,
+      "品質": 0.5,
+      "風險": 0.86
+     },
+     "ret_pct": -3.0
+    },
+    {
+     "code": "2634",
+     "name": "漢翔",
+     "industry": "航運業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.85,
+      "收益": 0.66,
+      "品質": 0.87,
+      "風險": 0.69
+     },
+     "ret_pct": -17.9
+    },
+    {
+     "code": "9904",
+     "name": "寶成",
+     "industry": "其他",
+     "rank": 5,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.23,
+      "品質": 0.95,
+      "風險": 0.77
+     },
+     "ret_pct": -24.2
+    },
+    {
+     "code": "3209",
+     "name": "全科",
+     "industry": "電子通路業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.64,
+      "收益": 0.45,
+      "品質": 0.97,
+      "風險": 0.84
+     },
+     "ret_pct": -9.4
+    },
+    {
+     "code": "3515",
+     "name": "華擎",
+     "industry": "電腦及週邊設備業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.83,
+      "品質": 0.94,
+      "風險": 0.72
+     },
+     "ret_pct": 47.3
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.73,
+      "收益": 0.41,
+      "品質": 0.99,
+      "風險": 0.76
+     },
+     "ret_pct": -0.8
+    }
+   ],
+   "picks_avg_ret_pct": -6.8,
+   "etf_ret_pct": -14.1,
+   "winners": [
+    {
+     "code": "9919",
+     "name": "康那香",
+     "industry": "其他",
+     "rank": 234,
+     "factors": {
+      "價值": 0.04,
+      "收益": 0.04,
+      "品質": 0.72,
+      "風險": 0.65
+     },
+     "ret_pct": 64.3
+    },
+    {
+     "code": "3515",
+     "name": "華擎",
+     "industry": "電腦及週邊設備業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.83,
+      "品質": 0.94,
+      "風險": 0.72
+     },
+     "ret_pct": 47.3
+    },
+    {
+     "code": "6166",
+     "name": "凌華",
+     "industry": "電子工業",
+     "rank": 135,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.08,
+      "品質": 0.7,
+      "風險": 0.31
+     },
+     "ret_pct": 34.8
+    },
+    {
+     "code": "4119",
+     "name": "旭富",
+     "industry": "化學生技醫療",
+     "rank": 102,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.25,
+      "品質": 0.65,
+      "風險": 0.59
+     },
+     "ret_pct": 29.2
+    },
+    {
+     "code": "3545",
+     "name": "敦泰",
+     "industry": "半導體業",
+     "rank": 296,
+     "factors": {
+      "價值": 0.31,
+      "收益": 0.02,
+      "品質": 0.0,
+      "風險": 0.23
+     },
+     "ret_pct": 26.9
+    },
+    {
+     "code": "8046",
+     "name": "南電",
+     "industry": "電子工業",
+     "rank": 293,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.03,
+      "品質": 0.61,
+      "風險": 0.0
+     },
+     "ret_pct": 24.4
+    },
+    {
+     "code": "4746",
+     "name": "台耀",
+     "industry": "生技醫療業",
+     "rank": 197,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.1,
+      "品質": 0.53,
+      "風險": 0.17
+     },
+     "ret_pct": 20.5
+    },
+    {
+     "code": "3532",
+     "name": "台勝科",
+     "industry": "半導體業",
+     "rank": 205,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.58,
+      "品質": 0.01,
+      "風險": 0.18
+     },
+     "ret_pct": 19.6
+    },
+    {
+     "code": "2478",
+     "name": "大毅",
+     "industry": "電子零組件業",
+     "rank": 259,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.54,
+      "品質": 0.01,
+      "風險": 0.01
+     },
+     "ret_pct": 19.2
+    },
+    {
+     "code": "3042",
+     "name": "晶技",
+     "industry": "電子工業",
+     "rank": 179,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.43,
+      "品質": 0.82,
+      "風險": 0.52
+     },
+     "ret_pct": 18.2
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.5,
+    "收益": 0.29,
+    "品質": 0.5,
+    "風險": 0.34
+   },
+   "picks_factor_avg": {
+    "價值": 0.77,
+    "收益": 0.65,
+    "品質": 0.88,
+    "風險": 0.76
+   },
+   "universe_top20_excluded": 9,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2368",
+     "name": "金像電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4967",
+     "name": "十銓",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2342",
+     "name": "茂矽",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2102",
+     "name": "泰豐",
+     "industry": "橡膠工業"
+    },
+    {
+     "code": "6531",
+     "name": "愛普*",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2614",
+     "name": "東森",
+     "industry": "貿易百貨"
+    },
+    {
+     "code": "4142",
+     "name": "國光生",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "6416",
+     "name": "瑞祺電通",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "4927",
+     "name": "泰鼎-KY",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 167,
+    "pool": 296,
+    "factors": {
+     "價值": 0.03,
+     "收益": 0.6,
+     "品質": 0.63,
+     "風險": 0.6
+    },
+    "ret_pct": -14.6
+   }
+  },
+  {
+   "signal_date": "2020-04-15",
+   "to": "2020-07-15",
+   "pool_size": 326,
+   "picks": [
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.64,
+      "收益": 0.91,
+      "品質": 0.99,
+      "風險": 0.91
+     },
+     "ret_pct": 12.1
+    },
+    {
+     "code": "6214",
+     "name": "精誠",
+     "industry": "資訊服務業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.98,
+      "品質": 0.86,
+      "風險": 0.98
+     },
+     "ret_pct": 8.7
+    },
+    {
+     "code": "5534",
+     "name": "長虹",
+     "industry": "建材營造",
+     "rank": 3,
+     "factors": {
+      "價值": 0.78,
+      "收益": 0.98,
+      "品質": 0.6,
+      "風險": 0.8
+     },
+     "ret_pct": 17.0
+    },
+    {
+     "code": "2634",
+     "name": "漢翔",
+     "industry": "航運業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.67,
+      "品質": 0.83,
+      "風險": 0.79
+     },
+     "ret_pct": 1.0
+    },
+    {
+     "code": "9911",
+     "name": "櫻花",
+     "industry": "其他",
+     "rank": 5,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.93,
+      "品質": 0.95,
+      "風險": 0.88
+     },
+     "ret_pct": 10.3
+    },
+    {
+     "code": "3705",
+     "name": "永信",
+     "industry": "化學生技醫療",
+     "rank": 6,
+     "factors": {
+      "價值": 0.63,
+      "收益": 0.74,
+      "品質": 0.8,
+      "風險": 0.97
+     },
+     "ret_pct": 8.7
+    },
+    {
+     "code": "8112",
+     "name": "至上",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.14,
+      "收益": 1.0,
+      "品質": 0.99,
+      "風險": 0.98
+     },
+     "ret_pct": -5.6
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.65,
+      "品質": 0.83,
+      "風險": 0.68
+     },
+     "ret_pct": 39.3
+    }
+   ],
+   "picks_avg_ret_pct": 11.4,
+   "etf_ret_pct": 19.5,
+   "winners": [
+    {
+     "code": "4133",
+     "name": "亞諾法",
+     "industry": "化學生技醫療",
+     "rank": 310,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.03,
+      "品質": 0.06,
+      "風險": 0.77
+     },
+     "ret_pct": 229.9
+    },
+    {
+     "code": "2417",
+     "name": "圓剛",
+     "industry": "電子工業",
+     "rank": 222,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.5,
+      "品質": 0.54,
+      "風險": 0.48
+     },
+     "ret_pct": 223.6
+    },
+    {
+     "code": "1325",
+     "name": "恆大",
+     "industry": "塑膠工業",
+     "rank": 202,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.08,
+      "品質": 0.67,
+      "風險": 0.98
+     },
+     "ret_pct": 205.2
+    },
+    {
+     "code": "1734",
+     "name": "杏輝",
+     "industry": "化學生技醫療",
+     "rank": 244,
+     "factors": {
+      "價值": 0.54,
+      "收益": 0.0,
+      "品質": 0.68,
+      "風險": 0.3
+     },
+     "ret_pct": 167.9
+    },
+    {
+     "code": "9921",
+     "name": "巨大",
+     "industry": "其他",
+     "rank": 152,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.05,
+      "品質": 0.88,
+      "風險": 0.07
+     },
+     "ret_pct": 134.4
+    },
+    {
+     "code": "9919",
+     "name": "康那香",
+     "industry": "其他",
+     "rank": 208,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.03,
+      "品質": 0.69,
+      "風險": 0.97
+     },
+     "ret_pct": 115.9
+    },
+    {
+     "code": "5269",
+     "name": "祥碩",
+     "industry": "半導體業",
+     "rank": 233,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.01,
+      "品質": 0.79,
+      "風險": 0.58
+     },
+     "ret_pct": 111.7
+    },
+    {
+     "code": "9914",
+     "name": "美利達",
+     "industry": "其他",
+     "rank": 163,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.03,
+      "品質": 0.94,
+      "風險": 0.04
+     },
+     "ret_pct": 100.8
+    },
+    {
+     "code": "5215",
+     "name": "科嘉-KY",
+     "industry": "電腦及週邊設備業",
+     "rank": 239,
+     "factors": {
+      "價值": 0.12,
+      "收益": 0.42,
+      "品質": 0.62,
+      "風險": 0.38
+     },
+     "ret_pct": 88.5
+    },
+    {
+     "code": "3669",
+     "name": "圓展",
+     "industry": "光電業",
+     "rank": 313,
+     "factors": {
+      "價值": 0.22,
+      "收益": 0.07,
+      "品質": 0.53,
+      "風險": 0.15
+     },
+     "ret_pct": 70.3
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.32,
+    "收益": 0.12,
+    "品質": 0.64,
+    "風險": 0.47
+   },
+   "picks_factor_avg": {
+    "價值": 0.59,
+    "收益": 0.86,
+    "品質": 0.86,
+    "風險": 0.88
+   },
+   "universe_top20_excluded": 11,
+   "universe_top20_excluded_list": [
+    {
+     "code": "6531",
+     "name": "愛普*",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4142",
+     "name": "國光生",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2390",
+     "name": "云辰",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "3321",
+     "name": "同泰",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6443",
+     "name": "元晶",
+     "industry": "光電業"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6706",
+     "name": "惠特",
+     "industry": "光電業"
+    },
+    {
+     "code": "3041",
+     "name": "揚智",
+     "industry": "半導體業"
+    },
+    {
+     "code": "1598",
+     "name": "岱宇",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "3576",
+     "name": "聯合再生",
+     "industry": "電子工業"
+    },
+    {
+     "code": "1449",
+     "name": "佳和",
+     "industry": "紡織纖維"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 131,
+    "pool": 326,
+    "factors": {
+     "價值": 0.06,
+     "收益": 0.6,
+     "品質": 0.6,
+     "風險": 0.79
+    },
+    "ret_pct": 27.3
+   }
+  },
+  {
+   "signal_date": "2020-07-15",
+   "to": "2020-10-15",
+   "pool_size": 356,
+   "picks": [
+    {
+     "code": "8112",
+     "name": "至上",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.61,
+      "收益": 1.0,
+      "品質": 0.98,
+      "風險": 0.97
+     },
+     "ret_pct": -1.0
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.61,
+      "收益": 0.92,
+      "品質": 0.99,
+      "風險": 0.91
+     },
+     "ret_pct": -1.0
+    },
+    {
+     "code": "3705",
+     "name": "永信",
+     "industry": "化學生技醫療",
+     "rank": 3,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.76,
+      "品質": 0.81,
+      "風險": 0.97
+     },
+     "ret_pct": -6.5
+    },
+    {
+     "code": "6214",
+     "name": "精誠",
+     "industry": "資訊服務業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.46,
+      "收益": 0.98,
+      "品質": 0.8,
+      "風險": 0.97
+     },
+     "ret_pct": 0.5
+    },
+    {
+     "code": "5534",
+     "name": "長虹",
+     "industry": "建材營造",
+     "rank": 5,
+     "factors": {
+      "價值": 0.82,
+      "收益": 0.98,
+      "品質": 0.59,
+      "風險": 0.8
+     },
+     "ret_pct": -4.3
+    },
+    {
+     "code": "5515",
+     "name": "建國",
+     "industry": "建材營造",
+     "rank": 6,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.77,
+      "品質": 0.95,
+      "風險": 0.59
+     },
+     "ret_pct": 12.0
+    },
+    {
+     "code": "3030",
+     "name": "德律",
+     "industry": "其他電子業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.53,
+      "收益": 0.95,
+      "品質": 0.91,
+      "風險": 0.68
+     },
+     "ret_pct": 1.6
+    },
+    {
+     "code": "3033",
+     "name": "威健",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.95,
+      "品質": 0.92,
+      "風險": 0.42
+     },
+     "ret_pct": 19.7
+    }
+   ],
+   "picks_avg_ret_pct": 2.6,
+   "etf_ret_pct": 9.7,
+   "winners": [
+    {
+     "code": "3669",
+     "name": "圓展",
+     "industry": "光電業",
+     "rank": 291,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.06,
+      "品質": 0.73,
+      "風險": 0.14
+     },
+     "ret_pct": 132.5
+    },
+    {
+     "code": "2303",
+     "name": "聯電",
+     "industry": "半導體業",
+     "rank": 78,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.22,
+      "品質": 0.81,
+      "風險": 0.96
+     },
+     "ret_pct": 97.2
+    },
+    {
+     "code": "2417",
+     "name": "圓剛",
+     "industry": "電子工業",
+     "rank": 128,
+     "factors": {
+      "價值": 0.46,
+      "收益": 0.5,
+      "品質": 0.69,
+      "風險": 0.45
+     },
+     "ret_pct": 85.0
+    },
+    {
+     "code": "1513",
+     "name": "中興電",
+     "industry": "電機機械",
+     "rank": 55,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.76,
+      "品質": 0.92,
+      "風險": 0.68
+     },
+     "ret_pct": 74.8
+    },
+    {
+     "code": "2387",
+     "name": "精元",
+     "industry": "電子工業",
+     "rank": 338,
+     "factors": {
+      "價值": 0.09,
+      "收益": 0.09,
+      "品質": 0.85,
+      "風險": 0.08
+     },
+     "ret_pct": 74.6
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "industry": "電機機械",
+     "rank": 301,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.04,
+      "品質": 0.63,
+      "風險": 0.52
+     },
+     "ret_pct": 71.4
+    },
+    {
+     "code": "3037",
+     "name": "欣興",
+     "industry": "電子工業",
+     "rank": 123,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.54,
+      "品質": 0.91,
+      "風險": 0.12
+     },
+     "ret_pct": 65.1
+    },
+    {
+     "code": "9958",
+     "name": "世紀鋼",
+     "industry": "鋼鐵工業",
+     "rank": 97,
+     "factors": {
+      "價值": 0.75,
+      "收益": 0.0,
+      "品質": 0.53,
+      "風險": 0.97
+     },
+     "ret_pct": 62.9
+    },
+    {
+     "code": "2108",
+     "name": "南帝",
+     "industry": "橡膠工業",
+     "rank": 244,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.37,
+      "品質": 0.23,
+      "風險": 0.61
+     },
+     "ret_pct": 60.7
+    },
+    {
+     "code": "8261",
+     "name": "富鼎",
+     "industry": "半導體業",
+     "rank": 215,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.05,
+      "品質": 0.96,
+      "風險": 0.11
+     },
+     "ret_pct": 60.1
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.41,
+    "收益": 0.26,
+    "品質": 0.73,
+    "風險": 0.47
+   },
+   "picks_factor_avg": {
+    "價值": 0.69,
+    "收益": 0.91,
+    "品質": 0.87,
+    "風險": 0.79
+   },
+   "universe_top20_excluded": 15,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3686",
+     "name": "達能",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2406",
+     "name": "國碩",
+     "industry": "光電業"
+    },
+    {
+     "code": "6443",
+     "name": "元晶",
+     "industry": "光電業"
+    },
+    {
+     "code": "3027",
+     "name": "盛達",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "4976",
+     "name": "佳凌",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6165",
+     "name": "浪凡",
+     "industry": "電子零組件業"
+    },
+    {
+     "code": "3057",
+     "name": "喬鼎",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "1309",
+     "name": "台達化",
+     "industry": "塑膠工業"
+    },
+    {
+     "code": "1598",
+     "name": "岱宇",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "2349",
+     "name": "錸德",
+     "industry": "光電業"
+    },
+    {
+     "code": "1609",
+     "name": "大亞",
+     "industry": "電器電纜"
+    },
+    {
+     "code": "1444",
+     "name": "力麗",
+     "industry": "紡織纖維"
+    },
+    {
+     "code": "3703",
+     "name": "欣陸",
+     "industry": "建材營造"
+    },
+    {
+     "code": "3149",
+     "name": "正達",
+     "industry": "光電業"
+    },
+    {
+     "code": "3708",
+     "name": "上緯投控",
+     "industry": "化學工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 130,
+    "pool": 356,
+    "factors": {
+     "價值": 0.12,
+     "收益": 0.6,
+     "品質": 0.6,
+     "風險": 0.78
+    },
+    "ret_pct": 25.5
+   }
+  },
+  {
+   "signal_date": "2020-10-15",
+   "to": "2021-01-15",
+   "pool_size": 343,
+   "picks": [
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.92,
+      "品質": 1.0,
+      "風險": 0.95
+     },
+     "ret_pct": 10.7
+    },
+    {
+     "code": "8112",
+     "name": "至上",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.76,
+      "收益": 1.0,
+      "品質": 0.99,
+      "風險": 0.97
+     },
+     "ret_pct": 17.8
+    },
+    {
+     "code": "6214",
+     "name": "精誠",
+     "industry": "資訊服務業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.67,
+      "收益": 0.97,
+      "品質": 0.87,
+      "風險": 0.97
+     },
+     "ret_pct": 5.9
+    },
+    {
+     "code": "2356",
+     "name": "英業達",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.43,
+      "品質": 0.98,
+      "風險": 0.96
+     },
+     "ret_pct": 7.0
+    },
+    {
+     "code": "5534",
+     "name": "長虹",
+     "industry": "建材營造",
+     "rank": 5,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.98,
+      "品質": 0.6,
+      "風險": 0.82
+     },
+     "ret_pct": 1.4
+    },
+    {
+     "code": "2535",
+     "name": "達欣工",
+     "industry": "建材營造",
+     "rank": 6,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.98,
+      "品質": 0.85,
+      "風險": 0.9
+     },
+     "ret_pct": 6.9
+    },
+    {
+     "code": "3209",
+     "name": "全科",
+     "industry": "電子通路業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.45,
+      "品質": 0.97,
+      "風險": 0.81
+     },
+     "ret_pct": 15.3
+    },
+    {
+     "code": "1701",
+     "name": "中化",
+     "industry": "生技醫療業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.79,
+      "收益": 0.65,
+      "品質": 0.91,
+      "風險": 0.76
+     },
+     "ret_pct": -1.7
+    }
+   ],
+   "picks_avg_ret_pct": 7.9,
+   "etf_ret_pct": 27.2,
+   "winners": [
+    {
+     "code": "2328",
+     "name": "廣宇",
+     "industry": "電子零組件業",
+     "rank": 135,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.71,
+      "品質": 0.12,
+      "風險": 0.41
+     },
+     "ret_pct": 131.9
+    },
+    {
+     "code": "5243",
+     "name": "乙盛-KY",
+     "industry": "光電業",
+     "rank": 213,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.3,
+      "品質": 0.33,
+      "風險": 0.35
+     },
+     "ret_pct": 91.3
+    },
+    {
+     "code": "2615",
+     "name": "萬海",
+     "industry": "航運業",
+     "rank": 110,
+     "factors": {
+      "價值": 0.43,
+      "收益": 0.62,
+      "品質": 0.65,
+      "風險": 0.54
+     },
+     "ret_pct": 79.8
+    },
+    {
+     "code": "2428",
+     "name": "興勤",
+     "industry": "電子工業",
+     "rank": 328,
+     "factors": {
+      "價值": 0.15,
+      "收益": 0.25,
+      "品質": 0.17,
+      "風險": 0.39
+     },
+     "ret_pct": 73.5
+    },
+    {
+     "code": "8046",
+     "name": "南電",
+     "industry": "電子工業",
+     "rank": 229,
+     "factors": {
+      "價值": 0.31,
+      "收益": 0.02,
+      "品質": 0.65,
+      "風險": 0.65
+     },
+     "ret_pct": 71.1
+    },
+    {
+     "code": "2327",
+     "name": "國巨*",
+     "industry": "電子工業",
+     "rank": 243,
+     "factors": {
+      "價值": 0.45,
+      "收益": 0.47,
+      "品質": 0.56,
+      "風險": 0.07
+     },
+     "ret_pct": 70.1
+    },
+    {
+     "code": "1590",
+     "name": "亞德客-KY",
+     "industry": "電機機械",
+     "rank": 311,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.01,
+      "品質": 0.66,
+      "風險": 0.43
+     },
+     "ret_pct": 67.2
+    },
+    {
+     "code": "6271",
+     "name": "同欣電",
+     "industry": "半導體業",
+     "rank": 101,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.75,
+      "品質": 0.7,
+      "風險": 0.21
+     },
+     "ret_pct": 64.8
+    },
+    {
+     "code": "2436",
+     "name": "偉詮電",
+     "industry": "半導體業",
+     "rank": 42,
+     "factors": {
+      "價值": 0.36,
+      "收益": 0.62,
+      "品質": 0.96,
+      "風險": 0.73
+     },
+     "ret_pct": 61.7
+    },
+    {
+     "code": "3588",
+     "name": "通嘉",
+     "industry": "半導體業",
+     "rank": 246,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.11,
+      "品質": 0.78,
+      "風險": 0.5
+     },
+     "ret_pct": 60.0
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.4,
+    "收益": 0.39,
+    "品質": 0.56,
+    "風險": 0.43
+   },
+   "picks_factor_avg": {
+    "價值": 0.79,
+    "收益": 0.8,
+    "品質": 0.89,
+    "風險": 0.89
+   },
+   "universe_top20_excluded": 14,
+   "universe_top20_excluded_list": [
+    {
+     "code": "4961",
+     "name": "天鈺",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2009",
+     "name": "第一銅",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "2375",
+     "name": "凱美",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2609",
+     "name": "陽明",
+     "industry": "航運業"
+    },
+    {
+     "code": "3149",
+     "name": "正達",
+     "industry": "光電業"
+    },
+    {
+     "code": "4968",
+     "name": "立積",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6533",
+     "name": "晶心科",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2603",
+     "name": "長榮",
+     "industry": "航運業"
+    },
+    {
+     "code": "6531",
+     "name": "愛普*",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4976",
+     "name": "佳凌",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2038",
+     "name": "海光",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "1435",
+     "name": "中福",
+     "industry": "其他"
+    },
+    {
+     "code": "3704",
+     "name": "合勤控",
+     "industry": "通信網路業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 117,
+    "pool": 343,
+    "factors": {
+     "價值": 0.04,
+     "收益": 0.6,
+     "品質": 0.74,
+     "風險": 0.8
+    },
+    "ret_pct": 33.3
+   }
+  },
+  {
+   "signal_date": "2021-01-15",
+   "to": "2021-04-15",
+   "pool_size": 356,
+   "picks": [
+    {
+     "code": "1604",
+     "name": "聲寶",
+     "industry": "電器電纜",
+     "rank": 1,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.85,
+      "品質": 0.9,
+      "風險": 0.89
+     },
+     "ret_pct": 19.8
+    },
+    {
+     "code": "1227",
+     "name": "佳格",
+     "industry": "食品工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.68,
+      "品質": 0.9,
+      "風險": 0.81
+     },
+     "ret_pct": -3.8
+    },
+    {
+     "code": "2356",
+     "name": "英業達",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.44,
+      "品質": 0.97,
+      "風險": 0.95
+     },
+     "ret_pct": 13.5
+    },
+    {
+     "code": "3029",
+     "name": "零壹",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.85,
+      "品質": 0.92,
+      "風險": 0.86
+     },
+     "ret_pct": 22.5
+    },
+    {
+     "code": "1701",
+     "name": "中化",
+     "industry": "生技醫療業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.65,
+      "品質": 0.92,
+      "風險": 0.71
+     },
+     "ret_pct": 3.3
+    },
+    {
+     "code": "2353",
+     "name": "宏碁",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.66,
+      "品質": 0.98,
+      "風險": 0.78
+     },
+     "ret_pct": 32.5
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 7,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.27,
+      "品質": 0.98,
+      "風險": 0.98
+     },
+     "ret_pct": 2.6
+    },
+    {
+     "code": "3209",
+     "name": "全科",
+     "industry": "電子通路業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.45,
+      "品質": 0.99,
+      "風險": 0.83
+     },
+     "ret_pct": 27.2
+    }
+   ],
+   "picks_avg_ret_pct": 14.7,
+   "etf_ret_pct": 5.6,
+   "winners": [
+    {
+     "code": "2108",
+     "name": "南帝",
+     "industry": "橡膠工業",
+     "rank": 181,
+     "factors": {
+      "價值": 0.23,
+      "收益": 0.33,
+      "品質": 0.52,
+      "風險": 0.81
+     },
+     "ret_pct": 146.5
+    },
+    {
+     "code": "1517",
+     "name": "利奇",
+     "industry": "電機機械",
+     "rank": 278,
+     "factors": {
+      "價值": 0.32,
+      "收益": 0.05,
+      "品質": 0.64,
+      "風險": 0.46
+     },
+     "ret_pct": 127.6
+    },
+    {
+     "code": "3006",
+     "name": "晶豪科",
+     "industry": "半導體業",
+     "rank": 236,
+     "factors": {
+      "價值": 0.29,
+      "收益": 0.24,
+      "品質": 0.71,
+      "風險": 0.38
+     },
+     "ret_pct": 107.6
+    },
+    {
+     "code": "3545",
+     "name": "敦泰",
+     "industry": "半導體業",
+     "rank": 130,
+     "factors": {
+      "價值": 0.35,
+      "收益": 0.03,
+      "品質": 0.91,
+      "風險": 0.87
+     },
+     "ret_pct": 99.1
+    },
+    {
+     "code": "1440",
+     "name": "南紡",
+     "industry": "紡織纖維",
+     "rank": 325,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.08,
+      "品質": 0.23,
+      "風險": 0.62
+     },
+     "ret_pct": 74.9
+    },
+    {
+     "code": "3094",
+     "name": "聯傑",
+     "industry": "電子工業",
+     "rank": 315,
+     "factors": {
+      "價值": 0.16,
+      "收益": 0.22,
+      "品質": 0.15,
+      "風險": 0.67
+     },
+     "ret_pct": 74.3
+    },
+    {
+     "code": "2426",
+     "name": "鼎元",
+     "industry": "光電業",
+     "rank": 271,
+     "factors": {
+      "價值": 0.69,
+      "收益": 0.28,
+      "品質": 0.33,
+      "風險": 0.19
+     },
+     "ret_pct": 69.5
+    },
+    {
+     "code": "3481",
+     "name": "群創",
+     "industry": "光電業",
+     "rank": 344,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.12,
+      "品質": 0.57,
+      "風險": 0.12
+     },
+     "ret_pct": 67.7
+    },
+    {
+     "code": "2010",
+     "name": "春源",
+     "industry": "鋼鐵工業",
+     "rank": 71,
+     "factors": {
+      "價值": 0.34,
+      "收益": 0.25,
+      "品質": 0.94,
+      "風險": 0.95
+     },
+     "ret_pct": 67.3
+    },
+    {
+     "code": "1618",
+     "name": "合機",
+     "industry": "電器電纜",
+     "rank": 92,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.63,
+      "品質": 0.55,
+      "風險": 0.42
+     },
+     "ret_pct": 64.2
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.34,
+    "收益": 0.22,
+    "品質": 0.56,
+    "風險": 0.55
+   },
+   "picks_factor_avg": {
+    "價值": 0.88,
+    "收益": 0.61,
+    "品質": 0.95,
+    "風險": 0.85
+   },
+   "universe_top20_excluded": 16,
+   "universe_top20_excluded_list": [
+    {
+     "code": "6550",
+     "name": "北極星藥業-KY",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "6589",
+     "name": "台康生技",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2465",
+     "name": "麗臺",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3592",
+     "name": "瑞鼎",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2491",
+     "name": "吉祥全",
+     "industry": "光電業"
+    },
+    {
+     "code": "6272",
+     "name": "驊陞",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4961",
+     "name": "天鈺",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2399",
+     "name": "映泰",
+     "industry": "電子工業"
+    },
+    {
+     "code": "1471",
+     "name": "首利",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6582",
+     "name": "申豐",
+     "industry": "橡膠工業"
+    },
+    {
+     "code": "2338",
+     "name": "光罩",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6142",
+     "name": "友勁",
+     "industry": "電子工業"
+    },
+    {
+     "code": "5608",
+     "name": "四維航",
+     "industry": "航運業"
+    },
+    {
+     "code": "2457",
+     "name": "飛宏",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2609",
+     "name": "陽明",
+     "industry": "航運業"
+    },
+    {
+     "code": "1905",
+     "name": "華紙",
+     "industry": "造紙工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 218,
+    "pool": 356,
+    "factors": {
+     "價值": 0.01,
+     "收益": 0.1,
+     "品質": 0.85,
+     "風險": 0.77
+    },
+    "ret_pct": 3.4
+   }
+  },
+  {
+   "signal_date": "2021-04-15",
+   "to": "2021-07-15",
+   "pool_size": 379,
+   "picks": [
+    {
+     "code": "5515",
+     "name": "建國",
+     "industry": "建材營造",
+     "rank": 1,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.76,
+      "品質": 0.96,
+      "風險": 0.92
+     },
+     "ret_pct": 8.1
+    },
+    {
+     "code": "1604",
+     "name": "聲寶",
+     "industry": "電器電纜",
+     "rank": 2,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.83,
+      "品質": 0.91,
+      "風險": 0.84
+     },
+     "ret_pct": -0.8
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.43,
+      "收益": 0.92,
+      "品質": 0.99,
+      "風險": 0.99
+     },
+     "ret_pct": -11.9
+    },
+    {
+     "code": "2357",
+     "name": "華碩",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.42,
+      "品質": 0.98,
+      "風險": 0.96
+     },
+     "ret_pct": 1.5
+    },
+    {
+     "code": "5434",
+     "name": "崇越",
+     "industry": "電子通路業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.52,
+      "收益": 0.87,
+      "品質": 0.98,
+      "風險": 0.82
+     },
+     "ret_pct": 0.9
+    },
+    {
+     "code": "1215",
+     "name": "卜蜂",
+     "industry": "食品工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.82,
+      "品質": 0.71,
+      "風險": 0.84
+     },
+     "ret_pct": 11.1
+    },
+    {
+     "code": "2353",
+     "name": "宏碁",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.66,
+      "品質": 0.95,
+      "風險": 0.7
+     },
+     "ret_pct": -11.7
+    },
+    {
+     "code": "3036",
+     "name": "文曄",
+     "industry": "電子通路業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.39,
+      "品質": 0.99,
+      "風險": 0.85
+     },
+     "ret_pct": 33.4
+    }
+   ],
+   "picks_avg_ret_pct": 3.8,
+   "etf_ret_pct": 2.0,
+   "winners": [
+    {
+     "code": "2636",
+     "name": "台驊控股",
+     "industry": "航運業",
+     "rank": 139,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.41,
+      "品質": 0.9,
+      "風險": 0.53
+     },
+     "ret_pct": 366.5
+    },
+    {
+     "code": "2615",
+     "name": "萬海",
+     "industry": "航運業",
+     "rank": 177,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.63,
+      "品質": 0.51,
+      "風險": 0.13
+     },
+     "ret_pct": 317.5
+    },
+    {
+     "code": "2642",
+     "name": "宅配通",
+     "industry": "航運業",
+     "rank": 70,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.14,
+      "品質": 0.94,
+      "風險": 0.51
+     },
+     "ret_pct": 214.4
+    },
+    {
+     "code": "2637",
+     "name": "慧洋-KY",
+     "industry": "航運業",
+     "rank": 301,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.78,
+      "品質": 0.05,
+      "風險": 0.69
+     },
+     "ret_pct": 135.0
+    },
+    {
+     "code": "2605",
+     "name": "新興",
+     "industry": "航運業",
+     "rank": 378,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.13,
+      "品質": 0.04,
+      "風險": 0.16
+     },
+     "ret_pct": 111.4
+    },
+    {
+     "code": "2032",
+     "name": "新鋼",
+     "industry": "鋼鐵工業",
+     "rank": 141,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.55,
+      "品質": 0.83,
+      "風險": 0.27
+     },
+     "ret_pct": 103.3
+    },
+    {
+     "code": "2607",
+     "name": "榮運",
+     "industry": "航運業",
+     "rank": 376,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.06,
+      "品質": 0.48,
+      "風險": 0.15
+     },
+     "ret_pct": 102.0
+    },
+    {
+     "code": "4919",
+     "name": "新唐",
+     "industry": "半導體業",
+     "rank": 140,
+     "factors": {
+      "價值": 0.7,
+      "收益": 0.23,
+      "品質": 0.73,
+      "風險": 0.55
+     },
+     "ret_pct": 100.9
+    },
+    {
+     "code": "2613",
+     "name": "中櫃",
+     "industry": "航運業",
+     "rank": 357,
+     "factors": {
+      "價值": 0.24,
+      "收益": 0.04,
+      "品質": 0.71,
+      "風險": 0.06
+     },
+     "ret_pct": 98.3
+    },
+    {
+     "code": "3035",
+     "name": "智原",
+     "industry": "半導體業",
+     "rank": 275,
+     "factors": {
+      "價值": 0.44,
+      "收益": 0.11,
+      "品質": 0.9,
+      "風險": 0.21
+     },
+     "ret_pct": 83.8
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.42,
+    "收益": 0.31,
+    "品質": 0.61,
+    "風險": 0.33
+   },
+   "picks_factor_avg": {
+    "價值": 0.75,
+    "收益": 0.71,
+    "品質": 0.93,
+    "風險": 0.86
+   },
+   "universe_top20_excluded": 12,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2609",
+     "name": "陽明",
+     "industry": "航運業"
+    },
+    {
+     "code": "2614",
+     "name": "東森",
+     "industry": "貿易百貨"
+    },
+    {
+     "code": "2603",
+     "name": "長榮",
+     "industry": "航運業"
+    },
+    {
+     "code": "2022",
+     "name": "聚亨",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "2030",
+     "name": "彰源",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "5608",
+     "name": "四維航",
+     "industry": "航運業"
+    },
+    {
+     "code": "2617",
+     "name": "台航",
+     "industry": "航運業"
+    },
+    {
+     "code": "2611",
+     "name": "志信",
+     "industry": "航運業"
+    },
+    {
+     "code": "2023",
+     "name": "燁輝",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "2612",
+     "name": "中航",
+     "industry": "航運業"
+    },
+    {
+     "code": "6672",
+     "name": "騰輝電子-KY",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2007",
+     "name": "燁興",
+     "industry": "鋼鐵工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 250,
+    "pool": 379,
+    "factors": {
+     "價值": 0.08,
+     "收益": 0.09,
+     "品質": 0.92,
+     "風險": 0.67
+    },
+    "ret_pct": -0.4
+   }
+  },
+  {
+   "signal_date": "2021-07-15",
+   "to": "2021-10-15",
+   "pool_size": 390,
+   "picks": [
+    {
+     "code": "6214",
+     "name": "精誠",
+     "industry": "資訊服務業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.96,
+      "品質": 0.75,
+      "風險": 0.99
+     },
+     "ret_pct": 0.1
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.88,
+      "品質": 1.0,
+      "風險": 0.83
+     },
+     "ret_pct": -6.9
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.93,
+      "品質": 0.99,
+      "風險": 0.81
+     },
+     "ret_pct": 8.6
+    },
+    {
+     "code": "1215",
+     "name": "卜蜂",
+     "industry": "食品工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.84,
+      "品質": 0.89,
+      "風險": 0.95
+     },
+     "ret_pct": -0.5
+    },
+    {
+     "code": "2527",
+     "name": "宏璟",
+     "industry": "建材營造",
+     "rank": 5,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.92,
+      "品質": 0.82,
+      "風險": 0.87
+     },
+     "ret_pct": 21.5
+    },
+    {
+     "code": "3044",
+     "name": "健鼎",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.88,
+      "品質": 0.77,
+      "風險": 0.85
+     },
+     "ret_pct": -8.8
+    },
+    {
+     "code": "1604",
+     "name": "聲寶",
+     "industry": "電器電纜",
+     "rank": 7,
+     "factors": {
+      "價值": 0.7,
+      "收益": 0.9,
+      "品質": 0.91,
+      "風險": 0.83
+     },
+     "ret_pct": 5.7
+    },
+    {
+     "code": "5434",
+     "name": "崇越",
+     "industry": "電子通路業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.5,
+      "收益": 0.89,
+      "品質": 0.98,
+      "風險": 0.93
+     },
+     "ret_pct": 6.2
+    }
+   ],
+   "picks_avg_ret_pct": 3.2,
+   "etf_ret_pct": -3.7,
+   "winners": [
+    {
+     "code": "1442",
+     "name": "名軒",
+     "industry": "建材營造",
+     "rank": 205,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.47,
+      "品質": 0.58,
+      "風險": 0.69
+     },
+     "ret_pct": 48.9
+    },
+    {
+     "code": "2430",
+     "name": "燦坤",
+     "industry": "電子工業",
+     "rank": 123,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.36,
+      "品質": 0.91,
+      "風險": 0.88
+     },
+     "ret_pct": 41.1
+    },
+    {
+     "code": "2013",
+     "name": "中鋼構",
+     "industry": "鋼鐵工業",
+     "rank": 113,
+     "factors": {
+      "價值": 0.66,
+      "收益": 0.56,
+      "品質": 0.81,
+      "風險": 0.36
+     },
+     "ret_pct": 34.3
+    },
+    {
+     "code": "3035",
+     "name": "智原",
+     "industry": "半導體業",
+     "rank": 342,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.1,
+      "品質": 0.9,
+      "風險": 0.41
+     },
+     "ret_pct": 32.3
+    },
+    {
+     "code": "1734",
+     "name": "杏輝",
+     "industry": "化學生技醫療",
+     "rank": 377,
+     "factors": {
+      "價值": 0.31,
+      "收益": 0.0,
+      "品質": 0.65,
+      "風險": 0.01
+     },
+     "ret_pct": 32.1
+    },
+    {
+     "code": "1711",
+     "name": "永光",
+     "industry": "化學工業",
+     "rank": 299,
+     "factors": {
+      "價值": 0.22,
+      "收益": 0.07,
+      "品質": 0.65,
+      "風險": 0.66
+     },
+     "ret_pct": 25.6
+    },
+    {
+     "code": "2538",
+     "name": "基泰",
+     "industry": "建材營造",
+     "rank": 200,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.35,
+      "品質": 0.51,
+      "風險": 0.71
+     },
+     "ret_pct": 24.0
+    },
+    {
+     "code": "2527",
+     "name": "宏璟",
+     "industry": "建材營造",
+     "rank": 5,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.92,
+      "品質": 0.82,
+      "風險": 0.87
+     },
+     "ret_pct": 21.5
+    },
+    {
+     "code": "1308",
+     "name": "亞聚",
+     "industry": "塑膠工業",
+     "rank": 309,
+     "factors": {
+      "價值": 0.43,
+      "收益": 0.24,
+      "品質": 0.52,
+      "風險": 0.37
+     },
+     "ret_pct": 20.8
+    },
+    {
+     "code": "2887",
+     "name": "台新新光金",
+     "industry": "金融保險",
+     "rank": 134,
+     "factors": {
+      "價值": 0.42,
+      "收益": 0.41,
+      "品質": 0.5,
+      "風險": 0.98
+     },
+     "ret_pct": 20.6
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.39,
+    "收益": 0.35,
+    "品質": 0.69,
+    "風險": 0.6
+   },
+   "picks_factor_avg": {
+    "價值": 0.79,
+    "收益": 0.9,
+    "品質": 0.89,
+    "風險": 0.88
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "4141",
+     "name": "龍燈-KY",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "6719",
+     "name": "力智",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3576",
+     "name": "聯合再生",
+     "industry": "電子工業"
+    },
+    {
+     "code": "1721",
+     "name": "國慶科技",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2371",
+     "name": "大同",
+     "industry": "電機機械"
+    },
+    {
+     "code": "8033",
+     "name": "雷虎",
+     "industry": "其他"
+    },
+    {
+     "code": "3504",
+     "name": "揚明光",
+     "industry": "光電業"
+    },
+    {
+     "code": "1783",
+     "name": "和康生",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業"
+    },
+    {
+     "code": "5258",
+     "name": "虹堡",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4934",
+     "name": "太極",
+     "industry": "光電業"
+    },
+    {
+     "code": "8367",
+     "name": "建新國際",
+     "industry": "航運業"
+    },
+    {
+     "code": "4927",
+     "name": "泰鼎-KY",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 228,
+    "pool": 390,
+    "factors": {
+     "價值": 0.14,
+     "收益": 0.08,
+     "品質": 0.95,
+     "風險": 0.75
+    },
+    "ret_pct": -1.8
+   }
+  },
+  {
+   "signal_date": "2021-10-15",
+   "to": "2022-01-14",
+   "pool_size": 341,
+   "picks": [
+    {
+     "code": "2542",
+     "name": "興富發",
+     "industry": "建材營造",
+     "rank": 1,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.99,
+      "品質": 0.63,
+      "風險": 0.9
+     },
+     "ret_pct": 3.6
+    },
+    {
+     "code": "1604",
+     "name": "聲寶",
+     "industry": "電器電纜",
+     "rank": 2,
+     "factors": {
+      "價值": 0.6,
+      "收益": 0.95,
+      "品質": 0.97,
+      "風險": 0.84
+     },
+     "ret_pct": 3.0
+    },
+    {
+     "code": "8039",
+     "name": "台虹",
+     "industry": "電子零組件業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.87,
+      "品質": 0.92,
+      "風險": 0.62
+     },
+     "ret_pct": 0.7
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.88,
+      "品質": 0.98,
+      "風險": 0.69
+     },
+     "ret_pct": 18.0
+    },
+    {
+     "code": "3044",
+     "name": "健鼎",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.89,
+      "品質": 0.76,
+      "風險": 0.75
+     },
+     "ret_pct": 9.7
+    },
+    {
+     "code": "6189",
+     "name": "豐藝",
+     "industry": "電子通路業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.48,
+      "品質": 1.0,
+      "風險": 0.95
+     },
+     "ret_pct": 9.6
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.96,
+      "品質": 0.84,
+      "風險": 0.5
+     },
+     "ret_pct": 12.6
+    },
+    {
+     "code": "3706",
+     "name": "神達",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.5,
+      "品質": 0.94,
+      "風險": 0.81
+     },
+     "ret_pct": 16.6
+    }
+   ],
+   "picks_avg_ret_pct": 9.2,
+   "etf_ret_pct": 10.3,
+   "winners": [
+    {
+     "code": "3037",
+     "name": "欣興",
+     "industry": "電子工業",
+     "rank": 152,
+     "factors": {
+      "價值": 0.36,
+      "收益": 0.53,
+      "品質": 0.71,
+      "風險": 0.56
+     },
+     "ret_pct": 74.6
+    },
+    {
+     "code": "2374",
+     "name": "佳能",
+     "industry": "光電業",
+     "rank": 312,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.14,
+      "品質": 0.19,
+      "風險": 0.41
+     },
+     "ret_pct": 74.0
+    },
+    {
+     "code": "3532",
+     "name": "台勝科",
+     "industry": "半導體業",
+     "rank": 253,
+     "factors": {
+      "價值": 0.34,
+      "收益": 0.2,
+      "品質": 0.88,
+      "風險": 0.27
+     },
+     "ret_pct": 70.8
+    },
+    {
+     "code": "2006",
+     "name": "東和鋼鐵",
+     "industry": "鋼鐵工業",
+     "rank": 188,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.3,
+      "品質": 0.85,
+      "風險": 0.16
+     },
+     "ret_pct": 66.7
+    },
+    {
+     "code": "3583",
+     "name": "辛耘",
+     "industry": "半導體業",
+     "rank": 208,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.16,
+      "品質": 0.53,
+      "風險": 0.37
+     },
+     "ret_pct": 55.5
+    },
+    {
+     "code": "3515",
+     "name": "華擎",
+     "industry": "電腦及週邊設備業",
+     "rank": 233,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.27,
+      "品質": 0.63,
+      "風險": 0.15
+     },
+     "ret_pct": 55.1
+    },
+    {
+     "code": "1560",
+     "name": "中砂",
+     "industry": "電機機械",
+     "rank": 161,
+     "factors": {
+      "價值": 0.35,
+      "收益": 0.31,
+      "品質": 0.9,
+      "風險": 0.58
+     },
+     "ret_pct": 52.5
+    },
+    {
+     "code": "3035",
+     "name": "智原",
+     "industry": "半導體業",
+     "rank": 306,
+     "factors": {
+      "價值": 0.0,
+      "收益": 0.08,
+      "品質": 0.84,
+      "風險": 0.46
+     },
+     "ret_pct": 49.0
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "industry": "其他電子業",
+     "rank": 260,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.19,
+      "品質": 0.94,
+      "風險": 0.35
+     },
+     "ret_pct": 46.2
+    },
+    {
+     "code": "4133",
+     "name": "亞諾法",
+     "industry": "化學生技醫療",
+     "rank": 324,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.01,
+      "品質": 0.73,
+      "風險": 0.02
+     },
+     "ret_pct": 44.4
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.44,
+    "收益": 0.22,
+    "品質": 0.72,
+    "風險": 0.33
+   },
+   "picks_factor_avg": {
+    "價值": 0.83,
+    "收益": 0.82,
+    "品質": 0.88,
+    "風險": 0.76
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3051",
+     "name": "力特",
+     "industry": "光電業"
+    },
+    {
+     "code": "6243",
+     "name": "迅杰",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6446",
+     "name": "藥華藥",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2497",
+     "name": "怡利電",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "2498",
+     "name": "宏達電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2340",
+     "name": "台亞",
+     "industry": "光電業"
+    },
+    {
+     "code": "1732",
+     "name": "毛寶",
+     "industry": "化學工業"
+    },
+    {
+     "code": "2388",
+     "name": "威盛",
+     "industry": "半導體業"
+    },
+    {
+     "code": "8478",
+     "name": "東哥遊艇",
+     "industry": "其他"
+    },
+    {
+     "code": "4927",
+     "name": "泰鼎-KY",
+     "industry": "電子工業"
+    },
+    {
+     "code": "5607",
+     "name": "遠雄港",
+     "industry": "航運業"
+    },
+    {
+     "code": "6719",
+     "name": "力智",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2610",
+     "name": "華航",
+     "industry": "航運業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 245,
+    "pool": 341,
+    "factors": {
+     "價值": 0.09,
+     "收益": 0.07,
+     "品質": 0.79,
+     "風險": 0.77
+    },
+    "ret_pct": 12.5
+   }
+  },
+  {
+   "signal_date": "2022-01-14",
+   "to": "2022-04-15",
+   "pool_size": 339,
+   "picks": [
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.7,
+      "品質": 0.95,
+      "風險": 0.95
+     },
+     "ret_pct": -2.7
+    },
+    {
+     "code": "2347",
+     "name": "聯強",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.6,
+      "收益": 0.89,
+      "品質": 0.99,
+      "風險": 0.88
+     },
+     "ret_pct": 14.3
+    },
+    {
+     "code": "2324",
+     "name": "仁寶",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.62,
+      "收益": 0.95,
+      "品質": 0.99,
+      "風險": 0.76
+     },
+     "ret_pct": 1.2
+    },
+    {
+     "code": "2414",
+     "name": "精技",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.69,
+      "收益": 0.93,
+      "品質": 0.93,
+      "風險": 0.76
+     },
+     "ret_pct": 4.3
+    },
+    {
+     "code": "2809",
+     "name": "京城銀",
+     "industry": "金融保險",
+     "rank": 7,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.76,
+      "品質": 0.5,
+      "風險": 0.93
+     },
+     "ret_pct": -3.0
+    },
+    {
+     "code": "2542",
+     "name": "興富發",
+     "industry": "建材營造",
+     "rank": 8,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.48,
+      "品質": 0.8,
+      "風險": 0.92
+     },
+     "ret_pct": 3.7
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 10,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.89,
+      "品質": 0.99,
+      "風險": 0.67
+     },
+     "ret_pct": -7.1
+    },
+    {
+     "code": "2520",
+     "name": "冠德",
+     "industry": "建材營造",
+     "rank": 11,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.86,
+      "品質": 0.71,
+      "風險": 0.68
+     },
+     "ret_pct": -4.1
+    }
+   ],
+   "picks_avg_ret_pct": 0.8,
+   "etf_ret_pct": -10.1,
+   "winners": [
+    {
+     "code": "1708",
+     "name": "東鹼",
+     "industry": "化學工業",
+     "rank": 141,
+     "factors": {
+      "價值": 0.14,
+      "收益": 0.87,
+      "品質": 0.61,
+      "風險": 0.6
+     },
+     "ret_pct": 76.7
+    },
+    {
+     "code": "4736",
+     "name": "泰博",
+     "industry": "化學生技醫療",
+     "rank": 126,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.28,
+      "品質": 0.54,
+      "風險": 0.51
+     },
+     "ret_pct": 60.9
+    },
+    {
+     "code": "2032",
+     "name": "新鋼",
+     "industry": "鋼鐵工業",
+     "rank": 178,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.56,
+      "品質": 0.72,
+      "風險": 0.04
+     },
+     "ret_pct": 59.4
+    },
+    {
+     "code": "4133",
+     "name": "亞諾法",
+     "industry": "化學生技醫療",
+     "rank": 331,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.01,
+      "品質": 0.81,
+      "風險": 0.02
+     },
+     "ret_pct": 50.8
+    },
+    {
+     "code": "2033",
+     "name": "佳大",
+     "industry": "鋼鐵工業",
+     "rank": 288,
+     "factors": {
+      "價值": 0.24,
+      "收益": 0.53,
+      "品質": 0.71,
+      "風險": 0.09
+     },
+     "ret_pct": 47.2
+    },
+    {
+     "code": "1605",
+     "name": "華新",
+     "industry": "電器電纜",
+     "rank": 233,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.34,
+      "品質": 0.79,
+      "風險": 0.26
+     },
+     "ret_pct": 47.1
+    },
+    {
+     "code": "2030",
+     "name": "彰源",
+     "industry": "鋼鐵工業",
+     "rank": 301,
+     "factors": {
+      "價值": 0.34,
+      "收益": 0.34,
+      "品質": 0.65,
+      "風險": 0.09
+     },
+     "ret_pct": 41.4
+    },
+    {
+     "code": "2031",
+     "name": "新光鋼",
+     "industry": "鋼鐵工業",
+     "rank": 251,
+     "factors": {
+      "價值": 0.78,
+      "收益": 0.2,
+      "品質": 0.57,
+      "風險": 0.2
+     },
+     "ret_pct": 39.3
+    },
+    {
+     "code": "3708",
+     "name": "上緯投控",
+     "industry": "化學工業",
+     "rank": 294,
+     "factors": {
+      "價值": 0.49,
+      "收益": 0.24,
+      "品質": 0.67,
+      "風險": 0.08
+     },
+     "ret_pct": 37.4
+    },
+    {
+     "code": "3645",
+     "name": "達邁",
+     "industry": "電子工業",
+     "rank": 204,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.11,
+      "品質": 0.61,
+      "風險": 0.29
+     },
+     "ret_pct": 37.0
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.54,
+    "收益": 0.35,
+    "品質": 0.67,
+    "風險": 0.22
+   },
+   "picks_factor_avg": {
+    "價值": 0.77,
+    "收益": 0.81,
+    "品質": 0.86,
+    "風險": 0.82
+   },
+   "universe_top20_excluded": 9,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3011",
+     "name": "今皓",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6550",
+     "name": "北極星藥業-KY",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "1760",
+     "name": "寶齡富錦",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "1506",
+     "name": "正道",
+     "industry": "電機機械"
+    },
+    {
+     "code": "1795",
+     "name": "美時",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2618",
+     "name": "長榮航",
+     "industry": "航運業"
+    },
+    {
+     "code": "8478",
+     "name": "東哥遊艇",
+     "industry": "其他"
+    },
+    {
+     "code": "2497",
+     "name": "怡利電",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "2611",
+     "name": "志信",
+     "industry": "航運業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 265,
+    "pool": 339,
+    "factors": {
+     "價值": 0.05,
+     "收益": 0.07,
+     "品質": 0.8,
+     "風險": 0.76
+    },
+    "ret_pct": -16.0
+   }
+  },
+  {
+   "signal_date": "2022-04-15",
+   "to": "2022-07-15",
+   "pool_size": 327,
+   "picks": [
+    {
+     "code": "3231",
+     "name": "緯創",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.97,
+      "品質": 1.0,
+      "風險": 0.79
+     },
+     "ret_pct": -9.2
+    },
+    {
+     "code": "8213",
+     "name": "志超",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.96,
+      "品質": 0.92,
+      "風險": 0.75
+     },
+     "ret_pct": -17.0
+    },
+    {
+     "code": "6412",
+     "name": "群電",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.8,
+      "品質": 0.92,
+      "風險": 0.74
+     },
+     "ret_pct": -4.6
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.69,
+      "品質": 0.87,
+      "風險": 0.94
+     },
+     "ret_pct": 1.6
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.79,
+      "收益": 0.9,
+      "品質": 0.98,
+      "風險": 0.67
+     },
+     "ret_pct": -7.2
+    },
+    {
+     "code": "2542",
+     "name": "興富發",
+     "industry": "建材營造",
+     "rank": 9,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.48,
+      "品質": 0.87,
+      "風險": 0.9
+     },
+     "ret_pct": -9.7
+    },
+    {
+     "code": "6257",
+     "name": "矽格",
+     "industry": "半導體業",
+     "rank": 12,
+     "factors": {
+      "價值": 0.66,
+      "收益": 0.89,
+      "品質": 0.87,
+      "風險": 0.69
+     },
+     "ret_pct": -7.4
+    },
+    {
+     "code": "4942",
+     "name": "嘉彰",
+     "industry": "光電業",
+     "rank": 15,
+     "factors": {
+      "價值": 0.63,
+      "收益": 0.94,
+      "品質": 0.75,
+      "風險": 0.75
+     },
+     "ret_pct": -18.1
+    }
+   ],
+   "picks_avg_ret_pct": -8.9,
+   "etf_ret_pct": -12.7,
+   "winners": [
+    {
+     "code": "1319",
+     "name": "東陽",
+     "industry": "汽車工業",
+     "rank": 121,
+     "factors": {
+      "價值": 0.58,
+      "收益": 0.2,
+      "品質": 0.88,
+      "風險": 0.64
+     },
+     "ret_pct": 61.1
+    },
+    {
+     "code": "2419",
+     "name": "仲琦",
+     "industry": "通信網路業",
+     "rank": 296,
+     "factors": {
+      "價值": 0.49,
+      "收益": 0.23,
+      "品質": 0.16,
+      "風險": 0.49
+     },
+     "ret_pct": 35.0
+    },
+    {
+     "code": "9802",
+     "name": "鈺齊-KY",
+     "industry": "其他",
+     "rank": 312,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.24,
+      "品質": 0.7,
+      "風險": 0.15
+     },
+     "ret_pct": 34.2
+    },
+    {
+     "code": "2206",
+     "name": "三陽工業",
+     "industry": "汽車工業",
+     "rank": 57,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.78,
+      "品質": 0.89,
+      "風險": 0.63
+     },
+     "ret_pct": 29.0
+    },
+    {
+     "code": "3008",
+     "name": "大立光",
+     "industry": "光電業",
+     "rank": 229,
+     "factors": {
+      "價值": 1.0,
+      "收益": 0.59,
+      "品質": 0.13,
+      "風險": 0.08
+     },
+     "ret_pct": 22.5
+    },
+    {
+     "code": "2359",
+     "name": "所羅門",
+     "industry": "其他電子業",
+     "rank": 150,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.22,
+      "品質": 0.95,
+      "風險": 0.6
+     },
+     "ret_pct": 20.4
+    },
+    {
+     "code": "3062",
+     "name": "建漢",
+     "industry": "電子工業",
+     "rank": 326,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.01,
+      "品質": 0.13,
+      "風險": 0.25
+     },
+     "ret_pct": 20.0
+    },
+    {
+     "code": "1514",
+     "name": "亞力",
+     "industry": "電機機械",
+     "rank": 227,
+     "factors": {
+      "價值": 0.14,
+      "收益": 0.36,
+      "品質": 0.75,
+      "風險": 0.57
+     },
+     "ret_pct": 16.8
+    },
+    {
+     "code": "4915",
+     "name": "致伸",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.83,
+      "品質": 0.97,
+      "風險": 0.7
+     },
+     "ret_pct": 16.4
+    },
+    {
+     "code": "5388",
+     "name": "中磊",
+     "industry": "通信網路業",
+     "rank": 149,
+     "factors": {
+      "價值": 0.33,
+      "收益": 0.21,
+      "品質": 0.98,
+      "風險": 0.65
+     },
+     "ret_pct": 15.4
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.43,
+    "收益": 0.37,
+    "品質": 0.65,
+    "風險": 0.48
+   },
+   "picks_factor_avg": {
+    "價值": 0.8,
+    "收益": 0.83,
+    "品質": 0.9,
+    "風險": 0.78
+   },
+   "universe_top20_excluded": 10,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2482",
+     "name": "連宇",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "2305",
+     "name": "全友",
+     "industry": "電子工業"
+    },
+    {
+     "code": "5258",
+     "name": "虹堡",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6446",
+     "name": "藥華藥",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "3504",
+     "name": "揚明光",
+     "industry": "光電業"
+    },
+    {
+     "code": "8028",
+     "name": "昇陽半導體",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3535",
+     "name": "晶彩科",
+     "industry": "光電業"
+    },
+    {
+     "code": "1453",
+     "name": "大將",
+     "industry": "紡織纖維"
+    },
+    {
+     "code": "2201",
+     "name": "裕隆",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "3047",
+     "name": "訊舟",
+     "industry": "通信網路業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 180,
+    "pool": 327,
+    "factors": {
+     "價值": 0.3,
+     "收益": 0.07,
+     "品質": 0.88,
+     "風險": 0.76
+    },
+    "ret_pct": -11.9
+   }
+  },
+  {
+   "signal_date": "2022-07-15",
+   "to": "2022-10-14",
+   "pool_size": 319,
+   "picks": [
+    {
+     "code": "3231",
+     "name": "緯創",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.98,
+      "品質": 0.99,
+      "風險": 0.78
+     },
+     "ret_pct": 8.6
+    },
+    {
+     "code": "8213",
+     "name": "志超",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.98,
+      "品質": 0.94,
+      "風險": 0.55
+     },
+     "ret_pct": -8.8
+    },
+    {
+     "code": "3044",
+     "name": "健鼎",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.92,
+      "品質": 0.87,
+      "風險": 0.63
+     },
+     "ret_pct": -7.0
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.67,
+      "收益": 0.93,
+      "品質": 0.93,
+      "風險": 0.72
+     },
+     "ret_pct": -1.3
+    },
+    {
+     "code": "1104",
+     "name": "環泥",
+     "industry": "水泥工業",
+     "rank": 12,
+     "factors": {
+      "價值": 0.43,
+      "收益": 0.86,
+      "品質": 0.87,
+      "風險": 0.94
+     },
+     "ret_pct": -6.5
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 13,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.71,
+      "品質": 0.89,
+      "風險": 0.93
+     },
+     "ret_pct": 0.5
+    },
+    {
+     "code": "1457",
+     "name": "宜進",
+     "industry": "紡織纖維",
+     "rank": 15,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.48,
+      "品質": 0.9,
+      "風險": 0.91
+     },
+     "ret_pct": 11.3
+    },
+    {
+     "code": "1731",
+     "name": "美吾華",
+     "industry": "化學生技醫療",
+     "rank": 16,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.78,
+      "品質": 0.93,
+      "風險": 0.77
+     },
+     "ret_pct": 3.2
+    }
+   ],
+   "picks_avg_ret_pct": -0.0,
+   "etf_ret_pct": -10.4,
+   "winners": [
+    {
+     "code": "8996",
+     "name": "高力",
+     "industry": "電機機械",
+     "rank": 207,
+     "factors": {
+      "價值": 0.23,
+      "收益": 0.18,
+      "品質": 0.82,
+      "風險": 0.57
+     },
+     "ret_pct": 119.3
+    },
+    {
+     "code": "6472",
+     "name": "保瑞",
+     "industry": "化學生技醫療",
+     "rank": 301,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.12,
+      "品質": 0.65,
+      "風險": 0.3
+     },
+     "ret_pct": 52.9
+    },
+    {
+     "code": "1477",
+     "name": "聚陽",
+     "industry": "紡織纖維",
+     "rank": 141,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.22,
+      "品質": 0.72,
+      "風險": 0.21
+     },
+     "ret_pct": 44.2
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "industry": "電子工業",
+     "rank": 184,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.54,
+      "品質": 0.73,
+      "風險": 0.36
+     },
+     "ret_pct": 29.3
+    },
+    {
+     "code": "6285",
+     "name": "啟碁",
+     "industry": "通信網路業",
+     "rank": 124,
+     "factors": {
+      "價值": 0.31,
+      "收益": 0.22,
+      "品質": 0.95,
+      "風險": 0.72
+     },
+     "ret_pct": 25.3
+    },
+    {
+     "code": "2360",
+     "name": "致茂",
+     "industry": "其他電子業",
+     "rank": 220,
+     "factors": {
+      "價值": 0.63,
+      "收益": 0.09,
+      "品質": 0.74,
+      "風險": 0.29
+     },
+     "ret_pct": 24.8
+    },
+    {
+     "code": "2421",
+     "name": "建準",
+     "industry": "電子工業",
+     "rank": 33,
+     "factors": {
+      "價值": 0.62,
+      "收益": 0.81,
+      "品質": 0.97,
+      "風險": 0.45
+     },
+     "ret_pct": 24.3
+    },
+    {
+     "code": "6205",
+     "name": "詮欣",
+     "industry": "電子工業",
+     "rank": 277,
+     "factors": {
+      "價值": 0.06,
+      "收益": 0.25,
+      "品質": 0.74,
+      "風險": 0.4
+     },
+     "ret_pct": 23.5
+    },
+    {
+     "code": "2027",
+     "name": "大成鋼",
+     "industry": "鋼鐵工業",
+     "rank": 135,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.32,
+      "品質": 0.64,
+      "風險": 0.24
+     },
+     "ret_pct": 22.4
+    },
+    {
+     "code": "2392",
+     "name": "正崴",
+     "industry": "電子零組件業",
+     "rank": 52,
+     "factors": {
+      "價值": 0.34,
+      "收益": 0.89,
+      "品質": 0.87,
+      "風險": 0.58
+     },
+     "ret_pct": 19.5
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.45,
+    "收益": 0.36,
+    "品質": 0.78,
+    "風險": 0.41
+   },
+   "picks_factor_avg": {
+    "價值": 0.73,
+    "收益": 0.83,
+    "品質": 0.92,
+    "風險": 0.78
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2305",
+     "name": "全友",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2364",
+     "name": "倫飛",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2603",
+     "name": "長榮",
+     "industry": "航運業"
+    },
+    {
+     "code": "6133",
+     "name": "金橋",
+     "industry": "電子零組件業"
+    },
+    {
+     "code": "8478",
+     "name": "東哥遊艇",
+     "industry": "其他"
+    },
+    {
+     "code": "3043",
+     "name": "科風",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "6533",
+     "name": "晶心科",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6589",
+     "name": "台康生技",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "1760",
+     "name": "寶齡富錦",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "3149",
+     "name": "正達",
+     "industry": "光電業"
+    },
+    {
+     "code": "3047",
+     "name": "訊舟",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2388",
+     "name": "威盛",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2530",
+     "name": "華建",
+     "industry": "建材營造"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 269,
+    "pool": 319,
+    "factors": {
+     "價值": 0.32,
+     "收益": 0.06,
+     "品質": 0.7,
+     "風險": 0.43
+    },
+    "ret_pct": -15.9
+   }
+  },
+  {
+   "signal_date": "2022-10-14",
+   "to": "2023-01-13",
+   "pool_size": 305,
+   "picks": [
+    {
+     "code": "3231",
+     "name": "緯創",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.85,
+      "收益": 0.98,
+      "品質": 0.96,
+      "風險": 0.82
+     },
+     "ret_pct": 13.7
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.99,
+      "品質": 0.95,
+      "風險": 0.88
+     },
+     "ret_pct": 2.4
+    },
+    {
+     "code": "3044",
+     "name": "健鼎",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.93,
+      "品質": 0.87,
+      "風險": 0.59
+     },
+     "ret_pct": 9.5
+    },
+    {
+     "code": "1102",
+     "name": "亞泥",
+     "industry": "水泥工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.99,
+      "品質": 0.64,
+      "風險": 0.95
+     },
+     "ret_pct": 9.6
+    },
+    {
+     "code": "1701",
+     "name": "中化",
+     "industry": "生技醫療業",
+     "rank": 10,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.75,
+      "品質": 0.85,
+      "風險": 0.71
+     },
+     "ret_pct": 28.7
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 11,
+     "factors": {
+      "價值": 0.57,
+      "收益": 0.94,
+      "品質": 0.91,
+      "風險": 0.76
+     },
+     "ret_pct": 1.9
+    },
+    {
+     "code": "6257",
+     "name": "矽格",
+     "industry": "半導體業",
+     "rank": 15,
+     "factors": {
+      "價值": 0.79,
+      "收益": 0.91,
+      "品質": 0.77,
+      "風險": 0.63
+     },
+     "ret_pct": 12.5
+    },
+    {
+     "code": "2404",
+     "name": "漢唐",
+     "industry": "其他電子業",
+     "rank": 16,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.99,
+      "品質": 0.82,
+      "風險": 0.59
+     },
+     "ret_pct": 34.8
+    }
+   ],
+   "picks_avg_ret_pct": 14.2,
+   "etf_ret_pct": 15.1,
+   "winners": [
+    {
+     "code": "4763",
+     "name": "材料*-KY",
+     "industry": "化學工業",
+     "rank": 68,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.32,
+      "品質": 0.63,
+      "風險": 0.74
+     },
+     "ret_pct": 111.7
+    },
+    {
+     "code": "2327",
+     "name": "國巨*",
+     "industry": "電子工業",
+     "rank": 143,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.27,
+      "品質": 0.82,
+      "風險": 0.17
+     },
+     "ret_pct": 85.2
+    },
+    {
+     "code": "3515",
+     "name": "華擎",
+     "industry": "電腦及週邊設備業",
+     "rank": 271,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.36,
+      "品質": 0.18,
+      "風險": 0.02
+     },
+     "ret_pct": 67.6
+    },
+    {
+     "code": "3443",
+     "name": "創意",
+     "industry": "半導體業",
+     "rank": 155,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.52,
+      "品質": 0.67,
+      "風險": 0.27
+     },
+     "ret_pct": 57.5
+    },
+    {
+     "code": "8454",
+     "name": "富邦媒",
+     "industry": "貿易百貨",
+     "rank": 263,
+     "factors": {
+      "價值": 0.32,
+      "收益": 0.02,
+      "品質": 0.99,
+      "風險": 0.02
+     },
+     "ret_pct": 55.0
+    },
+    {
+     "code": "2468",
+     "name": "華經",
+     "industry": "資訊服務業",
+     "rank": 229,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.17,
+      "品質": 0.94,
+      "風險": 0.51
+     },
+     "ret_pct": 51.7
+    },
+    {
+     "code": "3454",
+     "name": "晶睿",
+     "industry": "光電業",
+     "rank": 185,
+     "factors": {
+      "價值": 0.0,
+      "收益": 0.11,
+      "品質": 0.97,
+      "風險": 0.78
+     },
+     "ret_pct": 50.6
+    },
+    {
+     "code": "2723",
+     "name": "美食-KY",
+     "industry": "觀光事業",
+     "rank": 290,
+     "factors": {
+      "價值": 0.25,
+      "收益": 0.18,
+      "品質": 0.42,
+      "風險": 0.29
+     },
+     "ret_pct": 42.9
+    },
+    {
+     "code": "3034",
+     "name": "聯詠",
+     "industry": "半導體業",
+     "rank": 47,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.93,
+      "品質": 0.75,
+      "風險": 0.11
+     },
+     "ret_pct": 42.7
+    },
+    {
+     "code": "1305",
+     "name": "華夏",
+     "industry": "塑膠工業",
+     "rank": 258,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.48,
+      "品質": 0.03,
+      "風險": 0.1
+     },
+     "ret_pct": 42.4
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.52,
+    "收益": 0.33,
+    "品質": 0.64,
+    "風險": 0.3
+   },
+   "picks_factor_avg": {
+    "價值": 0.79,
+    "收益": 0.93,
+    "品質": 0.85,
+    "風險": 0.74
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3043",
+     "name": "科風",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "8033",
+     "name": "雷虎",
+     "industry": "其他"
+    },
+    {
+     "code": "2338",
+     "name": "光罩",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2929",
+     "name": "淘帝-KY",
+     "industry": "貿易百貨"
+    },
+    {
+     "code": "2444",
+     "name": "兆勁",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "3592",
+     "name": "瑞鼎",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2201",
+     "name": "裕隆",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "1783",
+     "name": "和康生",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "3027",
+     "name": "盛達",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2009",
+     "name": "第一銅",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "2465",
+     "name": "麗臺",
+     "industry": "電子工業"
+    },
+    {
+     "code": "1795",
+     "name": "美時",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "6885",
+     "name": "全福生技",
+     "industry": "化學生技醫療"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 222,
+    "pool": 305,
+    "factors": {
+     "價值": 0.74,
+     "收益": 0.05,
+     "品質": 0.63,
+     "風險": 0.28
+    },
+    "ret_pct": 22.1
+   }
+  },
+  {
+   "signal_date": "2023-01-13",
+   "to": "2023-04-14",
+   "pool_size": 315,
+   "picks": [
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.94,
+      "品質": 1.0,
+      "風險": 0.85
+     },
+     "ret_pct": 6.0
+    },
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.98,
+      "品質": 0.83,
+      "風險": 0.9
+     },
+     "ret_pct": 13.9
+    },
+    {
+     "code": "3231",
+     "name": "緯創",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.98,
+      "品質": 0.95,
+      "風險": 0.83
+     },
+     "ret_pct": 45.5
+    },
+    {
+     "code": "3038",
+     "name": "全台",
+     "industry": "光電業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.92,
+      "品質": 0.84,
+      "風險": 0.91
+     },
+     "ret_pct": 37.0
+    },
+    {
+     "code": "6239",
+     "name": "力成",
+     "industry": "半導體業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.9,
+      "品質": 0.79,
+      "風險": 0.74
+     },
+     "ret_pct": 16.9
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.94,
+      "品質": 0.96,
+      "風險": 0.72
+     },
+     "ret_pct": 18.7
+    },
+    {
+     "code": "2352",
+     "name": "佳世達",
+     "industry": "電腦及週邊設備業",
+     "rank": 9,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.88,
+      "品質": 0.94,
+      "風險": 0.75
+     },
+     "ret_pct": 18.3
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 13,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.71,
+      "品質": 0.97,
+      "風險": 0.99
+     },
+     "ret_pct": 8.3
+    }
+   ],
+   "picks_avg_ret_pct": 20.6,
+   "etf_ret_pct": 5.3,
+   "winners": [
+    {
+     "code": "6472",
+     "name": "保瑞",
+     "industry": "化學生技醫療",
+     "rank": 255,
+     "factors": {
+      "價值": 0.09,
+      "收益": 0.08,
+      "品質": 0.7,
+      "風險": 0.69
+     },
+     "ret_pct": 101.6
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "industry": "電機機械",
+     "rank": 301,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.11,
+      "品質": 0.1,
+      "風險": 0.64
+     },
+     "ret_pct": 88.6
+    },
+    {
+     "code": "4763",
+     "name": "材料*-KY",
+     "industry": "化學工業",
+     "rank": 118,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.81,
+      "品質": 0.6,
+      "風險": 0.76
+     },
+     "ret_pct": 85.1
+    },
+    {
+     "code": "5284",
+     "name": "jpp-KY",
+     "industry": "其他",
+     "rank": 71,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.83,
+      "品質": 0.89,
+      "風險": 0.8
+     },
+     "ret_pct": 75.4
+    },
+    {
+     "code": "5269",
+     "name": "祥碩",
+     "industry": "半導體業",
+     "rank": 221,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.53,
+      "品質": 0.31,
+      "風險": 0.0
+     },
+     "ret_pct": 71.8
+    },
+    {
+     "code": "8478",
+     "name": "東哥遊艇",
+     "industry": "其他",
+     "rank": 217,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.54,
+      "品質": 0.61,
+      "風險": 0.49
+     },
+     "ret_pct": 71.2
+    },
+    {
+     "code": "6531",
+     "name": "愛普*",
+     "industry": "電子工業",
+     "rank": 266,
+     "factors": {
+      "價值": 0.75,
+      "收益": 0.51,
+      "品質": 0.22,
+      "風險": 0.01
+     },
+     "ret_pct": 71.0
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業",
+     "rank": 240,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.51,
+      "品質": 0.7,
+      "風險": 0.1
+     },
+     "ret_pct": 62.5
+    },
+    {
+     "code": "1514",
+     "name": "亞力",
+     "industry": "電機機械",
+     "rank": 231,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.31,
+      "品質": 0.75,
+      "風險": 0.55
+     },
+     "ret_pct": 60.7
+    },
+    {
+     "code": "3056",
+     "name": "富華新",
+     "industry": "建材營造",
+     "rank": 127,
+     "factors": {
+      "價值": 0.79,
+      "收益": 0.49,
+      "品質": 0.52,
+      "風險": 0.46
+     },
+     "ret_pct": 60.6
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.35,
+    "收益": 0.47,
+    "品質": 0.54,
+    "風險": 0.45
+   },
+   "picks_factor_avg": {
+    "價值": 0.8,
+    "收益": 0.91,
+    "品質": 0.91,
+    "風險": 0.84
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "6235",
+     "name": "華孚",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "2482",
+     "name": "連宇",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "6541",
+     "name": "泰福-KY",
+     "industry": "生技醫療業"
+    },
+    {
+     "code": "8222",
+     "name": "寶一",
+     "industry": "電機機械"
+    },
+    {
+     "code": "8033",
+     "name": "雷虎",
+     "industry": "其他"
+    },
+    {
+     "code": "2457",
+     "name": "飛宏",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6885",
+     "name": "全福生技",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2727",
+     "name": "王品",
+     "industry": "觀光事業"
+    },
+    {
+     "code": "2731",
+     "name": "雄獅",
+     "industry": "觀光事業"
+    },
+    {
+     "code": "3011",
+     "name": "今皓",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6515",
+     "name": "穎崴",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3025",
+     "name": "星通",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2646",
+     "name": "星宇航空",
+     "industry": "航運業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 148,
+    "pool": 315,
+    "factors": {
+     "價值": 0.74,
+     "收益": 0.56,
+     "品質": 0.64,
+     "風險": 0.22
+    },
+    "ret_pct": 3.8
+   }
+  },
+  {
+   "signal_date": "2023-04-14",
+   "to": "2023-07-14",
+   "pool_size": 342,
+   "picks": [
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.94,
+      "品質": 0.94,
+      "風險": 0.82
+     },
+     "ret_pct": 142.1
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.67,
+      "收益": 0.66,
+      "品質": 0.98,
+      "風險": 0.98
+     },
+     "ret_pct": 5.0
+    },
+    {
+     "code": "2313",
+     "name": "華通",
+     "industry": "電子工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.68,
+      "品質": 0.95,
+      "風險": 0.65
+     },
+     "ret_pct": 3.6
+    },
+    {
+     "code": "4915",
+     "name": "致伸",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.86,
+      "品質": 0.91,
+      "風險": 0.55
+     },
+     "ret_pct": 11.2
+    },
+    {
+     "code": "3008",
+     "name": "大立光",
+     "industry": "光電業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.66,
+      "品質": 0.87,
+      "風險": 0.71
+     },
+     "ret_pct": 12.1
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.93,
+      "品質": 0.5,
+      "風險": 0.84
+     },
+     "ret_pct": 16.4
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.72,
+      "品質": 0.96,
+      "風險": 0.99
+     },
+     "ret_pct": 3.4
+    },
+    {
+     "code": "3038",
+     "name": "全台",
+     "industry": "光電業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.92,
+      "品質": 0.86,
+      "風險": 0.88
+     },
+     "ret_pct": 38.4
+    }
+   ],
+   "picks_avg_ret_pct": 29.0,
+   "etf_ret_pct": 9.6,
+   "winners": [
+    {
+     "code": "3231",
+     "name": "緯創",
+     "industry": "電子工業",
+     "rank": 11,
+     "factors": {
+      "價值": 0.3,
+      "收益": 0.96,
+      "品質": 0.88,
+      "風險": 0.93
+     },
+     "ret_pct": 231.3
+    },
+    {
+     "code": "8210",
+     "name": "勤誠",
+     "industry": "電子工業",
+     "rank": 63,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.32,
+      "品質": 0.74,
+      "風險": 0.6
+     },
+     "ret_pct": 142.6
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "industry": "電腦及週邊設備業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.94,
+      "品質": 0.94,
+      "風險": 0.82
+     },
+     "ret_pct": 142.1
+    },
+    {
+     "code": "2376",
+     "name": "技嘉",
+     "industry": "電子工業",
+     "rank": 284,
+     "factors": {
+      "價值": 0.29,
+      "收益": 0.94,
+      "品質": 0.06,
+      "風險": 0.23
+     },
+     "ret_pct": 120.1
+    },
+    {
+     "code": "3583",
+     "name": "辛耘",
+     "industry": "半導體業",
+     "rank": 146,
+     "factors": {
+      "價值": 0.64,
+      "收益": 0.15,
+      "品質": 0.99,
+      "風險": 0.38
+     },
+     "ret_pct": 114.7
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "industry": "電機機械",
+     "rank": 339,
+     "factors": {
+      "價值": 0.15,
+      "收益": 0.11,
+      "品質": 0.1,
+      "風險": 0.48
+     },
+     "ret_pct": 111.2
+    },
+    {
+     "code": "2630",
+     "name": "亞航",
+     "industry": "航運業",
+     "rank": 133,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.52,
+      "品質": 0.86,
+      "風險": 0.77
+     },
+     "ret_pct": 98.3
+    },
+    {
+     "code": "2421",
+     "name": "建準",
+     "industry": "電子工業",
+     "rank": 121,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.25,
+      "品質": 0.73,
+      "風險": 0.5
+     },
+     "ret_pct": 95.6
+    },
+    {
+     "code": "2427",
+     "name": "三商電",
+     "industry": "資訊服務業",
+     "rank": 223,
+     "factors": {
+      "價值": 0.34,
+      "收益": 0.12,
+      "品質": 0.7,
+      "風險": 0.69
+     },
+     "ret_pct": 92.1
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "industry": "電子工業",
+     "rank": 123,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.66,
+      "品質": 0.9,
+      "風險": 0.42
+     },
+     "ret_pct": 91.8
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.44,
+    "收益": 0.5,
+    "品質": 0.69,
+    "風險": 0.58
+   },
+   "picks_factor_avg": {
+    "價值": 0.76,
+    "收益": 0.79,
+    "品質": 0.87,
+    "風險": 0.8
+   },
+   "universe_top20_excluded": 4,
+   "universe_top20_excluded_list": [
+    {
+     "code": "6625",
+     "name": "必應",
+     "industry": "其他"
+    },
+    {
+     "code": "3013",
+     "name": "晟銘電",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "2368",
+     "name": "金像電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6235",
+     "name": "華孚",
+     "industry": "電腦及週邊設備業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 81,
+    "pool": 342,
+    "factors": {
+     "價值": 0.94,
+     "收益": 0.56,
+     "品質": 0.72,
+     "風險": 0.23
+    },
+    "ret_pct": 15.1
+   }
+  },
+  {
+   "signal_date": "2023-07-14",
+   "to": "2023-10-13",
+   "pool_size": 368,
+   "picks": [
+    {
+     "code": "6176",
+     "name": "瑞儀",
+     "industry": "電子工業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.97,
+      "品質": 0.79,
+      "風險": 0.95
+     },
+     "ret_pct": 13.4
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.66,
+      "品質": 0.97,
+      "風險": 0.96
+     },
+     "ret_pct": -4.5
+    },
+    {
+     "code": "2504",
+     "name": "國產",
+     "industry": "建材營造",
+     "rank": 3,
+     "factors": {
+      "價值": 0.82,
+      "收益": 0.87,
+      "品質": 0.89,
+      "風險": 0.77
+     },
+     "ret_pct": -3.4
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.6,
+      "收益": 0.72,
+      "品質": 0.97,
+      "風險": 1.0
+     },
+     "ret_pct": -4.9
+    },
+    {
+     "code": "2347",
+     "name": "聯強",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.94,
+      "品質": 0.48,
+      "風險": 0.95
+     },
+     "ret_pct": 16.4
+    },
+    {
+     "code": "2387",
+     "name": "精元",
+     "industry": "電子工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.85,
+      "品質": 0.77,
+      "風險": 0.68
+     },
+     "ret_pct": 19.0
+    },
+    {
+     "code": "1702",
+     "name": "南僑",
+     "industry": "食品工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.58,
+      "收益": 0.76,
+      "品質": 0.84,
+      "風險": 0.98
+     },
+     "ret_pct": 7.5
+    },
+    {
+     "code": "5434",
+     "name": "崇越",
+     "industry": "電子通路業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.52,
+      "收益": 0.87,
+      "品質": 0.95,
+      "風險": 0.74
+     },
+     "ret_pct": -7.1
+    }
+   ],
+   "picks_avg_ret_pct": 4.6,
+   "etf_ret_pct": -2.6,
+   "winners": [
+    {
+     "code": "4763",
+     "name": "材料*-KY",
+     "industry": "化學工業",
+     "rank": 244,
+     "factors": {
+      "價值": 0.02,
+      "收益": 0.77,
+      "品質": 0.53,
+      "風險": 0.42
+     },
+     "ret_pct": 79.3
+    },
+    {
+     "code": "3036",
+     "name": "文曄",
+     "industry": "電子通路業",
+     "rank": 35,
+     "factors": {
+      "價值": 0.21,
+      "收益": 0.91,
+      "品質": 0.99,
+      "風險": 0.61
+     },
+     "ret_pct": 75.8
+    },
+    {
+     "code": "3044",
+     "name": "健鼎",
+     "industry": "電子工業",
+     "rank": 136,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.42,
+      "品質": 0.35,
+      "風險": 0.59
+     },
+     "ret_pct": 61.2
+    },
+    {
+     "code": "1319",
+     "name": "東陽",
+     "industry": "汽車工業",
+     "rank": 247,
+     "factors": {
+      "價值": 0.5,
+      "收益": 0.14,
+      "品質": 0.84,
+      "風險": 0.25
+     },
+     "ret_pct": 56.8
+    },
+    {
+     "code": "2417",
+     "name": "圓剛",
+     "industry": "電子工業",
+     "rank": 289,
+     "factors": {
+      "價值": 0.78,
+      "收益": 0.08,
+      "品質": 0.33,
+      "風險": 0.36
+     },
+     "ret_pct": 54.8
+    },
+    {
+     "code": "3450",
+     "name": "聯鈞",
+     "industry": "其他電子業",
+     "rank": 261,
+     "factors": {
+      "價值": 0.57,
+      "收益": 0.61,
+      "品質": 0.26,
+      "風險": 0.23
+     },
+     "ret_pct": 48.1
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "industry": "電子工業",
+     "rank": 331,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.74,
+      "品質": 0.24,
+      "風險": 0.28
+     },
+     "ret_pct": 41.5
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "industry": "電機機械",
+     "rank": 328,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.1,
+      "品質": 0.6,
+      "風險": 0.57
+     },
+     "ret_pct": 41.2
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業",
+     "rank": 338,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.51,
+      "品質": 0.56,
+      "風險": 0.04
+     },
+     "ret_pct": 40.6
+    },
+    {
+     "code": "2449",
+     "name": "京元電子",
+     "industry": "半導體業",
+     "rank": 192,
+     "factors": {
+      "價值": 0.45,
+      "收益": 0.91,
+      "品質": 0.3,
+      "風險": 0.3
+     },
+     "ret_pct": 38.3
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.35,
+    "收益": 0.52,
+    "品質": 0.5,
+    "風險": 0.36
+   },
+   "picks_factor_avg": {
+    "價值": 0.75,
+    "收益": 0.83,
+    "品質": 0.83,
+    "風險": 0.88
+   },
+   "universe_top20_excluded": 8,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3715",
+     "name": "定穎投控",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2363",
+     "name": "矽統",
+     "industry": "半導體業"
+    },
+    {
+     "code": "4961",
+     "name": "天鈺",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6117",
+     "name": "迎廣",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "3051",
+     "name": "力特",
+     "industry": "光電業"
+    },
+    {
+     "code": "2025",
+     "name": "千興",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "5225",
+     "name": "東科-KY",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "2329",
+     "name": "華泰",
+     "industry": "半導體業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 85,
+    "pool": 368,
+    "factors": {
+     "價值": 0.89,
+     "收益": 0.55,
+     "品質": 0.75,
+     "風險": 0.22
+    },
+    "ret_pct": -5.9
+   }
+  },
+  {
+   "signal_date": "2023-10-13",
+   "to": "2024-01-15",
+   "pool_size": 364,
+   "picks": [
+    {
+     "code": "2504",
+     "name": "國產",
+     "industry": "建材營造",
+     "rank": 1,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.89,
+      "品質": 0.88,
+      "風險": 0.89
+     },
+     "ret_pct": 10.2
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.66,
+      "品質": 0.99,
+      "風險": 0.96
+     },
+     "ret_pct": 1.9
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.72,
+      "品質": 0.93,
+      "風險": 0.9
+     },
+     "ret_pct": 4.6
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.62,
+      "收益": 0.81,
+      "品質": 0.88,
+      "風險": 0.86
+     },
+     "ret_pct": 9.3
+    },
+    {
+     "code": "2412",
+     "name": "中華電",
+     "industry": "通信網路業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.71,
+      "品質": 0.75,
+      "風險": 0.96
+     },
+     "ret_pct": 3.9
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "industry": "其他電子業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.66,
+      "品質": 0.96,
+      "風險": 0.61
+     },
+     "ret_pct": 1.4
+    },
+    {
+     "code": "1722",
+     "name": "台肥",
+     "industry": "化學工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.74,
+      "品質": 0.51,
+      "風險": 0.97
+     },
+     "ret_pct": 4.1
+    },
+    {
+     "code": "9942",
+     "name": "茂順",
+     "industry": "其他",
+     "rank": 8,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.82,
+      "品質": 0.75,
+      "風險": 0.64
+     },
+     "ret_pct": -2.3
+    }
+   ],
+   "picks_avg_ret_pct": 4.2,
+   "etf_ret_pct": 4.8,
+   "winners": [
+    {
+     "code": "6139",
+     "name": "亞翔",
+     "industry": "電子工業",
+     "rank": 147,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.27,
+      "品質": 0.9,
+      "風險": 0.7
+     },
+     "ret_pct": 58.8
+    },
+    {
+     "code": "5269",
+     "name": "祥碩",
+     "industry": "半導體業",
+     "rank": 165,
+     "factors": {
+      "價值": 0.72,
+      "收益": 0.54,
+      "品質": 0.68,
+      "風險": 0.08
+     },
+     "ret_pct": 58.3
+    },
+    {
+     "code": "1514",
+     "name": "亞力",
+     "industry": "電機機械",
+     "rank": 292,
+     "factors": {
+      "價值": 0.06,
+      "收益": 0.24,
+      "品質": 0.98,
+      "風險": 0.19
+     },
+     "ret_pct": 51.8
+    },
+    {
+     "code": "3376",
+     "name": "新日興",
+     "industry": "電子工業",
+     "rank": 169,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.39,
+      "品質": 0.11,
+      "風險": 0.57
+     },
+     "ret_pct": 50.8
+    },
+    {
+     "code": "9919",
+     "name": "康那香",
+     "industry": "其他",
+     "rank": 255,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.28,
+      "品質": 0.22,
+      "風險": 0.66
+     },
+     "ret_pct": 48.8
+    },
+    {
+     "code": "2385",
+     "name": "群光",
+     "industry": "電子工業",
+     "rank": 177,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.46,
+      "品質": 0.43,
+      "風險": 0.97
+     },
+     "ret_pct": 48.0
+    },
+    {
+     "code": "2476",
+     "name": "鉅祥",
+     "industry": "電子工業",
+     "rank": 260,
+     "factors": {
+      "價值": 0.54,
+      "收益": 0.22,
+      "品質": 0.39,
+      "風險": 0.47
+     },
+     "ret_pct": 42.4
+    },
+    {
+     "code": "6412",
+     "name": "群電",
+     "industry": "電子工業",
+     "rank": 92,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.9,
+      "品質": 0.42,
+      "風險": 0.74
+     },
+     "ret_pct": 40.9
+    },
+    {
+     "code": "6531",
+     "name": "愛普*",
+     "industry": "電子工業",
+     "rank": 253,
+     "factors": {
+      "價值": 0.47,
+      "收益": 0.52,
+      "品質": 0.32,
+      "風險": 0.34
+     },
+     "ret_pct": 38.2
+    },
+    {
+     "code": "2636",
+     "name": "台驊控股",
+     "industry": "航運業",
+     "rank": 21,
+     "factors": {
+      "價值": 0.92,
+      "收益": 1.0,
+      "品質": 0.24,
+      "風險": 0.63
+     },
+     "ret_pct": 37.1
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.47,
+    "收益": 0.48,
+    "品質": 0.47,
+    "風險": 0.54
+   },
+   "picks_factor_avg": {
+    "價值": 0.8,
+    "收益": 0.75,
+    "品質": 0.83,
+    "風險": 0.85
+   },
+   "universe_top20_excluded": 13,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3149",
+     "name": "正達",
+     "industry": "光電業"
+    },
+    {
+     "code": "2543",
+     "name": "皇昌",
+     "industry": "建材營造"
+    },
+    {
+     "code": "5521",
+     "name": "工信",
+     "industry": "建材營造"
+    },
+    {
+     "code": "6243",
+     "name": "迅杰",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6117",
+     "name": "迎廣",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "6805",
+     "name": "富世達",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3041",
+     "name": "揚智",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3694",
+     "name": "海華",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2603",
+     "name": "長榮",
+     "industry": "航運業"
+    },
+    {
+     "code": "2211",
+     "name": "長榮鋼",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "2516",
+     "name": "新建",
+     "industry": "建材營造"
+    },
+    {
+     "code": "3025",
+     "name": "星通",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "5236",
+     "name": "凌陽創新",
+     "industry": "半導體業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 41,
+    "pool": 364,
+    "factors": {
+     "價值": 0.94,
+     "收益": 0.55,
+     "品質": 0.63,
+     "風險": 0.54
+    },
+    "ret_pct": 6.5
+   }
+  },
+  {
+   "signal_date": "2024-01-15",
+   "to": "2024-04-15",
+   "pool_size": 360,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.66,
+      "品質": 0.99,
+      "風險": 0.91
+     },
+     "ret_pct": 2.8
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "industry": "食品工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.86,
+      "收益": 0.74,
+      "品質": 0.92,
+      "風險": 0.84
+     },
+     "ret_pct": 6.2
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "industry": "其他電子業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.68,
+      "品質": 0.97,
+      "風險": 0.75
+     },
+     "ret_pct": 19.2
+    },
+    {
+     "code": "2504",
+     "name": "國產",
+     "industry": "建材營造",
+     "rank": 4,
+     "factors": {
+      "價值": 0.65,
+      "收益": 0.93,
+      "品質": 0.86,
+      "風險": 0.86
+     },
+     "ret_pct": 52.3
+    },
+    {
+     "code": "8163",
+     "name": "達方",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.92,
+      "品質": 0.48,
+      "風險": 0.91
+     },
+     "ret_pct": 17.8
+    },
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.56,
+      "收益": 0.77,
+      "品質": 0.9,
+      "風險": 0.95
+     },
+     "ret_pct": 4.9
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 7,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.68,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": 3.4
+    },
+    {
+     "code": "5876",
+     "name": "上海商銀",
+     "industry": "金融保險",
+     "rank": 8,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.72,
+      "品質": 0.5,
+      "風險": 0.92
+     },
+     "ret_pct": 4.9
+    }
+   ],
+   "picks_avg_ret_pct": 13.9,
+   "etf_ret_pct": 23.1,
+   "winners": [
+    {
+     "code": "1503",
+     "name": "士電",
+     "industry": "電機機械",
+     "rank": 258,
+     "factors": {
+      "價值": 0.14,
+      "收益": 0.61,
+      "品質": 0.77,
+      "風險": 0.05
+     },
+     "ret_pct": 159.7
+    },
+    {
+     "code": "2359",
+     "name": "所羅門",
+     "industry": "其他電子業",
+     "rank": 177,
+     "factors": {
+      "價值": 0.44,
+      "收益": 0.67,
+      "品質": 0.42,
+      "風險": 0.37
+     },
+     "ret_pct": 146.1
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "industry": "電機機械",
+     "rank": 346,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.09,
+      "品質": 0.54,
+      "風險": 0.3
+     },
+     "ret_pct": 132.7
+    },
+    {
+     "code": "1514",
+     "name": "亞力",
+     "industry": "電機機械",
+     "rank": 176,
+     "factors": {
+      "價值": 0.02,
+      "收益": 0.73,
+      "品質": 0.93,
+      "風險": 0.23
+     },
+     "ret_pct": 111.9
+    },
+    {
+     "code": "6197",
+     "name": "佳必琪",
+     "industry": "電子工業",
+     "rank": 118,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.95,
+      "品質": 0.61,
+      "風險": 0.46
+     },
+     "ret_pct": 106.2
+    },
+    {
+     "code": "6442",
+     "name": "光聖",
+     "industry": "通信網路業",
+     "rank": 322,
+     "factors": {
+      "價值": 0.25,
+      "收益": 0.63,
+      "品質": 0.09,
+      "風險": 0.22
+     },
+     "ret_pct": 96.1
+    },
+    {
+     "code": "6139",
+     "name": "亞翔",
+     "industry": "電子工業",
+     "rank": 58,
+     "factors": {
+      "價值": 0.2,
+      "收益": 0.75,
+      "品質": 0.84,
+      "風險": 0.69
+     },
+     "ret_pct": 92.1
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "industry": "電子工業",
+     "rank": 194,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.65,
+      "品質": 0.88,
+      "風險": 0.24
+     },
+     "ret_pct": 84.4
+    },
+    {
+     "code": "2467",
+     "name": "志聖",
+     "industry": "電子工業",
+     "rank": 323,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.44,
+      "品質": 0.08,
+      "風險": 0.66
+     },
+     "ret_pct": 80.6
+    },
+    {
+     "code": "1319",
+     "name": "東陽",
+     "industry": "汽車工業",
+     "rank": 62,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.62,
+      "品質": 0.79,
+      "風險": 0.66
+     },
+     "ret_pct": 67.5
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.17,
+    "收益": 0.61,
+    "品質": 0.59,
+    "風險": 0.39
+   },
+   "picks_factor_avg": {
+    "價值": 0.85,
+    "收益": 0.76,
+    "品質": 0.76,
+    "風險": 0.89
+   },
+   "universe_top20_excluded": 9,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2465",
+     "name": "麗臺",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3312",
+     "name": "弘憶股",
+     "industry": "電子工業"
+    },
+    {
+     "code": "1608",
+     "name": "華榮",
+     "industry": "電器電纜"
+    },
+    {
+     "code": "5225",
+     "name": "東科-KY",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "2025",
+     "name": "千興",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "1616",
+     "name": "億泰",
+     "industry": "電器電纜"
+    },
+    {
+     "code": "2537",
+     "name": "聯上發",
+     "industry": "建材營造"
+    },
+    {
+     "code": "3013",
+     "name": "晟銘電",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "2009",
+     "name": "第一銅",
+     "industry": "鋼鐵工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 72,
+    "pool": 360,
+    "factors": {
+     "價值": 0.92,
+     "收益": 0.55,
+     "品質": 0.11,
+     "風險": 0.81
+    },
+    "ret_pct": 38.2
+   }
+  },
+  {
+   "signal_date": "2024-04-15",
+   "to": "2024-07-15",
+   "pool_size": 399,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.65,
+      "品質": 0.99,
+      "風險": 0.89
+     },
+     "ret_pct": 2.7
+    },
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.76,
+      "品質": 0.87,
+      "風險": 0.95
+     },
+     "ret_pct": 0.9
+    },
+    {
+     "code": "1442",
+     "name": "名軒",
+     "industry": "建材營造",
+     "rank": 3,
+     "factors": {
+      "價值": 0.82,
+      "收益": 0.72,
+      "品質": 0.81,
+      "風險": 0.91
+     },
+     "ret_pct": 37.0
+    },
+    {
+     "code": "3090",
+     "name": "日電貿",
+     "industry": "電子工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.5,
+      "收益": 0.97,
+      "品質": 0.91,
+      "風險": 0.87
+     },
+     "ret_pct": 10.3
+    },
+    {
+     "code": "5533",
+     "name": "皇鼎",
+     "industry": "建材營造",
+     "rank": 5,
+     "factors": {
+      "價值": 0.57,
+      "收益": 0.82,
+      "品質": 0.98,
+      "風險": 0.78
+     },
+     "ret_pct": 0.2
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 6,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.67,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": 4.4
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.7,
+      "收益": 0.78,
+      "品質": 0.83,
+      "風險": 0.81
+     },
+     "ret_pct": 1.3
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "industry": "其他電子業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.67,
+      "品質": 0.95,
+      "風險": 0.74
+     },
+     "ret_pct": -1.5
+    }
+   ],
+   "picks_avg_ret_pct": 6.9,
+   "etf_ret_pct": 22.9,
+   "winners": [
+    {
+     "code": "6442",
+     "name": "光聖",
+     "industry": "通信網路業",
+     "rank": 288,
+     "factors": {
+      "價值": 0.21,
+      "收益": 0.61,
+      "品質": 0.52,
+      "風險": 0.23
+     },
+     "ret_pct": 242.9
+    },
+    {
+     "code": "2365",
+     "name": "昆盈",
+     "industry": "電子工業",
+     "rank": 330,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.06,
+      "品質": 0.63,
+      "風險": 0.42
+     },
+     "ret_pct": 182.9
+    },
+    {
+     "code": "8028",
+     "name": "昇陽半導體",
+     "industry": "半導體業",
+     "rank": 315,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.05,
+      "品質": 0.11,
+      "風險": 0.35
+     },
+     "ret_pct": 129.7
+    },
+    {
+     "code": "3450",
+     "name": "聯鈞",
+     "industry": "其他電子業",
+     "rank": 384,
+     "factors": {
+      "價值": 0.23,
+      "收益": 0.1,
+      "品質": 0.28,
+      "風險": 0.37
+     },
+     "ret_pct": 101.6
+    },
+    {
+     "code": "2392",
+     "name": "正崴",
+     "industry": "電子零組件業",
+     "rank": 216,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.33,
+      "品質": 0.34,
+      "風險": 0.59
+     },
+     "ret_pct": 88.0
+    },
+    {
+     "code": "2464",
+     "name": "盟立",
+     "industry": "其他電子業",
+     "rank": 311,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.32,
+      "品質": 0.36,
+      "風險": 0.6
+     },
+     "ret_pct": 83.3
+    },
+    {
+     "code": "2312",
+     "name": "金寶",
+     "industry": "其他電子業",
+     "rank": 221,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.04,
+      "品質": 0.42,
+      "風險": 0.46
+     },
+     "ret_pct": 82.8
+    },
+    {
+     "code": "2615",
+     "name": "萬海",
+     "industry": "航運業",
+     "rank": 265,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.48,
+      "品質": 0.08,
+      "風險": 0.12
+     },
+     "ret_pct": 75.9
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "industry": "其他電子業",
+     "rank": 160,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.66,
+      "品質": 0.25,
+      "風險": 0.26
+     },
+     "ret_pct": 72.8
+    },
+    {
+     "code": "2359",
+     "name": "所羅門",
+     "industry": "其他電子業",
+     "rank": 255,
+     "factors": {
+      "價值": 0.25,
+      "收益": 0.65,
+      "品質": 0.42,
+      "風險": 0.4
+     },
+     "ret_pct": 70.3
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.55,
+    "收益": 0.33,
+    "品質": 0.34,
+    "風險": 0.38
+   },
+   "picks_factor_avg": {
+    "價值": 0.77,
+    "收益": 0.76,
+    "品質": 0.85,
+    "風險": 0.87
+   },
+   "universe_top20_excluded": 12,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3535",
+     "name": "晶彩科",
+     "industry": "光電業"
+    },
+    {
+     "code": "3047",
+     "name": "訊舟",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2349",
+     "name": "錸德",
+     "industry": "光電業"
+    },
+    {
+     "code": "2486",
+     "name": "一詮",
+     "industry": "光電業"
+    },
+    {
+     "code": "3686",
+     "name": "達能",
+     "industry": "半導體業"
+    },
+    {
+     "code": "3312",
+     "name": "弘憶股",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6446",
+     "name": "藥華藥",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2243",
+     "name": "宏旭-KY",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "6757",
+     "name": "台灣虎航-創",
+     "industry": "創新版股票"
+    },
+    {
+     "code": "6152",
+     "name": "百一",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2540",
+     "name": "愛山林",
+     "industry": "建材營造"
+    },
+    {
+     "code": "2489",
+     "name": "瑞軒",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 91,
+    "pool": 399,
+    "factors": {
+     "價值": 0.64,
+     "收益": 0.55,
+     "品質": 0.35,
+     "風險": 0.79
+    },
+    "ret_pct": 29.5
+   }
+  },
+  {
+   "signal_date": "2024-07-15",
+   "to": "2024-10-15",
+   "pool_size": 429,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.65,
+      "品質": 0.98,
+      "風險": 0.92
+     },
+     "ret_pct": 7.4
+    },
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.76,
+      "品質": 0.87,
+      "風險": 0.9
+     },
+     "ret_pct": 11.4
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.77,
+      "品質": 0.82,
+      "風險": 0.9
+     },
+     "ret_pct": 8.9
+    },
+    {
+     "code": "2412",
+     "name": "中華電",
+     "industry": "通信網路業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.72,
+      "品質": 0.73,
+      "風險": 1.0
+     },
+     "ret_pct": 3.3
+    },
+    {
+     "code": "2062",
+     "name": "橋椿",
+     "industry": "其他",
+     "rank": 5,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.59,
+      "品質": 0.95,
+      "風險": 0.83
+     },
+     "ret_pct": 28.7
+    },
+    {
+     "code": "2636",
+     "name": "台驊控股",
+     "industry": "航運業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.72,
+      "收益": 1.0,
+      "品質": 0.92,
+      "風險": 0.6
+     },
+     "ret_pct": -10.6
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 7,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.7,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": -0.3
+    },
+    {
+     "code": "8464",
+     "name": "億豐",
+     "industry": "其他",
+     "rank": 8,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.65,
+      "品質": 0.92,
+      "風險": 0.73
+     },
+     "ret_pct": 35.9
+    }
+   ],
+   "picks_avg_ret_pct": 10.6,
+   "etf_ret_pct": 0.4,
+   "winners": [
+    {
+     "code": "3167",
+     "name": "大量",
+     "industry": "電機機械",
+     "rank": 337,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.36,
+      "品質": 0.55,
+      "風險": 0.34
+     },
+     "ret_pct": 135.4
+    },
+    {
+     "code": "3450",
+     "name": "聯鈞",
+     "industry": "其他電子業",
+     "rank": 402,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.08,
+      "品質": 0.64,
+      "風險": 0.29
+     },
+     "ret_pct": 66.5
+    },
+    {
+     "code": "8404",
+     "name": "百和興業-KY",
+     "industry": "其他",
+     "rank": 134,
+     "factors": {
+      "價值": 1.0,
+      "收益": 0.32,
+      "品質": 0.56,
+      "風險": 0.43
+     },
+     "ret_pct": 50.6
+    },
+    {
+     "code": "4977",
+     "name": "眾達-KY",
+     "industry": "電子工業",
+     "rank": 363,
+     "factors": {
+      "價值": 0.7,
+      "收益": 0.25,
+      "品質": 0.04,
+      "風險": 0.41
+     },
+     "ret_pct": 50.4
+    },
+    {
+     "code": "5234",
+     "name": "達興材料",
+     "industry": "光電業",
+     "rank": 329,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.3,
+      "品質": 0.94,
+      "風險": 0.03
+     },
+     "ret_pct": 47.3
+    },
+    {
+     "code": "6438",
+     "name": "迅得",
+     "industry": "其他電子業",
+     "rank": 189,
+     "factors": {
+      "價值": 0.62,
+      "收益": 0.85,
+      "品質": 0.06,
+      "風險": 0.56
+     },
+     "ret_pct": 43.6
+    },
+    {
+     "code": "1736",
+     "name": "喬山",
+     "industry": "生技醫療業",
+     "rank": 230,
+     "factors": {
+      "價值": 0.58,
+      "收益": 0.01,
+      "品質": 0.85,
+      "風險": 0.5
+     },
+     "ret_pct": 36.2
+    },
+    {
+     "code": "8464",
+     "name": "億豐",
+     "industry": "其他",
+     "rank": 8,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.65,
+      "品質": 0.92,
+      "風險": 0.73
+     },
+     "ret_pct": 35.9
+    },
+    {
+     "code": "1540",
+     "name": "喬福",
+     "industry": "電機機械",
+     "rank": 309,
+     "factors": {
+      "價值": 0.38,
+      "收益": 0.14,
+      "品質": 0.53,
+      "風險": 0.58
+     },
+     "ret_pct": 34.2
+    },
+    {
+     "code": "8070",
+     "name": "長華*",
+     "industry": "電子工業",
+     "rank": 130,
+     "factors": {
+      "價值": 0.76,
+      "收益": 0.39,
+      "品質": 0.47,
+      "風險": 0.7
+     },
+     "ret_pct": 30.4
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.56,
+    "收益": 0.33,
+    "品質": 0.56,
+    "風險": 0.46
+   },
+   "picks_factor_avg": {
+    "價值": 0.9,
+    "收益": 0.73,
+    "品質": 0.84,
+    "風險": 0.86
+   },
+   "universe_top20_excluded": 9,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2399",
+     "name": "映泰",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2543",
+     "name": "皇昌",
+     "industry": "建材營造"
+    },
+    {
+     "code": "3149",
+     "name": "正達",
+     "industry": "光電業"
+    },
+    {
+     "code": "4576",
+     "name": "大銀微系統",
+     "industry": "電機機械"
+    },
+    {
+     "code": "6706",
+     "name": "惠特",
+     "industry": "光電業"
+    },
+    {
+     "code": "2363",
+     "name": "矽統",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2497",
+     "name": "怡利電",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "3013",
+     "name": "晟銘電",
+     "industry": "電腦及週邊設備業"
+    },
+    {
+     "code": "2426",
+     "name": "鼎元",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 62,
+    "pool": 429,
+    "factors": {
+     "價值": 0.33,
+     "收益": 0.55,
+     "品質": 0.95,
+     "風險": 0.84
+    },
+    "ret_pct": 3.3
+   }
+  },
+  {
+   "signal_date": "2024-10-15",
+   "to": "2025-01-15",
+   "pool_size": 396,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.84,
+      "收益": 0.66,
+      "品質": 0.99,
+      "風險": 0.99
+     },
+     "ret_pct": -12.1
+    },
+    {
+     "code": "2106",
+     "name": "建大",
+     "industry": "橡膠工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.66,
+      "品質": 0.9,
+      "風險": 0.87
+     },
+     "ret_pct": -13.3
+    },
+    {
+     "code": "1527",
+     "name": "鑽全",
+     "industry": "電機機械",
+     "rank": 3,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.87,
+      "品質": 0.73,
+      "風險": 0.97
+     },
+     "ret_pct": -3.5
+    },
+    {
+     "code": "1734",
+     "name": "杏輝",
+     "industry": "化學生技醫療",
+     "rank": 4,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.57,
+      "品質": 0.82,
+      "風險": 0.93
+     },
+     "ret_pct": -1.3
+    },
+    {
+     "code": "1720",
+     "name": "生達",
+     "industry": "生技醫療業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.71,
+      "收益": 0.78,
+      "品質": 0.9,
+      "風險": 0.84
+     },
+     "ret_pct": -5.0
+    },
+    {
+     "code": "2597",
+     "name": "潤弘",
+     "industry": "建材營造",
+     "rank": 6,
+     "factors": {
+      "價值": 0.8,
+      "收益": 0.98,
+      "品質": 0.84,
+      "風險": 0.6
+     },
+     "ret_pct": 10.1
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 7,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.73,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": 1.1
+    },
+    {
+     "code": "2472",
+     "name": "立隆電",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.83,
+      "品質": 0.85,
+      "風險": 0.74
+     },
+     "ret_pct": 8.0
+    }
+   ],
+   "picks_avg_ret_pct": -2.0,
+   "etf_ret_pct": -1.2,
+   "winners": [
+    {
+     "code": "8114",
+     "name": "振樺電",
+     "industry": "電子工業",
+     "rank": 134,
+     "factors": {
+      "價值": 0.12,
+      "收益": 0.74,
+      "品質": 0.61,
+      "風險": 0.79
+     },
+     "ret_pct": 56.1
+    },
+    {
+     "code": "3019",
+     "name": "亞光",
+     "industry": "光電業",
+     "rank": 211,
+     "factors": {
+      "價值": 0.3,
+      "收益": 0.18,
+      "品質": 0.81,
+      "風險": 0.67
+     },
+     "ret_pct": 54.6
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業",
+     "rank": 173,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.51,
+      "品質": 0.67,
+      "風險": 0.0
+     },
+     "ret_pct": 50.5
+    },
+    {
+     "code": "6215",
+     "name": "和椿",
+     "industry": "其他電子業",
+     "rank": 135,
+     "factors": {
+      "價值": 0.07,
+      "收益": 0.87,
+      "品質": 0.62,
+      "風險": 0.72
+     },
+     "ret_pct": 47.0
+    },
+    {
+     "code": "3645",
+     "name": "達邁",
+     "industry": "電子工業",
+     "rank": 349,
+     "factors": {
+      "價值": 0.36,
+      "收益": 0.06,
+      "品質": 0.52,
+      "風險": 0.44
+     },
+     "ret_pct": 46.0
+    },
+    {
+     "code": "2233",
+     "name": "宇隆",
+     "industry": "汽車工業",
+     "rank": 83,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.79,
+      "品質": 0.86,
+      "風險": 0.64
+     },
+     "ret_pct": 44.8
+    },
+    {
+     "code": "3706",
+     "name": "神達",
+     "industry": "電子工業",
+     "rank": 343,
+     "factors": {
+      "價值": 0.14,
+      "收益": 0.28,
+      "品質": 0.73,
+      "風險": 0.25
+     },
+     "ret_pct": 41.7
+    },
+    {
+     "code": "2404",
+     "name": "漢唐",
+     "industry": "其他電子業",
+     "rank": 344,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.46,
+      "品質": 0.3,
+      "風險": 0.47
+     },
+     "ret_pct": 41.3
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "industry": "電子工業",
+     "rank": 299,
+     "factors": {
+      "價值": 0.44,
+      "收益": 0.19,
+      "品質": 0.86,
+      "風險": 0.15
+     },
+     "ret_pct": 38.0
+    },
+    {
+     "code": "1736",
+     "name": "喬山",
+     "industry": "生技醫療業",
+     "rank": 219,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.01,
+      "品質": 0.91,
+      "風險": 0.75
+     },
+     "ret_pct": 31.5
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.31,
+    "收益": 0.41,
+    "品質": 0.69,
+    "風險": 0.49
+   },
+   "picks_factor_avg": {
+    "價值": 0.84,
+    "收益": 0.76,
+    "品質": 0.82,
+    "風險": 0.87
+   },
+   "universe_top20_excluded": 8,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3041",
+     "name": "揚智",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6757",
+     "name": "台灣虎航-創",
+     "industry": "創新版股票"
+    },
+    {
+     "code": "2516",
+     "name": "新建",
+     "industry": "建材營造"
+    },
+    {
+     "code": "6890",
+     "name": "來億-KY",
+     "industry": "運動休閒"
+    },
+    {
+     "code": "4571",
+     "name": "鈞興-KY",
+     "industry": "電機機械"
+    },
+    {
+     "code": "6919",
+     "name": "康霈*",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "4540",
+     "name": "全球傳動",
+     "industry": "電機機械"
+    },
+    {
+     "code": "4576",
+     "name": "大銀微系統",
+     "industry": "電機機械"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 151,
+    "pool": 396,
+    "factors": {
+     "價值": 0.2,
+     "收益": 0.54,
+     "品質": 0.95,
+     "風險": 0.52
+    },
+    "ret_pct": -0.1
+   }
+  },
+  {
+   "signal_date": "2025-01-15",
+   "to": "2025-04-15",
+   "pool_size": 364,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.97,
+      "收益": 0.66,
+      "品質": 0.99,
+      "風險": 0.94
+     },
+     "ret_pct": -2.9
+    },
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.75,
+      "品質": 0.79,
+      "風險": 0.98
+     },
+     "ret_pct": 3.2
+    },
+    {
+     "code": "2439",
+     "name": "美律",
+     "industry": "通信網路業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.79,
+      "品質": 0.97,
+      "風險": 0.6
+     },
+     "ret_pct": 3.8
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 4,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.74,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": -3.1
+    },
+    {
+     "code": "3023",
+     "name": "信邦",
+     "industry": "電子工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.62,
+      "品質": 0.92,
+      "風險": 0.65
+     },
+     "ret_pct": -12.0
+    },
+    {
+     "code": "1210",
+     "name": "大成",
+     "industry": "食品工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.71,
+      "品質": 0.5,
+      "風險": 0.95
+     },
+     "ret_pct": 11.8
+    },
+    {
+     "code": "2206",
+     "name": "三陽工業",
+     "industry": "汽車工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.61,
+      "收益": 0.68,
+      "品質": 0.95,
+      "風險": 0.84
+     },
+     "ret_pct": 0.9
+    },
+    {
+     "code": "4532",
+     "name": "瑞智",
+     "industry": "電機機械",
+     "rank": 8,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.75,
+      "品質": 0.89,
+      "風險": 0.69
+     },
+     "ret_pct": 12.1
+    }
+   ],
+   "picks_avg_ret_pct": 1.7,
+   "etf_ret_pct": -13.6,
+   "winners": [
+    {
+     "code": "2468",
+     "name": "華經",
+     "industry": "資訊服務業",
+     "rank": 112,
+     "factors": {
+      "價值": 0.45,
+      "收益": 0.59,
+      "品質": 0.76,
+      "風險": 0.52
+     },
+     "ret_pct": 139.5
+    },
+    {
+     "code": "2027",
+     "name": "大成鋼",
+     "industry": "鋼鐵工業",
+     "rank": 183,
+     "factors": {
+      "價值": 0.63,
+      "收益": 0.43,
+      "品質": 0.28,
+      "風險": 0.68
+     },
+     "ret_pct": 46.0
+    },
+    {
+     "code": "4916",
+     "name": "事欣科",
+     "industry": "電子工業",
+     "rank": 249,
+     "factors": {
+      "價值": 0.75,
+      "收益": 0.02,
+      "品質": 0.55,
+      "風險": 0.42
+     },
+     "ret_pct": 25.4
+    },
+    {
+     "code": "3563",
+     "name": "牧德",
+     "industry": "光電業",
+     "rank": 307,
+     "factors": {
+      "價值": 0.31,
+      "收益": 0.33,
+      "品質": 0.61,
+      "風險": 0.18
+     },
+     "ret_pct": 24.7
+    },
+    {
+     "code": "3596",
+     "name": "智易",
+     "industry": "通信網路業",
+     "rank": 319,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.34,
+      "品質": 0.48,
+      "風險": 0.44
+     },
+     "ret_pct": 23.6
+    },
+    {
+     "code": "2539",
+     "name": "櫻花建",
+     "industry": "建材營造",
+     "rank": 346,
+     "factors": {
+      "價值": 0.07,
+      "收益": 0.72,
+      "品質": 0.0,
+      "風險": 0.34
+     },
+     "ret_pct": 22.0
+    },
+    {
+     "code": "2059",
+     "name": "川湖",
+     "industry": "電子工業",
+     "rank": 347,
+     "factors": {
+      "價值": 0.16,
+      "收益": 0.06,
+      "品質": 0.6,
+      "風險": 0.29
+     },
+     "ret_pct": 19.3
+    },
+    {
+     "code": "9958",
+     "name": "世紀鋼",
+     "industry": "鋼鐵工業",
+     "rank": 353,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.03,
+      "品質": 0.06,
+      "風險": 0.01
+     },
+     "ret_pct": 16.9
+    },
+    {
+     "code": "1319",
+     "name": "東陽",
+     "industry": "汽車工業",
+     "rank": 120,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.64,
+      "品質": 0.93,
+      "風險": 0.33
+     },
+     "ret_pct": 16.8
+    },
+    {
+     "code": "2451",
+     "name": "創見",
+     "industry": "半導體業",
+     "rank": 320,
+     "factors": {
+      "價值": 0.51,
+      "收益": 0.46,
+      "品質": 0.08,
+      "風險": 0.32
+     },
+     "ret_pct": 15.1
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.43,
+    "收益": 0.36,
+    "品質": 0.44,
+    "風險": 0.35
+   },
+   "picks_factor_avg": {
+    "價值": 0.87,
+    "收益": 0.71,
+    "品質": 0.81,
+    "風險": 0.83
+   },
+   "universe_top20_excluded": 10,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2429",
+     "name": "銘旺科",
+     "industry": "電子零組件業"
+    },
+    {
+     "code": "2466",
+     "name": "冠西電",
+     "industry": "光電業"
+    },
+    {
+     "code": "2025",
+     "name": "千興",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "1616",
+     "name": "億泰",
+     "industry": "電器電纜"
+    },
+    {
+     "code": "2547",
+     "name": "日勝生",
+     "industry": "建材營造"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "industry": "半導體業"
+    },
+    {
+     "code": "1806",
+     "name": "冠軍",
+     "industry": "玻璃陶瓷"
+    },
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2208",
+     "name": "台船",
+     "industry": "航運業"
+    },
+    {
+     "code": "9907",
+     "name": "統一實",
+     "industry": "其他"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 114,
+    "pool": 364,
+    "factors": {
+     "價值": 0.38,
+     "收益": 0.54,
+     "品質": 0.67,
+     "風險": 0.71
+    },
+    "ret_pct": -17.3
+   }
+  },
+  {
+   "signal_date": "2025-04-15",
+   "to": "2025-07-15",
+   "pool_size": 376,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 1.0,
+      "收益": 0.67,
+      "品質": 0.99,
+      "風險": 0.92
+     },
+     "ret_pct": 5.6
+    },
+    {
+     "code": "2439",
+     "name": "美律",
+     "industry": "通信網路業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.79,
+      "品質": 0.96,
+      "風險": 0.71
+     },
+     "ret_pct": 5.0
+    },
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.66,
+      "收益": 0.76,
+      "品質": 0.92,
+      "風險": 0.99
+     },
+     "ret_pct": -2.7
+    },
+    {
+     "code": "2801",
+     "name": "彰銀",
+     "industry": "金融保險",
+     "rank": 4,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.76,
+      "品質": 0.5,
+      "風險": 0.99
+     },
+     "ret_pct": 18.1
+    },
+    {
+     "code": "4532",
+     "name": "瑞智",
+     "industry": "電機機械",
+     "rank": 5,
+     "factors": {
+      "價值": 0.64,
+      "收益": 0.75,
+      "品質": 0.87,
+      "風險": 0.88
+     },
+     "ret_pct": -8.4
+    },
+    {
+     "code": "2892",
+     "name": "第一金",
+     "industry": "金融保險",
+     "rank": 6,
+     "factors": {
+      "價值": 0.82,
+      "收益": 0.77,
+      "品質": 0.5,
+      "風險": 0.98
+     },
+     "ret_pct": 16.4
+    },
+    {
+     "code": "5203",
+     "name": "訊連",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.83,
+      "收益": 0.59,
+      "品質": 0.98,
+      "風險": 0.67
+     },
+     "ret_pct": 2.9
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "industry": "其他電子業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.65,
+      "收益": 0.72,
+      "品質": 0.78,
+      "風險": 0.89
+     },
+     "ret_pct": 36.7
+    }
+   ],
+   "picks_avg_ret_pct": 9.2,
+   "etf_ret_pct": 21.0,
+   "winners": [
+    {
+     "code": "3167",
+     "name": "大量",
+     "industry": "電機機械",
+     "rank": 362,
+     "factors": {
+      "價值": 0.18,
+      "收益": 0.3,
+      "品質": 0.53,
+      "風險": 0.02
+     },
+     "ret_pct": 137.4
+    },
+    {
+     "code": "8210",
+     "name": "勤誠",
+     "industry": "電子工業",
+     "rank": 217,
+     "factors": {
+      "價值": 0.2,
+      "收益": 0.61,
+      "品質": 0.71,
+      "風險": 0.45
+     },
+     "ret_pct": 134.5
+    },
+    {
+     "code": "8021",
+     "name": "尖點",
+     "industry": "其他電子業",
+     "rank": 231,
+     "factors": {
+      "價值": 0.46,
+      "收益": 0.37,
+      "品質": 0.68,
+      "風險": 0.39
+     },
+     "ret_pct": 103.4
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "industry": "電子工業",
+     "rank": 286,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.58,
+      "品質": 0.83,
+      "風險": 0.06
+     },
+     "ret_pct": 96.1
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "industry": "電子工業",
+     "rank": 233,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.18,
+      "品質": 0.9,
+      "風險": 0.7
+     },
+     "ret_pct": 78.3
+    },
+    {
+     "code": "1560",
+     "name": "中砂",
+     "industry": "電機機械",
+     "rank": 356,
+     "factors": {
+      "價值": 0.16,
+      "收益": 0.06,
+      "品質": 0.88,
+      "風險": 0.09
+     },
+     "ret_pct": 75.1
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "industry": "其他電子業",
+     "rank": 329,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.14,
+      "品質": 0.82,
+      "風險": 0.31
+     },
+     "ret_pct": 74.9
+    },
+    {
+     "code": "8046",
+     "name": "南電",
+     "industry": "電子工業",
+     "rank": 370,
+     "factors": {
+      "價值": 0.37,
+      "收益": 0.31,
+      "品質": 0.07,
+      "風險": 0.03
+     },
+     "ret_pct": 72.0
+    },
+    {
+     "code": "2404",
+     "name": "漢唐",
+     "industry": "其他電子業",
+     "rank": 226,
+     "factors": {
+      "價值": 0.06,
+      "收益": 0.95,
+      "品質": 0.04,
+      "風險": 0.87
+     },
+     "ret_pct": 64.7
+    },
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "industry": "電子工業",
+     "rank": 264,
+     "factors": {
+      "價值": 0.59,
+      "收益": 0.22,
+      "品質": 0.94,
+      "風險": 0.02
+     },
+     "ret_pct": 61.5
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.24,
+    "收益": 0.37,
+    "品質": 0.64,
+    "風險": 0.29
+   },
+   "picks_factor_avg": {
+    "價值": 0.81,
+    "收益": 0.72,
+    "品質": 0.81,
+    "風險": 0.88
+   },
+   "universe_top20_excluded": 5,
+   "universe_top20_excluded_list": [
+    {
+     "code": "4414",
+     "name": "如興",
+     "industry": "紡織纖維"
+    },
+    {
+     "code": "3535",
+     "name": "晶彩科",
+     "industry": "光電業"
+    },
+    {
+     "code": "6919",
+     "name": "康霈*",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "6805",
+     "name": "富世達",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2368",
+     "name": "金像電",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 69,
+    "pool": 376,
+    "factors": {
+     "價值": 0.57,
+     "收益": 0.55,
+     "品質": 0.61,
+     "風險": 0.79
+    },
+    "ret_pct": 27.1
+   }
+  },
+  {
+   "signal_date": "2025-07-15",
+   "to": "2025-10-15",
+   "pool_size": 349,
+   "picks": [
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.76,
+      "品質": 0.93,
+      "風險": 0.99
+     },
+     "ret_pct": 1.9
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.66,
+      "品質": 0.99,
+      "風險": 0.91
+     },
+     "ret_pct": -6.2
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.75,
+      "品質": 0.83,
+      "風險": 0.98
+     },
+     "ret_pct": 11.3
+    },
+    {
+     "code": "9917",
+     "name": "中保科",
+     "industry": "其他",
+     "rank": 4,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.79,
+      "品質": 0.96,
+      "風險": 0.82
+     },
+     "ret_pct": -4.4
+    },
+    {
+     "code": "4532",
+     "name": "瑞智",
+     "industry": "電機機械",
+     "rank": 5,
+     "factors": {
+      "價值": 0.79,
+      "收益": 0.77,
+      "品質": 0.85,
+      "風險": 0.86
+     },
+     "ret_pct": 2.1
+    },
+    {
+     "code": "2439",
+     "name": "美律",
+     "industry": "通信網路業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.7,
+      "收益": 0.82,
+      "品質": 0.94,
+      "風險": 0.71
+     },
+     "ret_pct": -5.0
+    },
+    {
+     "code": "4915",
+     "name": "致伸",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.88,
+      "品質": 1.0,
+      "風險": 0.61
+     },
+     "ret_pct": 4.4
+    },
+    {
+     "code": "2385",
+     "name": "群光",
+     "industry": "電子工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.93,
+      "品質": 0.87,
+      "風險": 0.82
+     },
+     "ret_pct": -0.8
+    }
+   ],
+   "picks_avg_ret_pct": 0.4,
+   "etf_ret_pct": 24.5,
+   "winners": [
+    {
+     "code": "4722",
+     "name": "國精化",
+     "industry": "化學工業",
+     "rank": 244,
+     "factors": {
+      "價值": 0.02,
+      "收益": 0.26,
+      "品質": 0.82,
+      "風險": 0.59
+     },
+     "ret_pct": 192.6
+    },
+    {
+     "code": "1504",
+     "name": "東元",
+     "industry": "電機機械",
+     "rank": 106,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.73,
+      "品質": 0.42,
+      "風險": 0.93
+     },
+     "ret_pct": 125.2
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "industry": "電子工業",
+     "rank": 276,
+     "factors": {
+      "價值": 0.02,
+      "收益": 0.07,
+      "品質": 0.71,
+      "風險": 0.67
+     },
+     "ret_pct": 105.5
+    },
+    {
+     "code": "8271",
+     "name": "宇瞻",
+     "industry": "半導體業",
+     "rank": 258,
+     "factors": {
+      "價值": 0.17,
+      "收益": 0.42,
+      "品質": 0.63,
+      "風險": 0.39
+     },
+     "ret_pct": 99.0
+    },
+    {
+     "code": "8021",
+     "name": "尖點",
+     "industry": "其他電子業",
+     "rank": 254,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.38,
+      "品質": 0.9,
+      "風險": 0.34
+     },
+     "ret_pct": 98.7
+    },
+    {
+     "code": "8996",
+     "name": "高力",
+     "industry": "電機機械",
+     "rank": 253,
+     "factors": {
+      "價值": 0.55,
+      "收益": 0.51,
+      "品質": 0.57,
+      "風險": 0.02
+     },
+     "ret_pct": 90.9
+    },
+    {
+     "code": "2059",
+     "name": "川湖",
+     "industry": "電子工業",
+     "rank": 302,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.06,
+      "品質": 0.62,
+      "風險": 0.5
+     },
+     "ret_pct": 86.1
+    },
+    {
+     "code": "2481",
+     "name": "強茂",
+     "industry": "半導體業",
+     "rank": 102,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.18,
+      "品質": 0.79,
+      "風險": 0.52
+     },
+     "ret_pct": 83.7
+    },
+    {
+     "code": "3305",
+     "name": "昇貿",
+     "industry": "其他電子業",
+     "rank": 114,
+     "factors": {
+      "價值": 0.73,
+      "收益": 0.21,
+      "品質": 0.88,
+      "風險": 0.5
+     },
+     "ret_pct": 83.3
+    },
+    {
+     "code": "8046",
+     "name": "南電",
+     "industry": "電子工業",
+     "rank": 289,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.31,
+      "品質": 0.65,
+      "風險": 0.04
+     },
+     "ret_pct": 78.7
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.31,
+    "收益": 0.31,
+    "品質": 0.7,
+    "風險": 0.45
+   },
+   "picks_factor_avg": {
+    "價值": 0.8,
+    "收益": 0.8,
+    "品質": 0.92,
+    "風險": 0.84
+   },
+   "universe_top20_excluded": 7,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6515",
+     "name": "穎崴",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "industry": "半導體業"
+    },
+    {
+     "code": "8033",
+     "name": "雷虎",
+     "industry": "其他"
+    },
+    {
+     "code": "4967",
+     "name": "十銓",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6209",
+     "name": "今國光",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2406",
+     "name": "國碩",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 70,
+    "pool": 349,
+    "factors": {
+     "價值": 0.54,
+     "收益": 0.55,
+     "品質": 0.63,
+     "風險": 0.79
+    },
+    "ret_pct": 32.5
+   }
+  },
+  {
+   "signal_date": "2025-10-15",
+   "to": "2026-01-15",
+   "pool_size": 362,
+   "picks": [
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.91,
+      "收益": 0.77,
+      "品質": 0.93,
+      "風險": 0.99
+     },
+     "ret_pct": -0.9
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.67,
+      "品質": 0.99,
+      "風險": 0.91
+     },
+     "ret_pct": -6.5
+    },
+    {
+     "code": "3052",
+     "name": "夆典",
+     "industry": "建材營造",
+     "rank": 3,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.82,
+      "品質": 0.73,
+      "風險": 0.92
+     },
+     "ret_pct": 8.2
+    },
+    {
+     "code": "2439",
+     "name": "美律",
+     "industry": "通信網路業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.67,
+      "收益": 0.86,
+      "品質": 0.88,
+      "風險": 0.81
+     },
+     "ret_pct": 6.9
+    },
+    {
+     "code": "4532",
+     "name": "瑞智",
+     "industry": "電機機械",
+     "rank": 5,
+     "factors": {
+      "價值": 0.72,
+      "收益": 0.82,
+      "品質": 0.86,
+      "風險": 0.83
+     },
+     "ret_pct": 2.9
+    },
+    {
+     "code": "5876",
+     "name": "上海商銀",
+     "industry": "金融保險",
+     "rank": 6,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.75,
+      "品質": 0.5,
+      "風險": 0.98
+     },
+     "ret_pct": -3.6
+    },
+    {
+     "code": "5534",
+     "name": "長虹",
+     "industry": "建材營造",
+     "rank": 7,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.96,
+      "品質": 0.51,
+      "風險": 0.81
+     },
+     "ret_pct": 7.9
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.48,
+      "收益": 0.76,
+      "品質": 0.84,
+      "風險": 0.99
+     },
+     "ret_pct": -0.9
+    }
+   ],
+   "picks_avg_ret_pct": 1.7,
+   "etf_ret_pct": 14.3,
+   "winners": [
+    {
+     "code": "2337",
+     "name": "旺宏",
+     "industry": "半導體業",
+     "rank": 151,
+     "factors": {
+      "價值": 0.73,
+      "收益": 0.17,
+      "品質": 0.53,
+      "風險": 0.63
+     },
+     "ret_pct": 139.0
+    },
+    {
+     "code": "8021",
+     "name": "尖點",
+     "industry": "其他電子業",
+     "rank": 311,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.36,
+      "品質": 0.79,
+      "風險": 0.21
+     },
+     "ret_pct": 112.9
+    },
+    {
+     "code": "8131",
+     "name": "福懋科",
+     "industry": "半導體業",
+     "rank": 184,
+     "factors": {
+      "價值": 0.4,
+      "收益": 0.41,
+      "品質": 0.54,
+      "風險": 0.61
+     },
+     "ret_pct": 108.3
+    },
+    {
+     "code": "8150",
+     "name": "南茂",
+     "industry": "半導體業",
+     "rank": 305,
+     "factors": {
+      "價值": 0.54,
+      "收益": 0.45,
+      "品質": 0.12,
+      "風險": 0.3
+     },
+     "ret_pct": 104.0
+    },
+    {
+     "code": "3006",
+     "name": "晶豪科",
+     "industry": "半導體業",
+     "rank": 336,
+     "factors": {
+      "價值": 0.5,
+      "收益": 0.11,
+      "品質": 0.05,
+      "風險": 0.47
+     },
+     "ret_pct": 88.4
+    },
+    {
+     "code": "2451",
+     "name": "創見",
+     "industry": "半導體業",
+     "rank": 201,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.47,
+      "品質": 0.58,
+      "風險": 0.85
+     },
+     "ret_pct": 87.4
+    },
+    {
+     "code": "1528",
+     "name": "恩德",
+     "industry": "電機機械",
+     "rank": 357,
+     "factors": {
+      "價值": 0.13,
+      "收益": 0.5,
+      "品質": 0.09,
+      "風險": 0.16
+     },
+     "ret_pct": 72.6
+    },
+    {
+     "code": "1717",
+     "name": "長興",
+     "industry": "化學工業",
+     "rank": 253,
+     "factors": {
+      "價值": 0.23,
+      "收益": 0.2,
+      "品質": 0.47,
+      "風險": 0.79
+     },
+     "ret_pct": 72.3
+    },
+    {
+     "code": "1303",
+     "name": "南亞",
+     "industry": "塑膠工業",
+     "rank": 95,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.22,
+      "品質": 0.9,
+      "風險": 0.37
+     },
+     "ret_pct": 72.1
+    },
+    {
+     "code": "6239",
+     "name": "力成",
+     "industry": "半導體業",
+     "rank": 155,
+     "factors": {
+      "價值": 0.12,
+      "收益": 0.95,
+      "品質": 0.18,
+      "風險": 0.81
+     },
+     "ret_pct": 71.7
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.36,
+    "收益": 0.39,
+    "品質": 0.43,
+    "風險": 0.52
+   },
+   "picks_factor_avg": {
+    "價值": 0.8,
+    "收益": 0.8,
+    "品質": 0.78,
+    "風險": 0.91
+   },
+   "universe_top20_excluded": 12,
+   "universe_top20_excluded_list": [
+    {
+     "code": "8110",
+     "name": "華東",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6443",
+     "name": "元晶",
+     "industry": "光電業"
+    },
+    {
+     "code": "2485",
+     "name": "兆赫",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "3135",
+     "name": "凌航",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "industry": "半導體業"
+    },
+    {
+     "code": "2413",
+     "name": "環科",
+     "industry": "電子工業"
+    },
+    {
+     "code": "5521",
+     "name": "工信",
+     "industry": "建材營造"
+    },
+    {
+     "code": "7769",
+     "name": "鴻勁",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6770",
+     "name": "力積電",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3576",
+     "name": "聯合再生",
+     "industry": "電子工業"
+    },
+    {
+     "code": "4989",
+     "name": "榮科",
+     "industry": "電子零組件業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 53,
+    "pool": 362,
+    "factors": {
+     "價值": 0.32,
+     "收益": 0.54,
+     "品質": 0.97,
+     "風險": 0.78
+    },
+    "ret_pct": 15.7
+   }
+  },
+  {
+   "signal_date": "2026-01-15",
+   "to": "2026-04-15",
+   "pool_size": 366,
+   "picks": [
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 1,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.7,
+      "品質": 0.97,
+      "風險": 0.95
+     },
+     "ret_pct": 3.1
+    },
+    {
+     "code": "2010",
+     "name": "春源",
+     "industry": "鋼鐵工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.75,
+      "收益": 0.89,
+      "品質": 0.85,
+      "風險": 0.92
+     },
+     "ret_pct": 16.7
+    },
+    {
+     "code": "1612",
+     "name": "宏泰",
+     "industry": "電器電纜",
+     "rank": 3,
+     "factors": {
+      "價值": 0.64,
+      "收益": 0.98,
+      "品質": 0.9,
+      "風險": 0.82
+     },
+     "ret_pct": 0.6
+    },
+    {
+     "code": "4904",
+     "name": "遠傳",
+     "industry": "通信網路業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.78,
+      "品質": 0.87,
+      "風險": 0.99
+     },
+     "ret_pct": 4.7
+    },
+    {
+     "code": "2633",
+     "name": "台灣高鐵",
+     "industry": "航運業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.68,
+      "品質": 0.69,
+      "風險": 0.99
+     },
+     "ret_pct": -1.6
+    },
+    {
+     "code": "2820",
+     "name": "華票",
+     "industry": "金融保險",
+     "rank": 6,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.85,
+      "品質": 0.5,
+      "風險": 1.0
+     },
+     "ret_pct": 4.3
+    },
+    {
+     "code": "2353",
+     "name": "宏碁",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.82,
+      "收益": 0.86,
+      "品質": 0.98,
+      "風險": 0.56
+     },
+     "ret_pct": 1.5
+    },
+    {
+     "code": "5876",
+     "name": "上海商銀",
+     "industry": "金融保險",
+     "rank": 8,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.79,
+      "品質": 0.5,
+      "風險": 0.94
+     },
+     "ret_pct": -0.6
+    }
+   ],
+   "picks_avg_ret_pct": 3.6,
+   "etf_ret_pct": 20.8,
+   "winners": [
+    {
+     "code": "3167",
+     "name": "大量",
+     "industry": "電機機械",
+     "rank": 330,
+     "factors": {
+      "價值": 0.32,
+      "收益": 0.14,
+      "品質": 0.6,
+      "風險": 0.14
+     },
+     "ret_pct": 208.8
+    },
+    {
+     "code": "6451",
+     "name": "訊芯-KY",
+     "industry": "電子工業",
+     "rank": 349,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.01,
+      "品質": 0.53,
+      "風險": 0.02
+     },
+     "ret_pct": 205.0
+    },
+    {
+     "code": "6515",
+     "name": "穎崴",
+     "industry": "電子工業",
+     "rank": 361,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.08,
+      "品質": 0.61,
+      "風險": 0.03
+     },
+     "ret_pct": 162.8
+    },
+    {
+     "code": "8046",
+     "name": "南電",
+     "industry": "電子工業",
+     "rank": 321,
+     "factors": {
+      "價值": 0.35,
+      "收益": 0.26,
+      "品質": 0.58,
+      "風險": 0.11
+     },
+     "ret_pct": 149.0
+    },
+    {
+     "code": "3037",
+     "name": "欣興",
+     "industry": "電子工業",
+     "rank": 327,
+     "factors": {
+      "價值": 0.15,
+      "收益": 0.13,
+      "品質": 0.92,
+      "風險": 0.02
+     },
+     "ret_pct": 147.7
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "industry": "電子工業",
+     "rank": 158,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.61,
+      "品質": 0.91,
+      "風險": 0.51
+     },
+     "ret_pct": 142.7
+    },
+    {
+     "code": "6285",
+     "name": "啟碁",
+     "industry": "通信網路業",
+     "rank": 49,
+     "factors": {
+      "價值": 0.88,
+      "收益": 0.3,
+      "品質": 0.96,
+      "風險": 0.52
+     },
+     "ret_pct": 124.0
+    },
+    {
+     "code": "3189",
+     "name": "景碩",
+     "industry": "半導體業",
+     "rank": 325,
+     "factors": {
+      "價值": 0.33,
+      "收益": 0.14,
+      "品質": 0.6,
+      "風險": 0.16
+     },
+     "ret_pct": 119.1
+    },
+    {
+     "code": "6426",
+     "name": "統新",
+     "industry": "通信網路業",
+     "rank": 359,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.04,
+      "品質": 0.51,
+      "風險": 0.21
+     },
+     "ret_pct": 114.2
+    },
+    {
+     "code": "3026",
+     "name": "禾伸堂",
+     "industry": "電子工業",
+     "rank": 99,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.44,
+      "品質": 0.7,
+      "風險": 0.86
+     },
+     "ret_pct": 111.4
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.3,
+    "收益": 0.21,
+    "品質": 0.69,
+    "風險": 0.26
+   },
+   "picks_factor_avg": {
+    "價值": 0.83,
+    "收益": 0.82,
+    "品質": 0.78,
+    "風險": 0.9
+   },
+   "universe_top20_excluded": 8,
+   "universe_top20_excluded_list": [
+    {
+     "code": "6830",
+     "name": "汎銓",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "7610",
+     "name": "聯友金屬-創",
+     "industry": "創新板股票"
+    },
+    {
+     "code": "2426",
+     "name": "鼎元",
+     "industry": "光電業"
+    },
+    {
+     "code": "2489",
+     "name": "瑞軒",
+     "industry": "光電業"
+    },
+    {
+     "code": "2337",
+     "name": "旺宏",
+     "industry": "半導體業"
+    },
+    {
+     "code": "4956",
+     "name": "光鋐",
+     "industry": "光電業"
+    },
+    {
+     "code": "2485",
+     "name": "兆赫",
+     "industry": "通信網路業"
+    },
+    {
+     "code": "2486",
+     "name": "一詮",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 88,
+    "pool": 366,
+    "factors": {
+     "價值": 0.22,
+     "收益": 0.55,
+     "品質": 0.98,
+     "風險": 0.7
+    },
+    "ret_pct": 23.5
+   }
+  },
+  {
+   "signal_date": "2026-04-15",
+   "to": "2026-07-15",
+   "pool_size": 396,
+   "picks": [
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.81,
+      "品質": 0.94,
+      "風險": 0.99
+     },
+     "ret_pct": 3.4
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 2,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.71,
+      "品質": 0.97,
+      "風險": 0.86
+     },
+     "ret_pct": 5.6
+    },
+    {
+     "code": "9917",
+     "name": "中保科",
+     "industry": "其他",
+     "rank": 3,
+     "factors": {
+      "價值": 0.87,
+      "收益": 0.83,
+      "品質": 0.84,
+      "風險": 0.96
+     },
+     "ret_pct": -2.6
+    },
+    {
+     "code": "1210",
+     "name": "大成",
+     "industry": "食品工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.79,
+      "品質": 0.87,
+      "風險": 0.85
+     },
+     "ret_pct": 5.8
+    },
+    {
+     "code": "1612",
+     "name": "宏泰",
+     "industry": "電器電纜",
+     "rank": 5,
+     "factors": {
+      "價值": 0.72,
+      "收益": 0.95,
+      "品質": 0.82,
+      "風險": 0.86
+     },
+     "ret_pct": -2.2
+    },
+    {
+     "code": "2010",
+     "name": "春源",
+     "industry": "鋼鐵工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.55,
+      "收益": 0.91,
+      "品質": 0.95,
+      "風險": 0.91
+     },
+     "ret_pct": -6.9
+    },
+    {
+     "code": "2633",
+     "name": "台灣高鐵",
+     "industry": "航運業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.69,
+      "品質": 0.7,
+      "風險": 0.99
+     },
+     "ret_pct": 0.9
+    },
+    {
+     "code": "9908",
+     "name": "大台北",
+     "industry": "油電燃氣業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.89,
+      "收益": 0.75,
+      "品質": 0.63,
+      "風險": 0.96
+     },
+     "ret_pct": 1.4
+    }
+   ],
+   "picks_avg_ret_pct": 0.7,
+   "etf_ret_pct": 26.3,
+   "winners": [
+    {
+     "code": "3026",
+     "name": "禾伸堂",
+     "industry": "電子工業",
+     "rank": 138,
+     "factors": {
+      "價值": 0.03,
+      "收益": 0.43,
+      "品質": 0.88,
+      "風險": 0.87
+     },
+     "ret_pct": 278.2
+    },
+    {
+     "code": "8261",
+     "name": "富鼎",
+     "industry": "半導體業",
+     "rank": 128,
+     "factors": {
+      "價值": 0.51,
+      "收益": 0.28,
+      "品質": 0.96,
+      "風險": 0.48
+     },
+     "ret_pct": 183.0
+    },
+    {
+     "code": "2303",
+     "name": "聯電",
+     "industry": "半導體業",
+     "rank": 233,
+     "factors": {
+      "價值": 0.26,
+      "收益": 0.47,
+      "品質": 0.76,
+      "風險": 0.36
+     },
+     "ret_pct": 171.9
+    },
+    {
+     "code": "3532",
+     "name": "台勝科",
+     "industry": "半導體業",
+     "rank": 341,
+     "factors": {
+      "價值": 0.22,
+      "收益": 0.2,
+      "品質": 0.68,
+      "風險": 0.32
+     },
+     "ret_pct": 170.9
+    },
+    {
+     "code": "2492",
+     "name": "華新科",
+     "industry": "電子工業",
+     "rank": 241,
+     "factors": {
+      "價值": 0.3,
+      "收益": 0.11,
+      "品質": 0.95,
+      "風險": 0.46
+     },
+     "ret_pct": 163.7
+    },
+    {
+     "code": "1303",
+     "name": "南亞",
+     "industry": "塑膠工業",
+     "rank": 234,
+     "factors": {
+      "價值": 0.1,
+      "收益": 0.13,
+      "品質": 0.9,
+      "風險": 0.72
+     },
+     "ret_pct": 158.3
+    },
+    {
+     "code": "2302",
+     "name": "麗正",
+     "industry": "半導體業",
+     "rank": 210,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.18,
+      "品質": 0.77,
+      "風險": 0.6
+     },
+     "ret_pct": 155.1
+    },
+    {
+     "code": "2327",
+     "name": "國巨*",
+     "industry": "電子工業",
+     "rank": 270,
+     "factors": {
+      "價值": 0.11,
+      "收益": 0.66,
+      "品質": 0.93,
+      "風險": 0.01
+     },
+     "ret_pct": 149.6
+    },
+    {
+     "code": "4958",
+     "name": "臻鼎-KY",
+     "industry": "電子工業",
+     "rank": 360,
+     "factors": {
+      "價值": 0.06,
+      "收益": 0.27,
+      "品質": 0.6,
+      "風險": 0.31
+     },
+     "ret_pct": 147.4
+    },
+    {
+     "code": "2059",
+     "name": "川湖",
+     "industry": "電子工業",
+     "rank": 332,
+     "factors": {
+      "價值": 0.27,
+      "收益": 0.06,
+      "品質": 0.86,
+      "風險": 0.26
+     },
+     "ret_pct": 147.1
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.23,
+    "收益": 0.28,
+    "品質": 0.83,
+    "風險": 0.44
+   },
+   "picks_factor_avg": {
+    "價值": 0.86,
+    "收益": 0.81,
+    "品質": 0.84,
+    "風險": 0.92
+   },
+   "universe_top20_excluded": 7,
+   "universe_top20_excluded_list": [
+    {
+     "code": "7610",
+     "name": "聯友金屬-創",
+     "industry": "創新板股票"
+    },
+    {
+     "code": "6834",
+     "name": "天二科技",
+     "industry": "電子工業"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "industry": "半導體業"
+    },
+    {
+     "code": "6446",
+     "name": "藥華藥",
+     "industry": "化學生技醫療"
+    },
+    {
+     "code": "2243",
+     "name": "宏旭-KY",
+     "industry": "汽車工業"
+    },
+    {
+     "code": "6658",
+     "name": "聯策",
+     "industry": "其他電子業"
+    },
+    {
+     "code": "6226",
+     "name": "光鼎",
+     "industry": "光電業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 107,
+    "pool": 396,
+    "factors": {
+     "價值": 0.08,
+     "收益": 0.55,
+     "品質": 0.76,
+     "風險": 0.93
+    },
+    "ret_pct": 17.6
+   }
+  },
+  {
+   "signal_date": "2026-07-15",
+   "to": "2026-10-15",
+   "pool_size": 429,
+   "picks": [
+    {
+     "code": "3045",
+     "name": "台灣大",
+     "industry": "通信網路業",
+     "rank": 1,
+     "factors": {
+      "價值": 0.99,
+      "收益": 0.8,
+      "品質": 0.93,
+      "風險": 0.99
+     },
+     "ret_pct": 20.2
+    },
+    {
+     "code": "9917",
+     "name": "中保科",
+     "industry": "其他",
+     "rank": 2,
+     "factors": {
+      "價值": 1.0,
+      "收益": 0.85,
+      "品質": 0.83,
+      "風險": 0.97
+     },
+     "ret_pct": 6.0
+    },
+    {
+     "code": "2010",
+     "name": "春源",
+     "industry": "鋼鐵工業",
+     "rank": 3,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.94,
+      "品質": 1.0,
+      "風險": 0.92
+     },
+     "ret_pct": 6.5
+    },
+    {
+     "code": "4306",
+     "name": "炎洲",
+     "industry": "塑膠工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.65,
+      "收益": 0.97,
+      "品質": 0.88,
+      "風險": 0.95
+     },
+     "ret_pct": -2.3
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 5,
+     "factors": {
+      "價值": 0.96,
+      "收益": 0.73,
+      "品質": 0.98,
+      "風險": 0.74
+     },
+     "ret_pct": -4.8
+    },
+    {
+     "code": "1307",
+     "name": "三芳",
+     "industry": "塑膠工業",
+     "rank": 6,
+     "factors": {
+      "價值": 0.74,
+      "收益": 0.93,
+      "品質": 0.91,
+      "風險": 0.83
+     },
+     "ret_pct": -3.5
+    },
+    {
+     "code": "4915",
+     "name": "致伸",
+     "industry": "電子工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.85,
+      "收益": 0.92,
+      "品質": 0.94,
+      "風險": 0.68
+     },
+     "ret_pct": -6.1
+    },
+    {
+     "code": "1612",
+     "name": "宏泰",
+     "industry": "電器電纜",
+     "rank": 8,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.95,
+      "品質": 0.76,
+      "風險": 0.87
+     },
+     "ret_pct": 5.3
+    }
+   ],
+   "picks_avg_ret_pct": 2.6,
+   "etf_ret_pct": 3.1,
+   "winners": [
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "industry": "電子工業",
+     "rank": 371,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.11,
+      "品質": 0.78,
+      "風險": 0.43
+     },
+     "ret_pct": 138.5
+    },
+    {
+     "code": "1709",
+     "name": "和益",
+     "industry": "化學工業",
+     "rank": 294,
+     "factors": {
+      "價值": 0.25,
+      "收益": 0.39,
+      "品質": 0.08,
+      "風險": 0.98
+     },
+     "ret_pct": 121.5
+    },
+    {
+     "code": "6672",
+     "name": "騰輝電子-KY",
+     "industry": "電子工業",
+     "rank": 330,
+     "factors": {
+      "價值": 0.05,
+      "收益": 0.28,
+      "品質": 0.79,
+      "風險": 0.42
+     },
+     "ret_pct": 112.7
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "industry": "電子工業",
+     "rank": 402,
+     "factors": {
+      "價值": 0.21,
+      "收益": 0.02,
+      "品質": 0.85,
+      "風險": 0.08
+     },
+     "ret_pct": 107.5
+    },
+    {
+     "code": "3406",
+     "name": "玉晶光",
+     "industry": "光電業",
+     "rank": 114,
+     "factors": {
+      "價值": 0.52,
+      "收益": 0.71,
+      "品質": 0.68,
+      "風險": 0.45
+     },
+     "ret_pct": 101.3
+    },
+    {
+     "code": "3443",
+     "name": "創意",
+     "industry": "半導體業",
+     "rank": 311,
+     "factors": {
+      "價值": 0.15,
+      "收益": 0.52,
+      "品質": 0.54,
+      "風險": 0.41
+     },
+     "ret_pct": 86.2
+    },
+    {
+     "code": "6426",
+     "name": "統新",
+     "industry": "通信網路業",
+     "rank": 418,
+     "factors": {
+      "價值": 0.19,
+      "收益": 0.02,
+      "品質": 0.52,
+      "風險": 0.13
+     },
+     "ret_pct": 78.4
+    },
+    {
+     "code": "6108",
+     "name": "競國",
+     "industry": "電子零組件業",
+     "rank": 108,
+     "factors": {
+      "價值": 0.54,
+      "收益": 0.84,
+      "品質": 0.53,
+      "風險": 0.47
+     },
+     "ret_pct": 71.2
+    },
+    {
+     "code": "6278",
+     "name": "台表科",
+     "industry": "光電業",
+     "rank": 200,
+     "factors": {
+      "價值": 0.21,
+      "收益": 0.42,
+      "品質": 0.95,
+      "風險": 0.47
+     },
+     "ret_pct": 71.2
+    },
+    {
+     "code": "3008",
+     "name": "大立光",
+     "industry": "光電業",
+     "rank": 211,
+     "factors": {
+      "價值": 0.08,
+      "收益": 0.72,
+      "品質": 0.64,
+      "風險": 0.56
+     },
+     "ret_pct": 65.0
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.23,
+    "收益": 0.4,
+    "品質": 0.64,
+    "風險": 0.44
+   },
+   "picks_factor_avg": {
+    "價值": 0.85,
+    "收益": 0.89,
+    "品質": 0.91,
+    "風險": 0.87
+   },
+   "universe_top20_excluded": 5,
+   "universe_top20_excluded_list": [
+    {
+     "code": "3605",
+     "name": "宏致",
+     "industry": "電子工業"
+    },
+    {
+     "code": "7711",
+     "name": "永擎",
+     "industry": "電子工業"
+    },
+    {
+     "code": "6668",
+     "name": "中揚光",
+     "industry": "光電業"
+    },
+    {
+     "code": "2466",
+     "name": "冠西電",
+     "industry": "光電業"
+    },
+    {
+     "code": "2305",
+     "name": "全友",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 166,
+    "pool": 429,
+    "factors": {
+     "價值": 0.07,
+     "收益": 0.55,
+     "品質": 0.61,
+     "風險": 0.95
+    },
+    "ret_pct": 0.3
+   }
+  },
+  {
+   "signal_date": "2026-10-15",
+   "to": "2026-12-16",
+   "pool_size": 375,
+   "picks": [
+    {
+     "code": "9925",
+     "name": "新保",
+     "industry": "其他",
+     "rank": 1,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.9,
+      "品質": 0.91,
+      "風險": 1.0
+     },
+     "ret_pct": -0.4
+    },
+    {
+     "code": "1210",
+     "name": "大成",
+     "industry": "食品工業",
+     "rank": 2,
+     "factors": {
+      "價值": 0.93,
+      "收益": 0.87,
+      "品質": 0.92,
+      "風險": 0.98
+     },
+     "ret_pct": 0.0
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "industry": "貿易百貨",
+     "rank": 3,
+     "factors": {
+      "價值": 0.95,
+      "收益": 0.76,
+      "品質": 0.98,
+      "風險": 0.86
+     },
+     "ret_pct": -9.6
+    },
+    {
+     "code": "1307",
+     "name": "三芳",
+     "industry": "塑膠工業",
+     "rank": 4,
+     "factors": {
+      "價值": 0.81,
+      "收益": 0.96,
+      "品質": 0.9,
+      "風險": 0.88
+     },
+     "ret_pct": -21.1
+    },
+    {
+     "code": "4306",
+     "name": "炎洲",
+     "industry": "塑膠工業",
+     "rank": 5,
+     "factors": {
+      "價值": 0.77,
+      "收益": 0.97,
+      "品質": 0.81,
+      "風險": 0.95
+     },
+     "ret_pct": -20.6
+    },
+    {
+     "code": "1402",
+     "name": "遠東新",
+     "industry": "紡織纖維",
+     "rank": 6,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.88,
+      "品質": 0.87,
+      "風險": 0.8
+     },
+     "ret_pct": -13.9
+    },
+    {
+     "code": "2010",
+     "name": "春源",
+     "industry": "鋼鐵工業",
+     "rank": 7,
+     "factors": {
+      "價值": 0.68,
+      "收益": 0.97,
+      "品質": 0.9,
+      "風險": 0.91
+     },
+     "ret_pct": -7.0
+    },
+    {
+     "code": "2105",
+     "name": "正新",
+     "industry": "橡膠工業",
+     "rank": 8,
+     "factors": {
+      "價值": 0.94,
+      "收益": 0.92,
+      "品質": 0.9,
+      "風險": 0.68
+     },
+     "ret_pct": -9.9
+    }
+   ],
+   "picks_avg_ret_pct": -10.3,
+   "etf_ret_pct": -20.6,
+   "winners": [
+    {
+     "code": "2468",
+     "name": "華經",
+     "industry": "資訊服務業",
+     "rank": 169,
+     "factors": {
+      "價值": 0.28,
+      "收益": 0.65,
+      "品質": 0.98,
+      "風險": 0.25
+     },
+     "ret_pct": 52.0
+    },
+    {
+     "code": "1477",
+     "name": "聚陽",
+     "industry": "紡織纖維",
+     "rank": 230,
+     "factors": {
+      "價值": 0.9,
+      "收益": 0.44,
+      "品質": 0.27,
+      "風險": 0.26
+     },
+     "ret_pct": 32.4
+    },
+    {
+     "code": "3029",
+     "name": "零壹",
+     "industry": "電子工業",
+     "rank": 40,
+     "factors": {
+      "價值": 0.36,
+      "收益": 0.88,
+      "品質": 0.88,
+      "風險": 0.75
+     },
+     "ret_pct": 25.9
+    },
+    {
+     "code": "9933",
+     "name": "中鼎",
+     "industry": "其他",
+     "rank": 37,
+     "factors": {
+      "價值": 0.92,
+      "收益": 0.89,
+      "品質": 0.27,
+      "風險": 0.82
+     },
+     "ret_pct": 25.0
+    },
+    {
+     "code": "6416",
+     "name": "瑞祺電通",
+     "industry": "通信網路業",
+     "rank": 146,
+     "factors": {
+      "價值": 0.39,
+      "收益": 0.2,
+      "品質": 0.83,
+      "風險": 0.86
+     },
+     "ret_pct": 21.5
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "industry": "半導體業",
+     "rank": 236,
+     "factors": {
+      "價值": 0.69,
+      "收益": 0.51,
+      "品質": 0.52,
+      "風險": 0.13
+     },
+     "ret_pct": 21.3
+    },
+    {
+     "code": "1476",
+     "name": "儒鴻",
+     "industry": "紡織纖維",
+     "rank": 116,
+     "factors": {
+      "價值": 0.98,
+      "收益": 0.26,
+      "品質": 0.85,
+      "風險": 0.36
+     },
+     "ret_pct": 19.3
+    },
+    {
+     "code": "4576",
+     "name": "大銀微系統",
+     "industry": "電機機械",
+     "rank": 317,
+     "factors": {
+      "價值": 0.41,
+      "收益": 0.0,
+      "品質": 0.71,
+      "風險": 0.22
+     },
+     "ret_pct": 16.1
+    },
+    {
+     "code": "6108",
+     "name": "競國",
+     "industry": "電子零組件業",
+     "rank": 229,
+     "factors": {
+      "價值": 0.01,
+      "收益": 0.88,
+      "品質": 0.53,
+      "風險": 0.47
+     },
+     "ret_pct": 15.1
+    },
+    {
+     "code": "2412",
+     "name": "中華電",
+     "industry": "通信網路業",
+     "rank": 92,
+     "factors": {
+      "價值": 0.0,
+      "收益": 0.79,
+      "品質": 0.77,
+      "風險": 1.0
+     },
+     "ret_pct": 13.8
+    }
+   ],
+   "winners_factor_avg": {
+    "價值": 0.49,
+    "收益": 0.55,
+    "品質": 0.66,
+    "風險": 0.51
+   },
+   "picks_factor_avg": {
+    "價值": 0.87,
+    "收益": 0.9,
+    "品質": 0.9,
+    "風險": 0.88
+   },
+   "universe_top20_excluded": 7,
+   "universe_top20_excluded_list": [
+    {
+     "code": "2466",
+     "name": "冠西電",
+     "industry": "光電業"
+    },
+    {
+     "code": "2254",
+     "name": "巨鎧精密-創",
+     "industry": "創新版股票"
+    },
+    {
+     "code": "2033",
+     "name": "佳大",
+     "industry": "鋼鐵工業"
+    },
+    {
+     "code": "3715",
+     "name": "定穎投控",
+     "industry": "電子工業"
+    },
+    {
+     "code": "3051",
+     "name": "力特",
+     "industry": "光電業"
+    },
+    {
+     "code": "3714",
+     "name": "富采",
+     "industry": "光電業"
+    },
+    {
+     "code": "2465",
+     "name": "麗臺",
+     "industry": "電子工業"
+    }
+   ],
+   "tsmc_2330": {
+    "rank": 140,
+    "pool": 375,
+    "factors": {
+     "價值": 0.23,
+     "收益": 0.55,
+     "品質": 0.6,
+     "風險": 0.94
+    },
+    "ret_pct": -17.2
+   }
+  }
+ ],
+ "directions": [
+  {
+   "variant": "drop_value",
+   "factor": "價值",
+   "worth_more_research": false
+  },
+  {
+   "variant": "drop_yield",
+   "factor": "收益",
+   "worth_more_research": false
+  },
+  {
+   "variant": "drop_quality",
+   "factor": "品質",
+   "worth_more_research": false
+  },
+  {
+   "variant": "drop_risk",
+   "factor": "風險",
+   "worth_more_research": false
+  }
+ ],
+ "combinations_tested": 5
+}

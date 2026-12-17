@@ -28,6 +28,7 @@
 | `tw/closes/` | **上市全部證券每日收盤價**（每月一個檔），給台股儀表板逐日算帳戶價值 | ❌ 系統自動更新 |
 | `tw-models/` | **台股模型**：歷史資料、回測引擎、台股水位燈號、波段名單（觀察用，每週一份，平日每天更新）、長期名單（每季），規則見 `docs/TW_MODELS.md`；最新名單在 `tw-models/latest/`（swing.json、long.json、core_satellite.json）；大盤總覽 market_overview.json；模擬資金在 `tw-models/paper/`（latest.json、nav.csv、每筆買賣紀錄 trades.csv） | ❌ 系統自動更新 |
 | `lib/` | 各程式共用的小工具 | 要改請找 Claude |
+| `tools/shioaji_sim_test.py`、`.github/workflows/shioaji-sim-test.yml` | **永豐 Shioaji API 模擬下單測試**（申請 API 交易前的「python 測試」：模擬模式登入、下一筆 2890 一張的模擬委託；只能手動執行，平日 08:00～18:00；金鑰放 GitHub Secrets，不印出） | 要改請找 Claude |
 | `.github/workflows/morning-kick.yml` | **晨間補跑**：由外部定時服務（cron-job.org）每天早上呼叫，沒更新的收盤價／總經／匯率／燈號依序補跑，資料仍舊就寄信；設定步驟見 `docs/SETUP.md` | 要改請找 Claude |
 | `docs/SETUP.md` | **完整系統設定說明**（排程、資料來源、密鑰名稱、待辦），每次修改都會更新 | 要改請找 Claude |
 | `docs/REGIME.md` | 市場風險燈號的計分規則 | 要改請找 Claude |

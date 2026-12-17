@@ -195,3 +195,5 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc
 - 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；美股盤中不收當天的日線（紐約時間 16:15 前，避免延遲的排程把盤中價當收盤價，12/15 曾發生；適用收盤價、收盤價檢查、風險燈號）；收盤價備援「已有新資料就略過」改成以美股收盤（UTC 21:00）後是否已更新為準；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變
 - 永豐 Shioaji 模擬下單測試：新增 `tools/shioaji_sim_test.py` 與 `shioaji-sim-test` 排程（只能手動執行、平日 08:00～18:00 台灣時間；模擬模式登入後下一筆「買 2890 一張、限價、ROD、整股」，只印委託狀態；金鑰放 GitHub Secrets `SHIOAJI_API_KEY`／`SHIOAJI_SECRET_KEY`，不印出、不寫檔）
+- 盤中模擬下單系統建置計畫：新增 `docs/PLAN_intraday_sim.md`（只有文件，不建主機、不改程式）
+- 波段出場研究第 1 步：新增 `tw-models/research/touch.py`、`config_touch.json`、`research-touch` 排程（只在 claude/* 分支改 RUN_TOUCH 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_touch_exit.md`、`tw-models/research/results_touch.json`；不改正式規則、latest/、paper/，不碰 pending_orders

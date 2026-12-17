@@ -6,9 +6,11 @@
   3. Simulated rebalance: the same paper strategies started on 2026-09-01 so the 2026-10-15 quarterly change is
      inside the run; checks 1-2 again plus "移出" / "新進" rows on that day
   4. Append-only: appending the same rows twice adds nothing
-  5. latest.json: every field equal to main's version except generated_at_utc and the new recent_trades fields
+  5. latest.json: every field equal to main's code run on the same data, except generated_at_utc and the new
+     recent_trades fields; plus the effect of the 2026-12-07 data repair vs the committed latest.json
 
-Usage: python3 tw-models/paper.py && python3 tw-models/paper_trades_check.py <main backtest.py> <main latest.json>
+Usage: python3 tw-models/paper.py && python3 tw-models/paper_trades_check.py <main backtest.py> <latest.json from
+       main's code on the same data> <committed latest.json on main>
 """
 import importlib.util, json, os, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -87,9 +89,11 @@ def main():
     global L
     orig = load_orig(sys.argv[1])
     main_latest = json.load(open(sys.argv[2], encoding="utf-8"))
+    committed = json.load(open(sys.argv[3], encoding="utf-8")) if len(sys.argv) > 3 else None
     cfg = T.config()
     start = cfg.get("paper", {}).get("start", "2026-11-23")
     end = T.calendar()[-1]
+    gaps = T.market_gaps()
     L.extend(["# 模擬帳戶買賣紀錄檢查", "", "資料到 %s。模擬資金，非真實帳戶；非投資建議。" % end, "",
               "## 1. 模擬期間（%s 起）" % start, ""])
     counts = {}
@@ -133,7 +137,8 @@ def main():
         nxt = dict(rows[-1], date="9999-12-31")
         _, a3 = PT.append(p, rows + [nxt])
     ok(a1 == len(rows) and a2 == 0 and a3 == 1, "第一次寫入 %d 筆、同樣資料再跑一次新增 %d 筆、多一天新增 %d 筆" % (a1, a2, a3))
-    L += ["", "## 4. latest.json 修改前後比對", ""]
+    ok(not gaps, "個股行情沒有整天缺漏的交易日%s" % ("（仍缺：%s）" % "、".join(gaps) if gaps else ""))
+    L += ["", "## 4. latest.json 修改前後比對（同一份資料，main 的程式 vs 這次的程式）", ""]
     new_latest = json.load(open(C.out_path("tw-models/paper/latest.json"), encoding="utf-8"))
     skip = {"generated_at_utc", "recent_trades", "recent_trades_note"}
     keys = [k for k in main_latest if k not in skip]
@@ -143,6 +148,15 @@ def main():
     ok(not diffs, "原有 %d 個欄位逐一相同（不含 generated_at_utc）" % len(keys))
     ok("recent_trades" in new_latest and len(new_latest["recent_trades"]) <= 30,
        "新增 recent_trades（%d 筆）" % len(new_latest.get("recent_trades", [])))
+    if committed:
+        L += ["", "## 5. 補回 12/07 資料後，模擬資金數字的變化（main 目前的 latest.json → 修正後）", "",
+              "| 組合 | 淨值（前） | 淨值（後） | 報酬（前） | 報酬（後） | 最大回撤（前） | 最大回撤（後） |", "|---|---|---|---|---|---|---|"]
+        for k, p in new_latest["portfolios"].items():
+            q = committed["portfolios"].get(k, {})
+            L.append("| %s | %s | %s | %s%% | %s%% | %s%% | %s%% |" % (p["name"], format(q.get("nav", 0), ","), format(p["nav"], ","),
+                     q.get("return_pct"), p["return_pct"], q.get("max_drawdown_pct"), p["max_drawdown_pct"]))
+        L += ["", "每月報酬：%s → %s" % (json.dumps(committed.get("monthly_return_pct"), ensure_ascii=False),
+                                     json.dumps(new_latest.get("monthly_return_pct"), ensure_ascii=False))]
     L.insert(2, "**結果：%s**" % ("全部通過" if not FAILS else "有 %d 項沒通過" % len(FAILS)))
     L.insert(3, "")
     os.makedirs(C.out_path("tw-models/reports"), exist_ok=True)

@@ -21,6 +21,9 @@ URL_DAY = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 URL_BW = "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL"
 URL_T86 = "https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json"
 URL_REV = "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+URL_MI = "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date={ymd}&type=ALLBUT0999&response=json"
+GAP_LOOKBACK_DAYS = 60   # look for missing trading days this far back
+GAP_MAX_PER_RUN = 10
 
 
 def roc(s):
@@ -57,11 +60,93 @@ def upsert(rel, header, key_cols, rows):
     return len(rows)
 
 
+def t86_rows(date, codes):
+    t = C.http_json(URL_T86.format(ymd=date.replace("-", "")))
+    if t.get("stat") != "OK":
+        return None, t.get("stat")
+    f = t["fields"]
+    ic, ifx, ifd, itr, idl = (f.index(x) for x in ("證券代號", "外陸資買賣超股數(不含外資自營商)", "外資自營商買賣超股數",
+                                                    "投信買賣超股數", "自營商買賣超股數"))
+    rows = []
+    for d in t["data"]:
+        c = d[ic].strip()
+        if c in codes:
+            rows.append([date, c, int((num(d[ifx]) or 0) + (num(d[ifd]) or 0)), int(num(d[itr]) or 0), int(num(d[idl]) or 0)])
+    return rows, "OK"
+
+
+def mi_index_rows(date, codes):
+    """All listed securities' OHLC for a past date (TWSE MI_INDEX), in the STOCK_DAY_ALL row format.
+    spread = signed change vs the reference price, like STOCK_DAY_ALL "Change"."""
+    t = C.http_json(URL_MI.format(ymd=date.replace("-", "")))
+    if t.get("stat") != "OK":
+        return None, t.get("stat")
+    tab = next((x for x in t.get("tables") or [] if "證券代號" in (x.get("fields") or [])), None)
+    if not tab:
+        return None, "沒有個股收盤行情表"
+    f = tab["fields"]
+    ix = {k: f.index(k) for k in ("證券代號", "成交股數", "成交金額", "開盤價", "最高價", "最低價", "收盤價", "漲跌(+/-)", "漲跌價差")}
+    rows = []
+    for d in tab["data"]:
+        c = d[ix["證券代號"]].strip()
+        close = num(d[ix["收盤價"]])
+        if c not in codes or not close:
+            continue
+        ch = num(d[ix["漲跌價差"]])
+        sign = d[ix["漲跌(+/-)"]] or ""
+        if ch is not None and "-" in sign:
+            ch = -ch
+        rows.append([date, c, g(num(d[ix["開盤價"]])), g(num(d[ix["最高價"]])), g(num(d[ix["最低價"]])), g(close),
+                     d[ix["成交股數"]].replace(",", ""), d[ix["成交金額"]].replace(",", ""), g(ch)])
+    return rows, "OK"
+
+
+def backfill_gaps(codes, problems, notes):
+    """Trading days (TAIEX calendar) inside the daily-file period that have no stock prices at all: the TWSE
+    OpenAPI only serves the latest day, so a day is lost when it publishes late (2026-12-07). Refill them from
+    the dated MI_INDEX / T86 reports."""
+    import glob
+    have = set()
+    for p in glob.glob(C.read_path("tw-models/data/daily/prices_*.csv")):
+        with open(p, encoding="utf-8") as f:
+            have.update(r["date"] for r in csv.DictReader(f))
+    if not have:
+        return
+    first = min(have)
+    import twdata as T
+    T._daily.cache_clear()
+    today = C.tw_today().isoformat()
+    since = max(first, (C.tw_today() - datetime.timedelta(days=GAP_LOOKBACK_DAYS)).isoformat())
+    missing = [d for d in T.calendar(since, today) if d not in have][-GAP_MAX_PER_RUN:]
+    for d in missing:
+        try:
+            rows, stat = mi_index_rows(d, codes)
+            if not rows:
+                problems.append("%s 個股行情缺漏，證交所指定日期報表也抓不到（%s）" % (d, stat))
+                continue
+            upsert("tw-models/data/daily/prices_%s.csv" % d[:7],
+                   ["date", "code", "open", "high", "low", "close", "volume", "value", "spread"], ["date", "code"], rows)
+            notes.append("補回 %s 個股行情 %d 檔（證交所 OpenAPI 當天沒更新）" % (d, len(rows)))
+            time.sleep(3)
+            irows, stat = t86_rows(d, codes)
+            if irows:
+                upsert("tw-models/data/daily/inst_%s.csv" % d[:7], ["date", "code", "foreign", "trust", "dealer"], ["date", "code"], irows)
+                notes.append("補回 %s 三大法人 %d 檔" % (d, len(irows)))
+            time.sleep(3)
+        except Exception as e:
+            problems.append("%s 個股行情缺漏，補抓失敗：%s" % (d, e))
+
+
 def main():
     problems = []
     codes = {r["code"] for r in C.read_csv("tw-models/data/universe.csv")}
     if not codes:
         print("tw-models/data/universe.csv 不存在（歷史回補尚未開始），今天先略過")
+        return
+    if "--gaps-only" in sys.argv:
+        notes = []
+        backfill_gaps(codes, problems, notes)
+        print("gaps-only notes=%s problems=%s" % (notes, problems))
         return
     day = C.http_json(URL_DAY)
     date = roc(day[0]["Date"])
@@ -145,12 +230,16 @@ def main():
     except Exception as e:
         problems.append("市場層級資料（FinMind）抓取失敗：%s" % e)
 
-    C.write_json("tw-models/data/meta/daily_report.json", {"date": date, "price_rows": n_px}, problems, [
+    notes = []
+    backfill_gaps(codes, problems, notes)
+
+    C.write_json("tw-models/data/meta/daily_report.json", {"date": date, "price_rows": n_px, "backfilled": notes}, problems, [
         {"name": "證交所 OpenAPI STOCK_DAY_ALL", "url": URL_DAY}, {"name": "證交所 OpenAPI BWIBBU_ALL", "url": URL_BW},
         {"name": "證交所 T86 三大法人", "url": URL_T86.replace("{ymd}", "YYYYMMDD")},
+        {"name": "證交所 MI_INDEX 每日收盤行情（指定日期，補缺漏用）", "url": URL_MI.replace("{ymd}", "YYYYMMDD")},
         {"name": "證交所 OpenAPI t187ap05_L 月營收", "url": URL_REV},
         {"name": "FinMind（加權指數、法人買賣金額、融資餘額）", "url": H.API}])
-    print("date=%s prices=%d problems=%s" % (date, n_px, problems))
+    print("date=%s prices=%d backfilled=%s problems=%s" % (date, n_px, notes, problems))
 
 
 if __name__ == "__main__":

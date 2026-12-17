@@ -180,6 +180,8 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 門檻再平衡研究（優化第 3 項）：比較七三組合「每季固定」與「0050 比例偏離 ±5／±10 個百分點才拉回」及兩者合併，看報酬、回撤、週轉、交易筆數、成本；tw-models/research/（rebalance.py、config_rebalance.json）、research-rebalance 排程（只在手動或改 RUN_REBAL 檔時跑）、docs/RESEARCH_rebalance.md；正式規則、名單、模擬資金不變
 - 新資金分批投入研究（優化第 4 項）：回測引擎 tw-models/backtest.py 新增可選的「每月投入新資金」參數（不帶參數時結果完全不變）；比較一律一次投入、一律分 3／6 個月、看燈號（綠一次、黃 3 個月、紅 6 個月），情境為每月定期投入與一筆新資金；tw-models/research/（newmoney.py、config_newmoney.json）、research-newmoney 排程（只在手動或改 RUN_NEWMONEY 檔時跑）、docs/RESEARCH_newmoney.md；正式規則、名單、模擬資金不變
 - 模擬資金買賣紀錄：新增 tw-models/paper/trades.csv（每一筆模擬成交，只追加不覆蓋；欄位 date,portfolio,side,code,name,shares,price,amount,fee,tax,reason,slippage）與 paper/latest.json 的 recent_trades（最近 30 筆）；回測引擎只多記錄成交、不改計算（淨值差異 0）；上線前檢查用 paper-trades-check 排程（只在手動或改 tw-models/RUN_PAPER_CHECK 時跑，報告 tw-models/reports/paper_trades_check.md）；規則、成本、換股日、既有欄位不變
+- 修正台股個股行情缺漏（12/17）：證交所 OpenAPI 只提供最新一天，12/07 當晚晚更新，導致所有個股少了 2026-12-07，隔天的漲跌被誤判成除息、還原股價少算那天的下跌（模擬資金淨值約高估 3～5%）。update_daily.py 每天檢查近 60 天有沒有整天缺漏的交易日，有就用證交所指定日期報表（MI_INDEX、T86）補回；twdata.py 遇到整天缺漏的日子不再把跨日漲跌當成除權息。補回後模擬資金重算，淨值會下修到正確數字
+- 台股模型 v1.3 研究：設計 1 品質＋動能衛星、設計 2 趨勢保護、設計 3 波動度控制（附錄：槓桿版），樣本內選參數、樣本外各跑一次；tw-models/research/（v13.py、config_v13.json）、research-v13（不是定時排程，只在手動或改 RUN13 檔時跑；營業利益研究時另抓，存在研究專用快取，抓取速度限制在 FinMind 額度一半）、docs/RESEARCH_v1.3.md；正式規則、latest/、模擬資金不變
 - v1.2 研究補充：2022 空頭與 2020 疫情急跌壓力測試（最大跌幅、期間報酬、回到前高天數）、成本設定說明，寫在 docs/RESEARCH_v1.2.md
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md

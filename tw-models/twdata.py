@@ -9,7 +9,7 @@ backward-adjusted price_t = raw_t * prod(f_j for j > t). This makes returns incl
 History files (per code, gzip) come from fetch_history.py; days appended later by
 update_daily.py live in data/daily/<dataset>_<YYYY-MM>.csv and are merged here.
 """
-import csv, glob, gzip, io, json, os
+import bisect, csv, glob, gzip, io, json, os
 from functools import lru_cache
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -88,10 +88,11 @@ class Series:
     def __init__(self, code, rows, events=None):
         """events: {ex_date: factor} from official ex-rights/dividend results (reference/before)."""
         events = events or {}
+        gaps = market_gaps()
         self.code = code
         self.dates, self.open, self.high, self.low, self.close = [], [], [], [], []
         self.volume, self.value, self.factor = [], [], []
-        prev = None
+        prev = prev_date = None
         for r in rows:
             c = _num(r["close"])
             if not c:
@@ -102,7 +103,8 @@ class Series:
             if r["date"] in events:
                 # official ex-rights / ex-dividend: FinMind reports spread 0 on these days
                 f = events[r["date"]]
-            elif prev and sp:
+            elif prev and sp and not (gaps and bisect.bisect_right(gaps, prev_date) < bisect.bisect_left(gaps, r["date"])):
+                # (skipped when a whole-market missing day lies between: the spread is vs that missing day's close)
                 # non-zero spread vs reference price: catches splits and capital reductions
                 ref = c - sp
                 if ref > 0:
@@ -112,7 +114,7 @@ class Series:
             self.dates.append(r["date"]); self.open.append(o); self.high.append(h); self.low.append(l)
             self.close.append(c); self.volume.append(_num(r["volume"]) or 0); self.value.append(_num(r["value"]) or 0)
             self.factor.append(f)
-            prev = c
+            prev, prev_date = c, r["date"]
         n = len(self.dates)
         cum = [1.0] * n
         for i in range(n - 2, -1, -1):
@@ -193,6 +195,17 @@ def market(name):
         for r in _read(q):
             rows[r["date"]] = r
     return dict(sorted(rows.items()))
+
+
+@lru_cache(maxsize=None)
+def market_gaps():
+    """Trading days (TAIEX calendar) inside the daily-file period with no stock prices at all (e.g. 2026-12-07,
+    when the TWSE OpenAPI published late). update_daily.py refills them; until then prices() must not read the
+    next day's spread (measured against the missing day's close) as a dividend or split."""
+    have = {r["date"] for rows in _daily("prices").values() for r in rows}
+    if not have:
+        return ()
+    return tuple(d for d in calendar(min(have)) if d not in have)
 
 
 def calendar(start=None, end=None):

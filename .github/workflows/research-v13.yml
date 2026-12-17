@@ -1,0 +1,60 @@
+name: research-v13
+# Taiwan model v1.3 RESEARCH (quality+momentum satellite, trend protection, volatility targeting). Research only:
+# does not touch tw-models/config.json, tw-models/latest/, tw-models/paper/ or any daily schedule. Not scheduled:
+# runs only on a push that changes tw-models/research/RUN13 (on a claude/* branch) or manually.
+# Operating income (not in the quarterly cache) is fetched from FinMind into its own research cache, reused next time.
+# Results (docs/RESEARCH_v1.3.md, docs/img/RESEARCH_v13.png, tw-models/research/results_v13.json) are committed to the
+# branch it ran on; a manual run on main pushes them to branch research/v13-results instead (review via a PR).
+on:
+  push:
+    branches: ['claude/**']
+    paths: [tw-models/research/RUN13]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: plotting package
+        continue-on-error: true
+        run: python3 -m pip install --quiet --user --break-system-packages matplotlib || python3 -m pip install --quiet --user matplotlib
+      - name: restore raw data (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/data
+          key: tw-models-data-${{ github.run_id }}
+          restore-keys: tw-models-data-
+      - name: restore research operating-income cache
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/research/data_v13
+          key: tw-models-research-v13-${{ github.run_id }}
+          restore-keys: tw-models-research-v13-
+      - name: fonts for Chinese labels
+        continue-on-error: true
+        run: (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk) >/dev/null 2>&1 || true
+      - run: python3 tw-models/research/v13.py
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+          OPINC_BUDGET_MIN: "200"
+      - name: save research operating-income cache
+        if: ${{ always() }}
+        uses: actions/cache/save@v4
+        with:
+          path: tw-models/research/data_v13
+          key: tw-models-research-v13-${{ github.run_id }}
+      - name: save results
+        run: |
+          git config user.name "research-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/RESEARCH_v1.3.md docs/img/RESEARCH_v13.png tw-models/research/results_v13.json
+          git commit -m "research v1.3 results" || exit 0
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            git push origin HEAD:refs/heads/research/v13-results --force
+          else
+            for i in 1 2 3; do git pull --rebase origin "${{ github.ref_name }}" && git push origin HEAD:"${{ github.ref_name }}" && exit 0; sleep 10; done
+            exit 1
+          fi

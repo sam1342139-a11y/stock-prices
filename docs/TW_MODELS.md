@@ -302,5 +302,6 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 - `tw-models/paper/latest.json`（每個交易日：模擬資金三組的淨值與持股）
 - `tw-models/latest/core_satellite.json`（每個交易日：0050 70%＋長期 30% 目標配置、下次再平衡日、回測摘要）
 - 新鮮度（2026-12-16 起，`tw-models/freshness.py`）：swing、long、core_satellite、regime_tw、paper/latest.json 都有 `stale_days`（資料日落後最新台股交易日幾個交易日）與 `latest_trading_day`；超過 3 個交易日才在 `problems` 寫「資料過舊」。after_market.json 不加（晨間讀取格式不變）
+- 行情缺漏補抓（2026-12-17 起，`tw-models/update_daily.py`）：證交所 OpenAPI 只給最新一天，晚更新時會整天漏掉（2026-12-07 發生過）。每天檢查近 60 天內加權指數有開盤、個股卻一筆都沒有的日子，用證交所指定日期的每日收盤行情（MI_INDEX）與三大法人（T86）補回，結果寫在 `data/meta/daily_report.json` 的 backfilled；補不到的寫進 problems。還沒補回前，`twdata.py` 不會把缺漏隔天的漲跌當成除權息（避免像 12/08 那樣把下跌算成配息）
 - `tw-models/latest/market_overview.json`（2026-12-16 起，每個交易日，`tw-models/market_overview.py`）：FCN「台股」分頁的大盤總覽。`index`：加權指數對季線（60 日）、年線（240 日）乖離；`chips`：外資、投信當日／近 5 日／近 20 日買賣超（億元）、融資餘額與近 20 日變化；`breadth`：上市個股站上 20 日線比例（附近 20 日走勢）與站上 60 日線比例；`data_health`：各輸出檔 stale_days 的總燈號（全部 0～1 天綠、2～3 天黃、超過 3 天紅）與落後的檔案
 - 頁尾註明：「模型依公開資料與固定規則產生，回測不代表未來，非投資建議。」

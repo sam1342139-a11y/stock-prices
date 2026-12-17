@@ -29,7 +29,7 @@
 | **台股模型資料＋水位燈號** | 平日 18:30（21:30、23:30 備援） | `tw-models/update_daily.py`、`fetch_us_market.py`、`regime_tw.py` | `tw-models/data/daily/`、`tw-models/latest/regime_tw.json` |
 | **盤後籌碼整理** | 平日 18:30 排程內 | `tw-models/after_market.py` | `tw-models/latest/after_market.json` |
 | **33 檔觀察名單評分** | 平日 18:30 排程內 | `tw-models/models.py --screen` | `tw-models/latest/old_screen.json` |
-| **模擬資金追蹤** | 平日 18:30 排程內 | `tw-models/paper.py` | `tw-models/paper/latest.json`、`nav.csv`、`docs/PAPER.md` |
+| **模擬資金追蹤** | 平日 18:30 排程內 | `tw-models/paper.py` | `tw-models/paper/latest.json`（含最近 30 筆 recent_trades）、`nav.csv`、`trades.csv`（每筆模擬成交，只追加）、`docs/PAPER.md` |
 | **大盤總覽** | 每個平日 18:30 排程內 | `tw-models/market_overview.py` | `tw-models/latest/market_overview.json`（大盤位置、籌碼、市場寬度、資料健康燈號） |
 | **波段／長期名單** | 每個平日 18:30 排程內都重算（波段名單每週換一次，以最近一週的最後一個交易日計算） | `tw-models/models.py --latest` | `tw-models/latest/swing.json`、`long.json`、`core_satellite.json` |
 
@@ -179,6 +179,7 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 台股儀表板大盤總覽（優化第 2 項）：新增 tw-models/latest/market_overview.json（加權指數對季線／年線、外資投信買賣超、融資、站上 20／60 日線比例、資料健康燈號），update-tw-models 排程多一步（失敗不影響其他輸出）；現有檔案欄位不變
 - 門檻再平衡研究（優化第 3 項）：比較七三組合「每季固定」與「0050 比例偏離 ±5／±10 個百分點才拉回」及兩者合併，看報酬、回撤、週轉、交易筆數、成本；tw-models/research/（rebalance.py、config_rebalance.json）、research-rebalance 排程（只在手動或改 RUN_REBAL 檔時跑）、docs/RESEARCH_rebalance.md；正式規則、名單、模擬資金不變
 - 新資金分批投入研究（優化第 4 項）：回測引擎 tw-models/backtest.py 新增可選的「每月投入新資金」參數（不帶參數時結果完全不變）；比較一律一次投入、一律分 3／6 個月、看燈號（綠一次、黃 3 個月、紅 6 個月），情境為每月定期投入與一筆新資金；tw-models/research/（newmoney.py、config_newmoney.json）、research-newmoney 排程（只在手動或改 RUN_NEWMONEY 檔時跑）、docs/RESEARCH_newmoney.md；正式規則、名單、模擬資金不變
+- 模擬資金買賣紀錄：新增 tw-models/paper/trades.csv（每一筆模擬成交，只追加不覆蓋；欄位 date,portfolio,side,code,name,shares,price,amount,fee,tax,reason,slippage）與 paper/latest.json 的 recent_trades（最近 30 筆）；回測引擎只多記錄成交、不改計算（淨值差異 0）；上線前檢查用 paper-trades-check 排程（只在手動或改 tw-models/RUN_PAPER_CHECK 時跑，報告 tw-models/reports/paper_trades_check.md）；規則、成本、換股日、既有欄位不變
 - v1.2 研究補充：2022 空頭與 2020 疫情急跌壓力測試（最大跌幅、期間報酬、回到前高天數）、成本設定說明，寫在 docs/RESEARCH_v1.2.md
 - 財報資料檔第一階段（台股）：financials/（tw_fetch.py、watchlist.json）、update-financials 排程（每天 18:50，可手動輸入代號臨時查詢）、docs/FINANCIALS.md
 - 拆股換算表：新增 fcn/split_adjust.json、fcn/build_split_adjust.py，update-prices 排程多一步；不改動既有檔案格式；docs/FCN_FEEDS.md

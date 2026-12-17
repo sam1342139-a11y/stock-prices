@@ -10,7 +10,9 @@ tax, slippage, dividends via adjusted prices). On the start date the portfolios 
 
 The whole history is re-run from the start date every day (deterministic, no hidden state), then written to:
   tw-models/paper/nav.csv          date, nav per portfolio
-  tw-models/paper/latest.json      today's NAV, return, drawdown, holdings, pending orders, next rebalance
+  tw-models/paper/latest.json      today's NAV, return, drawdown, holdings, pending orders, next rebalance,
+                                   recent_trades (latest 30 rows of trades.csv)
+  tw-models/paper/trades.csv       every simulated fill, append-only (see paper_trades.py)
   docs/PAPER.md                    phone-friendly report with monthly returns
 
 Usage: python3 tw-models/paper.py [--dry-run]
@@ -23,6 +25,7 @@ import common as C
 import twdata as T
 import backtest as B
 import models as M
+import paper_trades as PT
 
 NAMES = {"core_satellite": "七三組合（0050 70%＋長期 30%）", "long": "長期名單 100%", "etf_0050": "0050 100%"}
 
@@ -88,8 +91,10 @@ def main():
         return
     end = cal[-1]
     results = {}
+    new_rows = []
     for kind in NAMES:
         res, br = run_one(cfg, kind, start, end)
+        new_rows += PT.rows_from_fills(res["fills"], kind, cal)
         m = B.metrics(res) if len(res["curve"]) >= 2 else {}
         nav = res["curve"][-1][1]
         navs = [v for _, v in res["curve"]]
@@ -115,11 +120,15 @@ def main():
             if last:
                 monthly.setdefault(d[:7], {})[k] = round((v / prev - 1) * 100, 2)
                 prev = v
+    trade_rows, added = PT.append(C.out_path("tw-models/paper/trades.csv"), new_rows)
+    print("trades.csv: %d new rows, %d total" % (added, len(trade_rows)))
     out = {"start": start, "date": end, "version": cfg.get("version"), "initial_capital": 1_000_000,
            "rule": "每組 100 萬元；訊號用收盤後資料、隔天開盤成交；成本與回測相同；七三組合與長期每季（1、4、7、10 月 15 日後第一個交易日）換股",
            "next_rebalance": M.next_rebalance_date(cfg, end),
            "portfolios": {k: {x: v for x, v in r.items() if x != "curve"} for k, r in results.items()},
            "monthly_return_pct": monthly,
+           "recent_trades": PT.recent(trade_rows, 30),
+           "recent_trades_note": "最近 30 筆模擬成交（新到舊），完整紀錄見 tw-models/paper/trades.csv；價格為實際開盤價加減滑價 0.1%；股利再投入列為模型用還原價自動再投入的股數，不收手續費、無現金進出",
            "note": "模擬資金，非真實帳戶；模型依公開資料與固定規則產生，回測與模擬不代表未來，非投資建議。"}
     C.write_json("tw-models/paper/latest.json", out, problems, M.SOURCES)
     write_md(out, {k: results[k]["curve"] for k in NAMES})

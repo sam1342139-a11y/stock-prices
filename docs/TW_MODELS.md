@@ -266,7 +266,15 @@ FinMind 的說明寫明資料用於「教育、非商業用途」，並要求遵
 | 0050 100% | 買進持有（比較基準） |
 - 每組 100 萬元；成本、成交規則與回測相同。
 - 每天從開始日整段重算（結果可重現，沒有隱藏狀態）。
-- 輸出：`tw-models/paper/latest.json`（淨值、報酬、回撤、持股、下次換股日）、`tw-models/paper/nav.csv`（每日淨值）、`docs/PAPER.md`（手機好讀，含每月報酬）。
+- 輸出：`tw-models/paper/latest.json`（淨值、報酬、回撤、持股、下次換股日、最近 30 筆成交 `recent_trades`）、`tw-models/paper/nav.csv`（每日淨值）、`tw-models/paper/trades.csv`（每筆模擬成交）、`docs/PAPER.md`（手機好讀，含每月報酬）。
+- 買賣紀錄 `trades.csv`（2026-12-17 起，`tw-models/paper_trades.py`）：欄位 `date,portfolio,side,code,name,shares,price,amount,fee,tax,reason,slippage`。
+  - `date` 成交日（訊號隔天開盤）；`portfolio` 為 core_satellite／long／etf_0050；`side` 為 buy／sell。
+  - `price` 是實際開盤價加（買）或減（賣）滑價 0.1% 後的成交價，`amount`＝股數×價格；股數是模擬的零股數，不是整張。
+  - `fee` 手續費、`tax` 證交稅；`slippage` 滑價成本（最後一欄，新增，方便對帳：fee＋tax＋slippage 加總＝latest.json 的 `costs_ntd`）。
+  - `reason`：首次建倉、每季換股：移出、每季換股：新進、七三再平衡、每季再平衡（等權）、下市結算、股利再投入。
+  - 股利再投入：模型用還原股價，配息自動再投入，不是真的下單；除權息日對持有的股票加一列，股數＝自動多出的股數，價格＝除權息參考價，不收手續費、沒有現金進出。
+  - 只追加：每次排程只加「該組合最後一筆紀錄之後」的成交，舊紀錄不改寫（還原股價在除息後會變動，舊數字不跟著變）。
+  - `trades`（原本的計數）不變，它只算賣出後結清的交易筆數。
 
 ## 盤後籌碼整理（`tw-models/latest/after_market.json`，每個交易日 18:30）
 `tw-models/after_market.py` 只整理證交所公開的收盤後數字，不做預測：

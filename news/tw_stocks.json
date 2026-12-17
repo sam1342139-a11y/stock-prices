@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16 09:52:10",
+ "generated_at_utc": "2026-12-17 01:47:23",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,18 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84%",
+    "url": "https://news.cnyes.com/news/id/6695185",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 22:04"
+   },
+   {
+    "title": "台股大V轉外資竟買超不到1億元  外資連2賣台積電、倒貨3檔金融股",
+    "url": "https://news.cnyes.com/news/id/6695146",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 19:39"
+   },
    {
     "title": "台股開低走高震盪2099點　台積電領軍收漲764點",
     "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
@@ -157,18 +169,6 @@
     "url": "https://news.cnyes.com/news/id/6690983",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-11 19:56"
-   },
-   {
-    "title": "聯準會1月升息機率衝上8成 態度更偏鷹 台積電又陷2000元保衛戰",
-    "url": "https://news.cnyes.com/news/id/6690336",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-11 11:27"
-   },
-   {
-    "title": "台積電ADR跌約5%較台股溢價收斂至約1.5%",
-    "url": "https://news.cnyes.com/news/id/6689914",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-11 08:00"
    }
   ],
   "2454": [
@@ -207,21 +207,15 @@
     "url": "https://news.cnyes.com/news/id/6688367",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-10 17:30"
-   },
-   {
-    "title": "快訊／台股早盤大漲逾700點聯發科漲4.4%",
-    "url": "https://news.cnyes.com/news/id/6687773",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 09:30"
-   },
-   {
-    "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
-    "url": "https://news.cnyes.com/news/id/6687260",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 22:00"
    }
   ],
   "2317": [
+   {
+    "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
+    "url": "https://news.cnyes.com/news/id/6695179",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 21:13"
+   },
    {
     "title": "鴻海首獲穆迪A2信用評等 展望「穩定」",
     "url": "https://news.cnyes.com/news/id/6694154",
@@ -257,6 +251,12 @@
   ],
   "2303": [
    {
+    "title": "聯電通過1389億元預算供建置產能",
+    "url": "https://www.cna.com.tw/news/afe/202612160349.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 20:52"
+   },
+   {
     "title": "聯電攜手Silicon Box搶攻AI商機 面板級封裝整合達里程碑",
     "url": "https://news.cnyes.com/news/id/6695117",
     "source": "鉅亨網 台股",
@@ -275,18 +275,6 @@
     "url": "https://news.cnyes.com/news/id/6692394",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-14 08:47"
-   },
-   {
-    "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
-    "url": "https://news.cnyes.com/news/id/6677981",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 05:10"
-   },
-   {
-    "title": "台達電11月營收719.59億元 寫同期新高、單月次高",
-    "url": "https://news.cnyes.com/news/id/6686588",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 20:19"
    }
   ],
   "2412": [
@@ -332,6 +320,54 @@
    }
   ],
   "2891": [
+   {
+    "title": "〈中信金併安泰銀〉隆力兩階段處分估拿回112億元 徐世偉曝三大股東點頭關鍵原因",
+    "url": "https://news.cnyes.com/news/id/6695421",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-17 00:11"
+   },
+   {
+    "title": "〈中信金併安泰銀〉高麗雪：合併案不影響股利 兩銀行總資產8.1兆元將躍國銀第一",
+    "url": "https://news.cnyes.com/news/id/6695230",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 23:53"
+   },
+   {
+    "title": "中信金併安泰銀　高麗雪：併購買到時間、快速擴張分行",
+    "url": "https://www.cna.com.tw/news/afe/202612160369.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 22:38"
+   },
+   {
+    "title": "中信金併安泰銀　銀行合併基礎資產規模躍國銀第一",
+    "url": "https://www.cna.com.tw/news/afe/202612160361.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 22:05"
+   },
+   {
+    "title": "中信金併安泰銀　金管會：非傳統架構收件後依法審查",
+    "url": "https://www.cna.com.tw/news/afe/202612160355.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-16 21:15"
+   },
+   {
+    "title": "中信金併安泰銀先短借付現金、明年Q3辦現增償還 3/12股臨會審議",
+    "url": "https://news.cnyes.com/news/id/6695159",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 20:25"
+   },
+   {
+    "title": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成",
+    "url": "https://news.cnyes.com/news/id/6695148",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 20:10"
+   },
+   {
+    "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金",
+    "url": "https://news.cnyes.com/news/id/6695122",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 17:59"
+   },
    {
     "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
     "url": "https://news.cnyes.com/news/id/6689314",
@@ -446,24 +482,6 @@
     "url": "https://news.cnyes.com/news/id/6687966",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-10 12:30"
-   },
-   {
-    "title": "南亞力拼AI高峰挹注營收 2027受Q1春節影響 台塑、台化審慎看石化市場",
-    "url": "https://news.cnyes.com/news/id/6687371",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-10 00:00"
-   },
-   {
-    "title": "南亞科屏東3D封測廠基樁發包拚2028年下半年裝機",
-    "url": "https://news.cnyes.com/news/id/6686612",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 20:30"
-   },
-   {
-    "title": "南亞力拼AI高峰挹注營收 2027年Q1因逢春節 台塑、台化審慎看石化市場",
-    "url": "https://news.cnyes.com/news/id/6686593",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 20:22"
    }
   ],
   "2002": [
@@ -506,6 +524,12 @@
   ],
   "2327": [
    {
+    "title": "鉅亨速報 - Factset 最新調查：國巨(2327-TW)目標價調降至826元，幅度約5.06%",
+    "url": "https://news.cnyes.com/news/id/6696137",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-17 08:10"
+   },
+   {
     "title": "《價值型投資 最新產業研究報告》國巨 (2327-TW)、華新科 (2492-TW) AI高規電容仍緊，缺貨延伸到部分通用品",
     "url": "https://news.cnyes.com/news/id/6694174",
     "source": "鉅亨網 台股",
@@ -524,12 +548,6 @@
     "url": "https://news.cnyes.com/news/id/6691309",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-13 08:30"
-   },
-   {
-    "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
-    "url": "https://news.cnyes.com/news/id/6687260",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 22:00"
    }
   ],
   "2357": [
@@ -552,8 +570,22 @@
     "published_tw": "2026-12-11 16:10"
    }
   ],
-  "2379": [],
-  "2383": [],
+  "2379": [
+   {
+    "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金",
+    "url": "https://news.cnyes.com/news/id/6695122",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 17:59"
+   }
+  ],
+  "2383": [
+   {
+    "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
+    "url": "https://news.cnyes.com/news/id/6695143",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 19:39"
+   }
+  ],
   "2395": [],
   "2603": [
    {
@@ -567,15 +599,16 @@
     "url": "https://news.cnyes.com/news/id/6688470",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-10 17:53"
-   },
-   {
-    "title": "李長榮集團赴日發表半導體材料變革 向日廠提出三項合作策略",
-    "url": "https://news.cnyes.com/news/id/6686436",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 19:26"
    }
   ],
-  "3008": [],
+  "3008": [
+   {
+    "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
+    "url": "https://news.cnyes.com/news/id/6695143",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-16 19:39"
+   }
+  ],
   "3017": [],
   "3034": [],
   "3231": [
@@ -600,14 +633,7 @@
     "published_tw": "2026-12-10 17:53"
    }
   ],
-  "3711": [
-   {
-    "title": "營收速報  - 日月光投控(3711)11月營收950.30億元年增率高達61.56％",
-    "url": "https://news.cnyes.com/news/id/6686496",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-09 19:21"
-   }
-  ],
+  "3711": [],
   "6669": [
    {
     "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",

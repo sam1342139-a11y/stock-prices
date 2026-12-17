@@ -1,11 +1,10 @@
 {
- "generated_at_utc": "2026-12-16 09:54:24",
+ "generated_at_utc": "2026-12-17 01:56:18",
  "problems": [
   "AMAT：70 天內查不到財報或法說會日期（不估算）",
   "AVGO：70 天內查不到財報或法說會日期（不估算）",
   "CRWD：70 天內查不到財報或法說會日期（不估算）",
   "NVDA：70 天內查不到財報或法說會日期（不估算）",
-  "ENTG：70 天內查不到財報或法說會日期（不估算）",
   "NBIS：70 天內查不到財報或法說會日期（不估算）",
   "2454：70 天內查不到財報或法說會日期（不估算）",
   "2382：70 天內查不到財報或法說會日期（不估算）",
@@ -21,7 +20,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-16",
+ "today_tw": "2026-12-17",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [
@@ -246,6 +245,19 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$7.02",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "ENTG",
+   "name": "Entegris, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-09",
+   "date_us": "2027-02-09",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$1.36",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],
@@ -759,6 +771,19 @@
    "time": "公司未提供時間",
    "confirmed": "預估",
    "eps_forecast": "$7.02",
+   "source": "https://www.nasdaq.com/market-activity/earnings"
+  },
+  {
+   "ticker": "ENTG",
+   "name": "Entegris, Inc.",
+   "market": "美股",
+   "period": "財報季末 Dec/2026",
+   "event": "財報",
+   "date": "2027-02-09",
+   "date_us": "2027-02-09",
+   "time": "公司未提供時間",
+   "confirmed": "預估",
+   "eps_forecast": "$1.36",
    "source": "https://www.nasdaq.com/market-activity/earnings"
   }
  ],

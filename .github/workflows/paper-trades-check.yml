@@ -24,17 +24,23 @@ jobs:
           path: tw-models/data
           key: tw-models-data-${{ github.run_id }}
           restore-keys: tw-models-data-
-      - name: versions on main to compare against
+      - name: refill whole-market missing days (e.g. 2026-12-07) into the restored data (not saved)
+        run: python3 tw-models/update_daily.py --gaps-only
+      - name: versions on main to compare against (main's code on the same data)
         run: |
           git show origin/main:tw-models/backtest.py > /tmp/backtest_main.py
-          git show origin/main:tw-models/paper/latest.json > /tmp/latest_main.json
+          git show origin/main:tw-models/paper/latest.json > /tmp/latest_committed.json
+          git worktree add -q /tmp/mainwt origin/main
+          ln -s "$PWD/tw-models/data" /tmp/mainwt/tw-models/data
+          (cd /tmp/mainwt && python3 tw-models/paper.py && python3 tw-models/freshness.py)
+          cp /tmp/mainwt/tw-models/paper/latest.json /tmp/latest_main.json
       - name: paper trading with the trade log
         run: |
           rm -f tw-models/paper/trades.csv
           python3 tw-models/paper.py
           python3 tw-models/freshness.py
       - name: checks
-        run: python3 tw-models/paper_trades_check.py /tmp/backtest_main.py /tmp/latest_main.json
+        run: python3 tw-models/paper_trades_check.py /tmp/backtest_main.py /tmp/latest_main.json /tmp/latest_committed.json
       - name: save the check report and the back-filled trades.csv
         if: ${{ !cancelled() && github.ref_name != 'main' }}
         run: |

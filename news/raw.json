@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17 01:47:23",
+ "generated_at_utc": "2026-12-17 02:30:49",
  "problems": [],
  "sources": [
   {
@@ -25,117 +25,191 @@
  ],
  "window_tw": [
   "2026-12-16 06:00",
-  "2026-12-17 09:47"
+  "2026-12-17 10:30"
  ],
- "count": 274,
- "count_with_tickers": 66,
+ "count": 281,
+ "count_with_tickers": 73,
  "movers_rule": "26 檔在 2026-12-16 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [
   {
    "ticker": "SOXL",
    "date": "2026-12-16",
    "prev_close": 30.14,
-   "close": 35.98,
-   "change_pct": 19.38
+   "close": 35.96,
+   "change_pct": 19.31
   },
   {
    "ticker": "ENTG",
    "date": "2026-12-16",
    "prev_close": 134.8,
-   "close": 151.07,
-   "change_pct": 12.07
+   "close": 151.25,
+   "change_pct": 12.2
   },
   {
    "ticker": "SNDK",
    "date": "2026-12-16",
    "prev_close": 82.25,
-   "close": 91.95,
-   "change_pct": 11.79
+   "close": 92.01,
+   "change_pct": 11.87
   },
   {
    "ticker": "AMD",
    "date": "2026-12-16",
    "prev_close": 415.79,
-   "close": 453.9,
-   "change_pct": 9.17
+   "close": 454.45,
+   "change_pct": 9.3
   },
   {
    "ticker": "ARM",
    "date": "2026-12-16",
    "prev_close": 156.44,
-   "close": 170.73,
-   "change_pct": 9.13
+   "close": 170.79,
+   "change_pct": 9.17
   },
   {
    "ticker": "NBIS",
    "date": "2026-12-16",
    "prev_close": 85.57,
-   "close": 93.38,
-   "change_pct": 9.13
+   "close": 93.4,
+   "change_pct": 9.15
   },
   {
    "ticker": "ASX",
    "date": "2026-12-16",
    "prev_close": 28.81,
-   "close": 31.1,
-   "change_pct": 7.95
+   "close": 31.12,
+   "change_pct": 8.02
   },
   {
    "ticker": "MU",
    "date": "2026-12-16",
    "prev_close": 743.26,
-   "close": 800.76,
-   "change_pct": 7.74
+   "close": 801.79,
+   "change_pct": 7.87
   },
   {
    "ticker": "BE",
    "date": "2026-12-16",
    "prev_close": 178.16,
-   "close": 191.94,
-   "change_pct": 7.73
+   "close": 192.02,
+   "change_pct": 7.78
   },
   {
    "ticker": "LITE",
    "date": "2026-12-16",
    "prev_close": 585.28,
-   "close": 630.24,
-   "change_pct": 7.68
+   "close": 630.44,
+   "change_pct": 7.72
   },
   {
    "ticker": "SOXX",
    "date": "2026-12-16",
    "prev_close": 128.4,
-   "close": 136.68,
-   "change_pct": 6.45
+   "close": 136.84,
+   "change_pct": 6.57
   },
   {
    "ticker": "KLAC",
    "date": "2026-12-16",
    "prev_close": 132.71,
-   "close": 140.87,
-   "change_pct": 6.15
+   "close": 140.91,
+   "change_pct": 6.18
   },
   {
    "ticker": "AMAT",
    "date": "2026-12-16",
    "prev_close": 290.13,
-   "close": 304.75,
-   "change_pct": 5.04
+   "close": 304.9,
+   "change_pct": 5.09
   },
   {
    "ticker": "TSM",
    "date": "2026-12-16",
    "prev_close": 317.41,
-   "close": 333.39,
-   "change_pct": 5.03
+   "close": 333.4,
+   "change_pct": 5.04
   }
  ],
  "items": [
   {
+   "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
+   "url": "https://news.cnyes.com/news/id/6696014",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-17 10:30",
+   "tickers": [
+    "GOOG",
+    "INTC",
+    "TSM"
+   ]
+  },
+  {
+   "title": "東元「輕稀土高功率電動車用直驅動力系統」、「極力一體智慧整合高扭矩關節模組」雙獲台灣精品銀質獎",
+   "url": "https://news.cnyes.com/news/id/6684688",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:26"
+  },
+  {
+   "title": "國安基金放大至2兆也不夠？台股市值飆257倍 阮清華吐操盤辛酸",
+   "url": "https://news.cnyes.com/news/id/6696367",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:21"
+  },
+  {
+   "title": "2026全球百大SPA 雲品日月潭拿下全台唯一殊榮",
+   "url": "https://news.cnyes.com/news/id/6696340",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:10"
+  },
+  {
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-17 10:09"
+  },
+  {
+   "title": "精誠AGP計畫 將日本列入國際市場發展重點",
+   "url": "https://news.cnyes.com/news/id/6696324",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:03"
+  },
+  {
+   "title": "〈台股開盤〉費半大漲近6%激勵 跳空飆漲逾1400點重返38K及5日線",
+   "url": "https://news.cnyes.com/news/id/6696316",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:01",
+   "tickers": [
+    "SOXX"
+   ]
+  },
+  {
+   "title": "台積電斥資226億美元赴德州建2奈米廠 擴大在美第三座生產基地",
+   "url": "https://news.cnyes.com/news/id/6696318",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 10:01",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "美光財報料展現強勁成長 華爾街卻緊張不安？",
+   "url": "https://news.cnyes.com/news/id/6696078",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-17 10:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
    "title": "旺季賺股息、淡季收債息！00983T台美股債動態切換　開啟高股息3.0時代",
    "url": "https://news.cnyes.com/news/id/6694956",
    "source": "鉅亨網 台股",
-   "published_tw": "2026-12-17 09:40"
+   "published_tw": "2026-12-17 10:00"
+  },
+  {
+   "title": "鴻海攜手EMP設合資公司　打造波蘭首款自主研發電動車",
+   "url": "https://www.cna.com.tw/news/afe/202612170041.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:45"
   },
   {
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -153,6 +227,21 @@
    "title": "2026前10大熱門股出爐 過半數是半導體族群",
    "url": "https://news.cnyes.com/news/id/6696277",
    "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 09:32"
+  },
+  {
+   "title": "路透：Anthropic洽籌170億美元資金　採購輝達晶片",
+   "url": "https://www.cna.com.tw/news/aopl/202612170038.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:32",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "巨大輸美暫扣令撤除　股價早盤漲停",
+   "url": "https://www.cna.com.tw/news/afe/202612170037.aspx",
+   "source": "中央社 財經",
    "published_tw": "2026-12-17 09:32"
   },
   {
@@ -214,6 +303,12 @@
    "published_tw": "2026-12-17 09:15"
   },
   {
+   "title": "中國電動車橫掃東南亞  唯獨越南踢鐵板遭本土主場壓制",
+   "url": "https://www.cna.com.tw/news/afe/202612170033.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:15"
+  },
+  {
    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
@@ -232,10 +327,31 @@
    "published_tw": "2026-12-17 09:13"
   },
   {
+   "title": "台股開高漲逾千點挑戰38000點　台積電漲近3%",
+   "url": "https://www.cna.com.tw/news/afe/202612170032.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:12",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
    "title": "川普出手救AI？奪版權局任命權 訓練用版權作品恐全面放行",
    "url": "https://news.cnyes.com/news/id/6696134",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-17 09:10"
+  },
+  {
+   "title": "新台幣開盤升2.8分　為33.07元",
+   "url": "https://www.cna.com.tw/news/afe/202612170031.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:05"
+  },
+  {
+   "title": "台股開盤漲621.33點",
+   "url": "https://www.cna.com.tw/news/afe/202612170030.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 09:04"
   },
   {
    "title": "盤中速報 - 櫃買市場加權指數上漲8.72點至299.64點，漲幅3%",
@@ -262,7 +378,7 @@
    "published_tw": "2026-12-17 08:52"
   },
   {
-   "title": "輝達反彈3.4%！《大賣空》貝瑞出清買入看漲選擇權　但仍打算在「這價位」附近做空",
+   "title": "輝達反彈3.4%！《大賣空》貝瑞出清賣權改買進看漲選擇權　但仍打算在「這價位」附近做空",
    "url": "https://news.cnyes.com/news/id/6696183",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-17 08:51",
@@ -286,6 +402,17 @@
    "published_tw": "2026-12-17 08:20",
    "tickers": [
     "NVDA"
+   ]
+  },
+  {
+   "title": "台積電前進德州設2奈米廠　超微、蘋果等客戶齊喊讚",
+   "url": "https://www.cna.com.tw/news/afe/202612170022.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 08:14",
+   "tickers": [
+    "AAPL",
+    "AMD",
+    "TSM"
    ]
   },
   {
@@ -313,9 +440,18 @@
    "published_tw": "2026-12-17 08:10"
   },
   {
+   "title": "台積電德州設2奈米廠　魏哲家：回應強勁結構需求",
+   "url": "https://www.cna.com.tw/news/afe/202612170020.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-17 08:10",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "CNBC Markets",
+   "source": "CNBC Top News",
    "published_tw": "2026-12-17 08:01"
   },
   {
@@ -610,6 +746,12 @@
    "published_tw": "2026-12-17 05:13"
   },
   {
+   "title": "〈台股盤前要聞〉中信金斥資310億元取得安泰銀全數股權、電價續凍漲",
+   "url": "https://news.cnyes.com/news/id/6684687",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-17 05:10"
+  },
+  {
    "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
    "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
    "source": "CNBC Top News",
@@ -704,15 +846,6 @@
    "published_tw": "2026-12-17 03:10"
   },
   {
-   "title": "蘋果Vision Pro上市不到3年怎麼了？全美269家門市僅3家可預約取貨！",
-   "url": "https://news.cnyes.com/news/id/6695980",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-17 03:00",
-   "tickers": [
-    "AAPL"
-   ]
-  },
-  {
    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
    "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
    "source": "CNBC Top News",
@@ -773,12 +906,6 @@
    ]
   },
   {
-   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-17 01:18"
-  },
-  {
    "title": "輝達才砸約100億美元入股！Anthropic傳洽借170億美元回頭買晶片",
    "url": "https://news.cnyes.com/news/id/6695536",
    "source": "鉅亨網 美股",
@@ -786,12 +913,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-17 00:59"
   },
   {
    "title": "特斯拉申請加州無人路測！Robotaxi瞄準Waymo主場",
@@ -938,24 +1059,6 @@
    ]
   },
   {
-   "title": "國安基金：提高基金規模確有必要　建議增至1兆元",
-   "url": "https://www.cna.com.tw/news/afe/202612160368.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 22:33"
-  },
-  {
-   "title": "美國11月零售銷售基本持平　符合市場預期",
-   "url": "https://www.cna.com.tw/news/aopl/202612160366.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 22:26"
-  },
-  {
-   "title": "中信金併安泰銀　銀行合併基礎資產規模躍國銀第一",
-   "url": "https://www.cna.com.tw/news/afe/202612160361.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 22:05"
-  },
-  {
    "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84%",
    "url": "https://news.cnyes.com/news/id/6695185",
    "source": "鉅亨網 台股",
@@ -963,24 +1066,6 @@
    "tickers": [
     "TSM"
    ]
-  },
-  {
-   "title": "今彩539第115303期　頭獎1注中獎",
-   "url": "https://www.cna.com.tw/news/ahel/202612160360.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 22:04"
-  },
-  {
-   "title": "跨入AI賽道　台鋼謝裕民：全力前進拚彎道超車",
-   "url": "https://www.cna.com.tw/news/afe/202612160359.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 21:51"
-  },
-  {
-   "title": "台鋼跨AI光通訊市場看好主權AI　新產線2028年放量",
-   "url": "https://www.cna.com.tw/news/afe/202612160358.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 21:51"
   },
   {
    "title": "OpenAI、Anthropic、DeepSeek同遭告！美4州聲請暫停美企訓練尖端AI",
@@ -1007,12 +1092,6 @@
    "published_tw": "2026-12-16 21:16"
   },
   {
-   "title": "中信金併安泰銀　金管會：非傳統架構收件後依法審查",
-   "url": "https://www.cna.com.tw/news/afe/202612160355.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 21:15"
-  },
-  {
    "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
    "url": "https://news.cnyes.com/news/id/6695179",
    "source": "鉅亨網 台股",
@@ -1037,12 +1116,6 @@
    "published_tw": "2026-12-16 20:58"
   },
   {
-   "title": "安泰銀行工會提4訴求　員工安置未協商完成不得送件",
-   "url": "https://www.cna.com.tw/news/afe/202612160351.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 20:55"
-  },
-  {
    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
    "source": "CNBC Top News",
@@ -1050,12 +1123,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "title": "聯電通過1389億元預算供建置產能",
-   "url": "https://www.cna.com.tw/news/afe/202612160349.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-16 20:52"
   },
   {
    "title": "美股已回吐2026年漲幅 分析師仍樂觀看待標普500明年走勢",

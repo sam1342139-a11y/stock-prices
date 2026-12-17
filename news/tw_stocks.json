@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17 01:47:23",
+ "generated_at_utc": "2026-12-17 02:30:49",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,30 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電斥資226億美元赴德州建2奈米廠 擴大在美第三座生產基地",
+    "url": "https://news.cnyes.com/news/id/6696318",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-17 10:01"
+   },
+   {
+    "title": "台股開高漲逾千點挑戰38000點　台積電漲近3%",
+    "url": "https://www.cna.com.tw/news/afe/202612170032.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-17 09:12"
+   },
+   {
+    "title": "台積電前進德州設2奈米廠　超微、蘋果等客戶齊喊讚",
+    "url": "https://www.cna.com.tw/news/afe/202612170022.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-17 08:14"
+   },
+   {
+    "title": "台積電德州設2奈米廠　魏哲家：回應強勁結構需求",
+    "url": "https://www.cna.com.tw/news/afe/202612170020.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-17 08:10"
+   },
    {
     "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84%",
     "url": "https://news.cnyes.com/news/id/6695185",
@@ -145,30 +169,6 @@
     "url": "https://news.cnyes.com/news/id/6692436",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-14 09:28"
-   },
-   {
-    "title": "大漲快1000點 台積電、聯發科、台達電、鴻海、廣達今天能追嗎?",
-    "url": "https://news.cnyes.com/news/id/6692394",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-14 08:47"
-   },
-   {
-    "title": "台積電Q4財測達陣近7成、Fed升息1碼、11月CPI年增2.53%通膨拉警報 本周大事回顧",
-    "url": "https://news.cnyes.com/news/id/6684556",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-12 12:10"
-   },
-   {
-    "title": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
-    "url": "https://news.cnyes.com/news/id/6691090",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-12 08:30"
-   },
-   {
-    "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
-    "url": "https://news.cnyes.com/news/id/6690983",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-11 19:56"
    }
   ],
   "2454": [
@@ -210,6 +210,12 @@
    }
   ],
   "2317": [
+   {
+    "title": "鴻海攜手EMP設合資公司　打造波蘭首款自主研發電動車",
+    "url": "https://www.cna.com.tw/news/afe/202612170041.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-17 09:45"
+   },
    {
     "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
     "url": "https://news.cnyes.com/news/id/6695179",
@@ -320,6 +326,12 @@
    }
   ],
   "2891": [
+   {
+    "title": "〈台股盤前要聞〉中信金斥資310億元取得安泰銀全數股權、電價續凍漲",
+    "url": "https://news.cnyes.com/news/id/6684687",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-17 05:10"
+   },
    {
     "title": "〈中信金併安泰銀〉隆力兩階段處分估拿回112億元 徐世偉曝三大股東點頭關鍵原因",
     "url": "https://news.cnyes.com/news/id/6695421",
@@ -459,6 +471,12 @@
    }
   ],
   "1303": [
+   {
+    "title": "中國電動車橫掃東南亞  唯獨越南踢鐵板遭本土主場壓制",
+    "url": "https://www.cna.com.tw/news/afe/202612170033.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-17 09:15"
+   },
    {
     "title": "鉅亨速報 - Factset 最新調查：南亞科(2408-TW)目標價調降至640元，幅度約3.03%",
     "url": "https://news.cnyes.com/news/id/6691463",

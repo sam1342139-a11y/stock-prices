@@ -84,6 +84,7 @@ def reconcile(kind, cal, res, br, label):
 
 
 def main():
+    global L
     orig = load_orig(sys.argv[1])
     main_latest = json.load(open(sys.argv[2], encoding="utf-8"))
     cfg = T.config()

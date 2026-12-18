@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18 02:00:40",
+ "generated_at_utc": "2026-12-18 07:16:35",
  "problems": [],
  "sources": [
   {
@@ -43,8 +43,8 @@
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 23.77,
-   "date": "2026-12-16",
+   "value": 20.38,
+   "date": "2026-12-17",
    "score": 1,
    "color": "黃",
    "threshold": "<18 綠；18～25 黃；>25 紅",

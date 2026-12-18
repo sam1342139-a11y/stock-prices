@@ -76,6 +76,12 @@ def main():
         print("dividends %s: %d events %s " % (c, len(ev), ev[-4:]), flush=True)
     s5 = S["0050"]
 
+    import bisect
+
+    def p50(d, f):  # 0050 adjusted price on d, or the last one before (0050 was suspended for its 2025 split)
+        k = bisect.bisect_right(s5.dates, d) - 1
+        return getattr(s5, f)[k]
+
     def simulate(thr):
         """thr: if 2330+2454 > thr of total value when a dividend is paid, that payment buys 0050 instead (None = never).
         0050 bought this way is tracked with adjusted prices (its own dividends reinvested in 0050, not counted as cash)."""
@@ -93,16 +99,16 @@ def main():
             if due:
                 pending = [(p, v) for p, v in pending if p > d]
                 big = sum(sh[c] * px(c, d, "open") for c in BUY)
-                tot = sum(sh[c] * px(c, d, "open") for c in CODES) + u50 * s5.open_adj[s5.idx[d]]
+                tot = sum(sh[c] * px(c, d, "open") for c in CODES) + u50 * p50(d, "open_adj")
                 if thr is not None and big / tot > thr:
-                    u50 += due * (1 - COMM) / s5.open_adj[s5.idx[d]]
+                    u50 += due * (1 - COMM) / p50(d, "open_adj")
                 else:
                     for c in BUY:
                         sh[c] += due / 2 * (1 - COMM) / px(c, d, "open")
-            v = sum(sh[c] * (px(c, d, "close") or 0) for c in CODES) + u50 * s5.close_adj[s5.idx[d]] + sum(v for _, v in pending)
+            v = sum(sh[c] * (px(c, d, "close") or 0) for c in CODES) + u50 * p50(d, "close_adj") + sum(v for _, v in pending)
             nav.append((d, v))
         endv = {c: sh[c] * px(c, end, "close") for c in CODES}
-        endv["0050"] = u50 * s5.close_adj[s5.idx[end]]
+        endv["0050"] = u50 * p50(end, "close_adj")
         tot = sum(endv.values())
         return nav, got_by_year, sum(endv[c] for c in BUY) / tot * 100, endv["0050"] / tot * 100
 

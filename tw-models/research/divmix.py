@@ -74,26 +74,38 @@ def main():
     for c in CODES:
         ev = [(x[0], x[3]) for x in divs if x[2] == c]
         print("dividends %s: %d events %s " % (c, len(ev), ev[-4:]), flush=True)
-    got_by_year, pending, cash = {}, [], 0.0
-    nav = []
-    di = 0
-    for d in days:
-        # ex-date: entitlement fixed by shares held the day before
-        while di < len(divs) and divs[di][0] <= d:
-            ex, pay, c, amt = divs[di]
-            cashv = sh[c] * amt
-            pending.append((pay, cashv))
-            got_by_year[ex[:4]] = got_by_year.get(ex[:4], 0) + cashv
-            di += 1
-        due = sum(v for p, v in pending if p <= d)
-        if due:
-            pending = [(p, v) for p, v in pending if p > d]
-            for c in BUY:
-                o = px(c, d, "open")
-                sh[c] += due / 2 * (1 - COMM) / o
-        v = sum(sh[c] * (px(c, d, "close") or 0) for c in CODES) + sum(v for _, v in pending)
-        nav.append((d, v))
     s5 = S["0050"]
+
+    def simulate(thr):
+        """thr: if 2330+2454 > thr of total value when a dividend is paid, that payment buys 0050 instead (None = never).
+        0050 bought this way is tracked with adjusted prices (its own dividends reinvested in 0050, not counted as cash)."""
+        sh = {c: CAP / len(CODES) * (1 - COMM) / px(c, start, "open") for c in CODES}
+        u50 = 0.0  # 0050 units in adjusted-price terms
+        got_by_year, got_by_month, pending, nav, di = {}, {}, [], [], 0
+        for d in days:
+            while di < len(divs) and divs[di][0] <= d:
+                ex, pay, c, amt = divs[di]
+                cashv = sh[c] * amt
+                pending.append((pay, cashv))
+                got_by_year[ex[:4]] = got_by_year.get(ex[:4], 0) + cashv
+                di += 1
+            due = sum(v for p, v in pending if p <= d)
+            if due:
+                pending = [(p, v) for p, v in pending if p > d]
+                big = sum(sh[c] * px(c, d, "open") for c in BUY)
+                tot = sum(sh[c] * px(c, d, "open") for c in CODES) + u50 * s5.open_adj[s5.idx[d]]
+                if thr is not None and big / tot > thr:
+                    u50 += due * (1 - COMM) / s5.open_adj[s5.idx[d]]
+                else:
+                    for c in BUY:
+                        sh[c] += due / 2 * (1 - COMM) / px(c, d, "open")
+            v = sum(sh[c] * (px(c, d, "close") or 0) for c in CODES) + u50 * s5.close_adj[s5.idx[d]] + sum(v for _, v in pending)
+            nav.append((d, v))
+        endv = {c: sh[c] * px(c, end, "close") for c in CODES}
+        endv["0050"] = u50 * s5.close_adj[s5.idx[end]]
+        tot = sum(endv.values())
+        return nav, got_by_year, sum(endv[c] for c in BUY) / tot * 100, endv["0050"] / tot * 100
+
     i0 = s5.idx[start]
     b0 = CAP * (1 - COMM) / s5.open_adj[i0]
     bench = [(d, b0 * s5.close_adj[s5.idx[d]]) for d in days if d in s5.idx]
@@ -108,18 +120,19 @@ def main():
             if k == len(curve) - 1 or curve[k + 1][0][:4] != d[:4]:
                 yearly[d[:4]] = (v / prev - 1) * 100; prev = v
         return fin, ((fin / CAP) ** (1 / yrs) - 1) * 100, mdd * 100, yearly
-    a, b = stats(nav), stats(bench)
+    b = stats(bench)
     yrs = (len(days) - 1) / 252.0
-    L = ["期間：%s ～ %s（約 %.1f 年；00919 上市後才有共同資料）" % (start, end, yrs),
-         "| 組合 | 期末（100 萬起） | 年化 | 最大跌幅 |", "|---|---|---|---|",
-         "| 高股息3檔＋台積電＋聯發科（配息買台積電/聯發科） | %s | %.2f%% | %.2f%% |" % (format(round(a[0]), ","), a[1], a[2]),
-         "| 0050（配息再投入） | %s | %.2f%% | %.2f%% |" % (format(round(b[0]), ","), b[1], b[2]),
-         "", "| 年 | 組合 | 0050 | 領到配息（全部五檔） | 每月平均 |", "|---|---|---|---|---|"]
-    for y in sorted(a[3]):
-        g = got_by_year.get(y, 0)
-        L.append("| %s | %.2f%% | %.2f%% | %s | %s |" % (y, a[3][y], b[3].get(y, 0), format(round(g), ","), format(round(g / 12), ",")))
-    L.append("")
-    L.append("期末持股市值占比：" + "、".join("%s %.0f%%" % (c, sh[c] * px(c, end, "close") / sum(sh[x] * px(x, end, "close") for x in CODES) * 100) for c in CODES))
+    L = ["期間：%s ～ %s（約 %.1f 年；00919 上市後才有共同資料）；每 100 萬起算" % (start, end, yrs),
+         "| 版本 | 期末 | 年化 | 最大跌幅 | 期末台積電+聯發科占比 | 期末0050占比 | 2026 年配息（五檔） | 2026 月均 |", "|---|---|---|---|---|---|---|---|"]
+    for thr in (None, 0.5, 0.6, 0.7):
+        nav, gy, big, p50 = simulate(thr)
+        a = stats(nav)
+        g = gy.get("2026", 0)
+        L.append("| %s | %s | %.2f%% | %.2f%% | %.0f%% | %.0f%% | %s | %s |" % ("不設門檻" if thr is None else "門檻 %.0f%%" % (thr * 100),
+                 format(round(a[0]), ","), a[1], a[2], big, p50, format(round(g), ","), format(round(g / 12), ",")))
+        print("yearly", thr, {y: round(x, 1) for y, x in a[3].items()}, flush=True)
+    L.append("| 全買 0050（配息再投入） | %s | %.2f%% | %.2f%% | | 100%% | | |" % (format(round(b[0]), ","), b[1], b[2]))
+    print("yearly 0050", {y: round(x, 1) for y, x in b[3].items()}, flush=True)
     L.append("problems: " + ("none" if not PROBLEMS else "; ".join(PROBLEMS)))
     print("\n===== RESULT =====\n" + "\n".join(L) + "\n===== END =====", flush=True)
 

@@ -198,3 +198,4 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 盤中模擬下單系統建置計畫：新增 `docs/PLAN_intraday_sim.md`（只有文件，不建主機、不改程式）
 - 波段出場研究第 1 步：新增 `tw-models/research/touch.py`、`config_touch.json`、`research-touch` 排程（只在 claude/* 分支改 RUN_TOUCH 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_touch_exit.md`、`tw-models/research/results_touch.json`；不改正式規則、latest/、paper/，不碰 pending_orders
 - 衛星拆解研究：新增 `tw-models/research/satellite.py`、`config_satellite.json`、`research-satellite` 排程（只在 claude/* 分支改 RUN_SAT 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_satellite.md`、`tw-models/research/results_satellite.json`；不新增指標，只比較「拿掉現有四個分數之一」；不改正式規則、latest/、paper/，不碰 pending_orders
+- 「贏 0050」研究：新增 `tw-models/research/beat0050.py`、`config_beat0050.json`、`research-beat0050` 排程（只在 claude/* 分支改 RUN_BEAT 或手動執行時跑，不是定時排程；沿用 v1.3 營業利益研究快取）；結果 `docs/RESEARCH_beat0050.md`、`tw-models/research/results_beat0050.json`；不改正式規則、latest/、paper/，不碰 pending_orders

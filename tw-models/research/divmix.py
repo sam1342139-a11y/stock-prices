@@ -131,11 +131,11 @@ def main():
     L = ["期間：%s ～ %s（約 %.1f 年；00919 上市後才有共同資料）；每 100 萬起算" % (start, end, yrs),
          "| 版本 | 期末 | 年化 | 最大跌幅 | 期末台積電+聯發科占比 | 期末0050占比 | 2026 年配息（五檔） | 2026 月均 |", "|---|---|---|---|---|---|---|---|"]
     for thr in (None, 0.5, 0.6, 0.7):
-        nav, gy, big, p50 = simulate(thr)
+        nav, gy, big, share50 = simulate(thr)
         a = stats(nav)
         g = gy.get("2026", 0)
         L.append("| %s | %s | %.2f%% | %.2f%% | %.0f%% | %.0f%% | %s | %s |" % ("不設門檻" if thr is None else "門檻 %.0f%%" % (thr * 100),
-                 format(round(a[0]), ","), a[1], a[2], big, p50, format(round(g), ","), format(round(g / 12), ",")))
+                 format(round(a[0]), ","), a[1], a[2], big, share50, format(round(g), ","), format(round(g / 12), ",")))
         print("yearly", thr, {y: round(x, 1) for y, x in a[3].items()}, flush=True)
     L.append("| 全買 0050（配息再投入） | %s | %.2f%% | %.2f%% | | 100%% | | |" % (format(round(b[0]), ","), b[1], b[2]))
     print("yearly 0050", {y: round(x, 1) for y, x in b[3].items()}, flush=True)

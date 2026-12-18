@@ -7,7 +7,7 @@ Rules (fixed before running):
   - 1,000,000 NTD split equally across 00878, 00919, 0056, 2330, 2454 on the first day all five have prices
     (00919 listed in Oct 2022), bought at that day's open (fractional shares, commission 0.1425% x 0.6).
   - every cash dividend received (from all five) is reinvested 50/50 into 2330 and 2454 at the open of the first
-    trading day >= ex-date + 30 calendar days (approximate payment date).
+    trading day >= the actual payment date (FinMind TaiwanStockDividend; ex-date + 30 days if missing).
   - no selling, no rebalancing. Comparison: 0050 bought on the same day, dividends reinvested (adjusted prices).
 Output: final value, CAGR, max drawdown, yearly returns, dividends received per year (and per month on average).
 """
@@ -56,21 +56,24 @@ def main():
     sh = {c: 0.0 for c in CODES}
     for c in CODES:
         sh[c] = CAP / len(CODES) * (1 - COMM) / px(c, start, "open")
-    divs = []  # (pay_on, amount, from_code, ex_date)
+    divs = []  # [ex_date, pay_on, code, cash per share] from FinMind TaiwanStockDividend (covers ETFs)
     for c in CODES:
-        for r in T.dividends(c):
-            k = r["kind"] or ""
-            if r["ex_date"] > start and not ("權" in k and "息" not in k):  # ETFs: cash only (kind may be blank)
-                try:
-                    amt = float(r["amount"] or 0)
-                except ValueError:
-                    continue
-                pay = (datetime.date.fromisoformat(r["ex_date"]) + datetime.timedelta(days=30)).isoformat()
-                divs.append([r["ex_date"], pay, c, amt])
+        try:
+            rows = H.fm("TaiwanStockDividend", data_id=c, start_date="2022-01-01", end_date=end)
+        except Exception as e:
+            PROBLEMS.append("%s 配息資料抓不到（%s）" % (c, e))
+            continue
+        for r in rows:
+            ex = r.get("CashExDividendTradingDate") or ""
+            amt = float(r.get("CashEarningsDistribution") or 0) + float(r.get("CashStatutorySurplus") or 0)
+            if not ex or amt <= 0 or ex <= start or ex > end:
+                continue
+            pay = r.get("CashDividendPaymentDate") or (datetime.date.fromisoformat(ex) + datetime.timedelta(days=30)).isoformat()
+            divs.append([ex, pay, c, amt])
     divs.sort()
     for c in CODES:
         ev = [(x[0], x[3]) for x in divs if x[2] == c]
-        print("dividends %s: %d events %s kinds %s" % (c, len(ev), ev[-4:], sorted({r["kind"] for r in T.dividends(c)})), flush=True)
+        print("dividends %s: %d events %s " % (c, len(ev), ev[-4:]), flush=True)
     got_by_year, pending, cash = {}, [], 0.0
     nav = []
     di = 0

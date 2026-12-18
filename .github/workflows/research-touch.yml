@@ -1,0 +1,40 @@
+name: research-touch
+# Swing exit RESEARCH step 1: close-based vs intraday-touch exits (daily high/low). Research only: does not touch
+# tw-models/config.json, tw-models/latest/, tw-models/paper/ or any daily schedule. Rules fixed in config_touch.json.
+# Runs on a push that changes tw-models/research/RUN_TOUCH (on a claude/* branch) or manually.
+# Results (docs/RESEARCH_touch_exit.md, tw-models/research/results_touch.json) are committed to the branch it ran on;
+# a manual run on main pushes them to branch research/touch-results instead (review via a PR).
+on:
+  push:
+    branches: ['claude/**']
+    paths: [tw-models/research/RUN_TOUCH]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: restore raw data (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/data
+          key: tw-models-data-${{ github.run_id }}
+          restore-keys: tw-models-data-
+      - run: python3 tw-models/research/touch.py
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+      - name: save results
+        run: |
+          git config user.name "research-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/RESEARCH_touch_exit.md tw-models/research/results_touch.json
+          git commit -m "research touch-exit results" || exit 0
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            git push origin HEAD:refs/heads/research/touch-results --force
+          else
+            for i in 1 2 3; do git pull --rebase origin "${{ github.ref_name }}" && git push origin HEAD:"${{ github.ref_name }}" && exit 0; sleep 10; done
+            exit 1
+          fi

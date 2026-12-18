@@ -1,0 +1,14 @@
+{
+ "_note": "Swing exit research step 1: close-based vs intraday-touch exits using daily high/low. Parameters fixed BEFORE running; run in-sample and out-of-sample once each. Research only.",
+ "periods": "tw-models/config.json periods (in_sample 2019-2023, out_of_sample 2024-latest)",
+ "exit_params": "tw-models/config.json swing.exit_a / swing.exit_b (stop -8%, trailing 20% half / 30% all), unchanged",
+ "touch_rules": {
+  "A_touch": "stop level = entry fill price x 0.92; checked against each day's LOW (including the entry day, after the open). Fill at min(open, level) less 0.1% slippage. 20-day MA and 20-day holding exits stay close-based (next open).",
+  "B_touch": "peak = highest daily HIGH from the entry fill up to the PREVIOUS day (today's high is added only after today's check, because the order of high and low inside a day is unknown). Half at peak x 0.80, all at peak x 0.70, checked against today's LOW. Fill at min(open, level) less 0.1% slippage.",
+  "limit_lock": "If a day trades at one price only (open = high = low) and that price is at/below the level, the sell is treated as NOT filled that day (locked limit-down); it is retried the next day.",
+  "costs": "same as tw-models/config.json backtest (commission discount, tax, slippage 0.1%)"
+ },
+ "variants": ["A_close", "A_touch", "B_close", "B_touch", "A_close_red", "A_touch_red", "B_close_red", "B_touch_red"],
+ "decision_rule": "Touch version counts as BETTER only if it holds in BOTH in-sample and out-of-sample: (CAGR >= close CAGR and max drawdown not worse by more than 2pp) OR (max drawdown better by >= 3pp and CAGR not worse by more than 1pp). Otherwise: NOT clearly better -> recommend not building the intraday system for this purpose.",
+ "cross_check": "A_close / B_close / *_red must reproduce tw-models/reports/swing_backtest.json in-sample numbers (same engine and data)."
+}

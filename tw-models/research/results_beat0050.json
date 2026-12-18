@@ -1,0 +1,516 @@
+{
+ "generated_at_utc": "2026-12-18T00:49:08Z",
+ "problems": [],
+ "sources": [
+  {
+   "name": "FinMind（tw-models 快取；營業利益與 00631L 研究時另抓）",
+   "url": "https://api.finmindtrade.com/api/v4/data"
+  },
+  "tw-models/research/config_beat0050.json"
+ ],
+ "periods": {
+  "in_sample": [
+   "2019-01-01",
+   "2023-12-31"
+  ],
+  "out_of_sample": [
+   "2024-01-01",
+   "2026-12-16"
+  ],
+  "full": [
+   "2019-01-01",
+   "2026-12-16"
+  ]
+ },
+ "opinc_coverage_pct": 100.0,
+ "results": {
+  "0050": {
+   "is": {
+    "total_return_pct": 118.55,
+    "cagr_pct": 17.6,
+    "max_drawdown_pct": -33.95,
+    "sharpe": 0.97,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 1852,
+    "final_nav": 2185466,
+    "yearly_return_pct": {
+     "2019": 36.34,
+     "2020": 31.14,
+     "2021": 21.92,
+     "2022": -21.37,
+     "2023": 27.51
+    }
+   },
+   "oos": {
+    "total_return_pct": 176.74,
+    "cagr_pct": 43.16,
+    "max_drawdown_pct": -27.51,
+    "sharpe": 1.38,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.1,
+    "costs_ntd": 1852,
+    "final_nav": 2767446,
+    "yearly_return_pct": {
+     "2024": 50.3,
+     "2025": 36.86,
+     "2026": 34.53
+    }
+   },
+   "full": {
+    "total_return_pct": 498.14,
+    "cagr_pct": 26.29,
+    "max_drawdown_pct": -33.95,
+    "sharpe": 1.13,
+    "annual_turnover_x": 0.0,
+    "cost_share_pct": 0.0,
+    "costs_ntd": 1852,
+    "final_nav": 5981401,
+    "yearly_return_pct": {
+     "2019": 36.34,
+     "2020": 31.14,
+     "2021": 21.92,
+     "2022": -21.37,
+     "2023": 27.51,
+     "2024": 48.64,
+     "2025": 36.86,
+     "2026": 34.53
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -28.21,
+     "period_return_pct": -4.95,
+     "recovered_on": "2020-07-13",
+     "recovery_trading_days": 77
+    },
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -33.95,
+     "period_return_pct": -21.37,
+     "recovered_on": "2024-02-15",
+     "recovery_trading_days": 313
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-06",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -27.51,
+     "period_return_pct": -22.8,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  },
+  "combo": {
+   "is": {
+    "total_return_pct": 134.66,
+    "cagr_pct": 19.35,
+    "max_drawdown_pct": -27.65,
+    "sharpe": 1.21,
+    "annual_turnover_x": 0.75,
+    "cost_share_pct": 2.9,
+    "costs_ntd": 40415,
+    "final_nav": 2346643,
+    "yearly_return_pct": {
+     "2019": 24.67,
+     "2020": 25.9,
+     "2021": 25.1,
+     "2022": -14.3,
+     "2023": 39.45
+    }
+   },
+   "oos": {
+    "total_return_pct": 132.71,
+    "cagr_pct": 34.67,
+    "max_drawdown_pct": -22.42,
+    "sharpe": 1.43,
+    "annual_turnover_x": 0.64,
+    "cost_share_pct": 1.7,
+    "costs_ntd": 22749,
+    "final_nav": 2327099,
+    "yearly_return_pct": {
+     "2024": 46.4,
+     "2025": 29.64,
+     "2026": 22.61
+    }
+   },
+   "full": {
+    "total_return_pct": 433.22,
+    "cagr_pct": 24.41,
+    "max_drawdown_pct": -27.65,
+    "sharpe": 1.27,
+    "annual_turnover_x": 0.7,
+    "cost_share_pct": 2.0,
+    "costs_ntd": 90514,
+    "final_nav": 5332177,
+    "yearly_return_pct": {
+     "2019": 24.67,
+     "2020": 25.9,
+     "2021": 25.1,
+     "2022": -14.3,
+     "2023": 39.45,
+     "2024": 42.9,
+     "2025": 29.61,
+     "2026": 22.68
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -27.65,
+     "period_return_pct": -3.28,
+     "recovered_on": "2020-07-08",
+     "recovery_trading_days": 74
+    },
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -27.56,
+     "period_return_pct": -14.3,
+     "recovered_on": "2023-05-26",
+     "recovery_trading_days": 138
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-06",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -22.4,
+     "period_return_pct": -18.76,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  },
+  "L15": {
+   "is": {
+    "total_return_pct": 151.12,
+    "cagr_pct": 21.04,
+    "max_drawdown_pct": -36.76,
+    "sharpe": 1.01,
+    "annual_turnover_x": 0.03,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 3304,
+    "final_nav": 2511202,
+    "yearly_return_pct": {
+     "2019": 42.2,
+     "2020": 36.59,
+     "2021": 27.76,
+     "2022": -23.72,
+     "2023": 32.66
+    }
+   },
+   "oos": {
+    "total_return_pct": 189.47,
+    "cagr_pct": 45.44,
+    "max_drawdown_pct": -31.28,
+    "sharpe": 1.3,
+    "annual_turnover_x": 0.04,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 3037,
+    "final_nav": 2894736,
+    "yearly_return_pct": {
+     "2024": 52.62,
+     "2025": 40.49,
+     "2026": 35.01
+    }
+   },
+   "full": {
+    "total_return_pct": 617.62,
+    "cagr_pct": 29.33,
+    "max_drawdown_pct": -36.76,
+    "sharpe": 1.12,
+    "annual_turnover_x": 0.04,
+    "cost_share_pct": 0.1,
+    "costs_ntd": 6262,
+    "final_nav": 7176203,
+    "yearly_return_pct": {
+     "2019": 42.2,
+     "2020": 36.59,
+     "2021": 27.76,
+     "2022": -23.72,
+     "2023": 32.66,
+     "2024": 50.67,
+     "2025": 40.49,
+     "2026": 35.01
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -32.2,
+     "period_return_pct": -5.52,
+     "recovered_on": "2020-07-08",
+     "recovery_trading_days": 74
+    },
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -36.76,
+     "period_return_pct": -23.72,
+     "recovered_on": "2024-02-15",
+     "recovery_trading_days": 313
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-06",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -31.28,
+     "period_return_pct": -26.3,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  },
+  "L30": {
+   "is": {
+    "total_return_pct": 187.24,
+    "cagr_pct": 24.46,
+    "max_drawdown_pct": -39.48,
+    "sharpe": 1.05,
+    "annual_turnover_x": 0.06,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 4527,
+    "final_nav": 2872389,
+    "yearly_return_pct": {
+     "2019": 48.16,
+     "2020": 42.83,
+     "2021": 33.36,
+     "2022": -26.03,
+     "2023": 37.6
+    }
+   },
+   "oos": {
+    "total_return_pct": 198.85,
+    "cagr_pct": 47.09,
+    "max_drawdown_pct": -35.85,
+    "sharpe": 1.24,
+    "annual_turnover_x": 0.08,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 4256,
+    "final_nav": 2988463,
+    "yearly_return_pct": {
+     "2024": 54.42,
+     "2025": 42.16,
+     "2026": 36.14
+    }
+   },
+   "full": {
+    "total_return_pct": 745.1,
+    "cagr_pct": 32.12,
+    "max_drawdown_pct": -39.48,
+    "sharpe": 1.1,
+    "annual_turnover_x": 0.08,
+    "cost_share_pct": 0.2,
+    "costs_ntd": 11606,
+    "final_nav": 8450963,
+    "yearly_return_pct": {
+     "2019": 48.16,
+     "2020": 42.83,
+     "2021": 33.36,
+     "2022": -26.03,
+     "2023": 37.6,
+     "2024": 52.02,
+     "2025": 42.16,
+     "2026": 36.14
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -35.45,
+     "period_return_pct": -5.78,
+     "recovered_on": "2020-07-06",
+     "recovery_trading_days": 72
+    },
+    "2022 空頭": {
+     "peak_date": "2022-01-17",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -39.48,
+     "period_return_pct": -26.03,
+     "recovered_on": "2024-01-29",
+     "recovery_trading_days": 307
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-06",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -34.17,
+     "period_return_pct": -29.0,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  },
+  "Q50": {
+   "is": {
+    "total_return_pct": 124.03,
+    "cagr_pct": 18.21,
+    "max_drawdown_pct": -33.76,
+    "sharpe": 0.9,
+    "annual_turnover_x": 1.57,
+    "cost_share_pct": 6.2,
+    "costs_ntd": 82042,
+    "final_nav": 2240267,
+    "yearly_return_pct": {
+     "2019": 22.76,
+     "2020": 20.73,
+     "2021": 36.31,
+     "2022": -22.17,
+     "2023": 42.49
+    }
+   },
+   "oos": {
+    "total_return_pct": 161.76,
+    "cagr_pct": 40.38,
+    "max_drawdown_pct": -34.2,
+    "sharpe": 1.19,
+    "annual_turnover_x": 1.76,
+    "cost_share_pct": 3.8,
+    "costs_ntd": 64648,
+    "final_nav": 2617618,
+    "yearly_return_pct": {
+     "2024": 53.11,
+     "2025": 30.5,
+     "2026": 31.0
+    }
+   },
+   "full": {
+    "total_return_pct": 471.07,
+    "cagr_pct": 25.53,
+    "max_drawdown_pct": -34.2,
+    "sharpe": 1.0,
+    "annual_turnover_x": 1.73,
+    "cost_share_pct": 4.6,
+    "costs_ntd": 224707,
+    "final_nav": 5710654,
+    "yearly_return_pct": {
+     "2019": 22.76,
+     "2020": 20.73,
+     "2021": 36.31,
+     "2022": -22.17,
+     "2023": 42.49,
+     "2024": 49.1,
+     "2025": 30.5,
+     "2026": 31.0
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -32.85,
+     "period_return_pct": -4.26,
+     "recovered_on": "2020-06-24",
+     "recovery_trading_days": 66
+    },
+    "2022 空頭": {
+     "peak_date": "2021-07-15",
+     "low_date": "2022-10-25",
+     "drawdown_pct": -33.76,
+     "period_return_pct": -22.17,
+     "recovered_on": "2023-06-16",
+     "recovery_trading_days": 153
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-07",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -32.8,
+     "period_return_pct": -23.14,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  },
+  "Q100": {
+   "is": {
+    "total_return_pct": 129.06,
+    "cagr_pct": 18.76,
+    "max_drawdown_pct": -39.88,
+    "sharpe": 0.73,
+    "annual_turnover_x": 3.13,
+    "cost_share_pct": 10.4,
+    "costs_ntd": 150085,
+    "final_nav": 2290647,
+    "yearly_return_pct": {
+     "2019": 12.41,
+     "2020": 8.53,
+     "2021": 47.37,
+     "2022": -23.15,
+     "2023": 65.79
+    }
+   },
+   "oos": {
+    "total_return_pct": 137.19,
+    "cagr_pct": 35.58,
+    "max_drawdown_pct": -41.93,
+    "sharpe": 0.92,
+    "annual_turnover_x": 3.48,
+    "cost_share_pct": 8.0,
+    "costs_ntd": 119153,
+    "final_nav": 2371889,
+    "yearly_return_pct": {
+     "2024": 50.46,
+     "2025": 25.55,
+     "2026": 25.56
+    }
+   },
+   "full": {
+    "total_return_pct": 428.34,
+    "cagr_pct": 24.26,
+    "max_drawdown_pct": -41.93,
+    "sharpe": 0.8,
+    "annual_turnover_x": 3.43,
+    "cost_share_pct": 9.0,
+    "costs_ntd": 422556,
+    "final_nav": 5283430,
+    "yearly_return_pct": {
+     "2019": 12.41,
+     "2020": 8.53,
+     "2021": 47.37,
+     "2022": -23.15,
+     "2023": 65.79,
+     "2024": 46.31,
+     "2025": 25.55,
+     "2026": 25.56
+    }
+   },
+   "stress": {
+    "2020 疫情急跌": {
+     "peak_date": "2020-01-14",
+     "low_date": "2020-03-19",
+     "drawdown_pct": -37.11,
+     "period_return_pct": -3.4,
+     "recovered_on": "2020-05-25",
+     "recovery_trading_days": 44
+    },
+    "2022 空頭": {
+     "peak_date": "2021-07-19",
+     "low_date": "2022-07-06",
+     "drawdown_pct": -39.88,
+     "period_return_pct": -23.15,
+     "recovered_on": "2023-06-14",
+     "recovery_trading_days": 228
+    },
+    "2026 近期大跌": {
+     "peak_date": "2026-10-12",
+     "low_date": "2026-11-20",
+     "drawdown_pct": -40.08,
+     "period_return_pct": -25.06,
+     "recovered_on": null,
+     "recovery_trading_days": null
+    }
+   }
+  }
+ },
+ "verdict": {
+  "L15": true,
+  "L30": false,
+  "Q50": false,
+  "Q100": false
+ },
+ "recommended": "L15",
+ "combinations_tested": 4
+}

@@ -1,0 +1,19 @@
+{
+  "_note": "衛星（長期名單 30%）拆解研究。只做研究：不改 config.json、latest/、paper/、排程，不碰 pending_orders。規則在跑之前寫好，不依結果調整。",
+  "periods": {
+    "in_sample": ["2019-01-01", "2023-12-31"],
+    "out_of_sample": ["2024-01-01", null],
+    "full": ["2019-01-01", null]
+  },
+  "drop_one_variants": {
+    "drop_value": "價值",
+    "drop_yield": "收益",
+    "drop_quality": "品質",
+    "drop_risk": "風險"
+  },
+  "winners_top_n": 10,
+  "_winners_note": "每季在「候選池」內，下一季實際漲幅前 10 名＝贏家；比較贏家與選中 8 檔的四個分數（百分位）平均，看哪個分數把贏家排掉",
+  "_universe_winners_note": "另看全部上市股票（日均量門檻相同）下一季漲幅前 20 名，有幾檔不在候選池（被「連續 5 年配現金」或「上市滿 5 年」排除）",
+  "direction_rule": "拿掉某一個分數的版本，只有在樣本內與樣本外的七三組合年化都比現行高、且兩期最大回撤都沒有比現行差超過 2 個百分點時，才列為「值得再研究的方向」；這次不採用、不改正式規則",
+  "max_combinations": 5
+}

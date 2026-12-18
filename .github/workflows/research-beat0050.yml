@@ -1,0 +1,52 @@
+name: research-beat0050
+# RESEARCH: beat 0050's long-run return with a similar drawdown (00631L mix, v1.3 quality+momentum picker).
+# Research only: does not touch tw-models/config.json, tw-models/latest/, tw-models/paper/ or any daily schedule.
+# Not scheduled: runs only on a push that changes tw-models/research/RUN_BEAT (on a claude/* branch) or manually.
+# Reuses the v1.3 operating-income research cache (read, and saved again if anything new was fetched).
+on:
+  push:
+    branches: ['claude/**']
+    paths: [tw-models/research/RUN_BEAT]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: restore raw data (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/data
+          key: tw-models-data-${{ github.run_id }}
+          restore-keys: tw-models-data-
+      - name: restore research operating-income cache
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/research/data_v13
+          key: tw-models-research-v13-${{ github.run_id }}
+          restore-keys: tw-models-research-v13-
+      - run: python3 tw-models/research/beat0050.py
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+          OPINC_BUDGET_MIN: "200"
+      - name: save research operating-income cache
+        if: ${{ always() }}
+        uses: actions/cache/save@v4
+        with:
+          path: tw-models/research/data_v13
+          key: tw-models-research-v13-${{ github.run_id }}
+      - name: save results
+        run: |
+          git config user.name "research-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/RESEARCH_beat0050.md tw-models/research/results_beat0050.json
+          git commit -m "research beat-0050 results" || exit 0
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            git push origin HEAD:refs/heads/research/beat0050-results --force
+          else
+            for i in 1 2 3; do git pull --rebase origin "${{ github.ref_name }}" && git push origin HEAD:"${{ github.ref_name }}" && exit 0; sleep 10; done
+            exit 1
+          fi

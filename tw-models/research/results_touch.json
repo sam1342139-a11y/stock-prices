@@ -1,0 +1,687 @@
+{
+ "generated_at_utc": "2026-12-17 09:42:49",
+ "problems": [],
+ "sources": [
+  {
+   "name": "FinMind（tw-models 快取的歷史資料：開高低收、還原權息）",
+   "url": "https://api.finmindtrade.com/api/v4/data"
+  }
+ ],
+ "config": {
+  "_note": "Swing exit research step 1: close-based vs intraday-touch exits using daily high/low. Parameters fixed BEFORE running; run in-sample and out-of-sample once each. Research only.",
+  "periods": "tw-models/config.json periods (in_sample 2019-2023, out_of_sample 2024-latest)",
+  "exit_params": "tw-models/config.json swing.exit_a / swing.exit_b (stop -8%, trailing 20% half / 30% all), unchanged",
+  "touch_rules": {
+   "A_touch": "stop level = entry fill price x 0.92; checked against each day's LOW (including the entry day, after the open). Fill at min(open, level) less 0.1% slippage. 20-day MA and 20-day holding exits stay close-based (next open).",
+   "B_touch": "peak = highest daily HIGH from the entry fill up to the PREVIOUS day (today's high is added only after today's check, because the order of high and low inside a day is unknown). Half at peak x 0.80, all at peak x 0.70, checked against today's LOW. Fill at min(open, level) less 0.1% slippage.",
+   "limit_lock": "If a day trades at one price only (open = high = low) and that price is at/below the level, the sell is treated as NOT filled that day (locked limit-down); it is retried the next day.",
+   "costs": "same as tw-models/config.json backtest (commission discount, tax, slippage 0.1%)"
+  },
+  "variants": [
+   "A_close",
+   "A_touch",
+   "B_close",
+   "B_touch",
+   "A_close_red",
+   "A_touch_red",
+   "B_close_red",
+   "B_touch_red"
+  ],
+  "decision_rule": "Touch version counts as BETTER only if it holds in BOTH in-sample and out-of-sample: (CAGR >= close CAGR and max drawdown not worse by more than 2pp) OR (max drawdown better by >= 3pp and CAGR not worse by more than 1pp). Otherwise: NOT clearly better -> recommend not building the intraday system for this purpose.",
+  "cross_check": "A_close / B_close / *_red must reproduce tw-models/reports/swing_backtest.json in-sample numbers (same engine and data)."
+ },
+ "periods": {
+  "in_sample": [
+   "2019-01-01",
+   "2023-12-31"
+  ],
+  "out_of_sample": [
+   "2024-01-01",
+   "2026-12-16"
+  ]
+ },
+ "results": {
+  "in_sample": {
+   "A_close": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 83.73,
+    "cagr_pct": 13.45,
+    "max_drawdown_pct": -54.08,
+    "sharpe": 0.64,
+    "trades": 833,
+    "win_rate_pct": 34.2,
+    "avg_holding_days": 9.4,
+    "annual_turnover_x": 21.35,
+    "fees_ntd": 805049,
+    "costs_ntd": 1146877,
+    "cost_share_pct": 57.8,
+    "final_nav": 1837301,
+    "yearly_return_pct": {
+     "2019": -2.36,
+     "2020": 84.02,
+     "2021": 34.46,
+     "2022": -33.04,
+     "2023": 13.58
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 614,
+     "持有滿 20 個交易日": 128,
+     "停損 −8%": 91
+    },
+    "costs_pct_of_avg_nav_per_year": 14.31
+   },
+   "A_touch": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 92.03,
+    "cagr_pct": 14.49,
+    "max_drawdown_pct": -55.15,
+    "sharpe": 0.68,
+    "trades": 848,
+    "win_rate_pct": 33.8,
+    "avg_holding_days": 9.0,
+    "annual_turnover_x": 21.74,
+    "fees_ntd": 778253,
+    "costs_ntd": 1108713,
+    "cost_share_pct": 54.6,
+    "final_nav": 1920322,
+    "yearly_return_pct": {
+     "2019": -4.76,
+     "2020": 80.63,
+     "2021": 26.09,
+     "2022": -32.79,
+     "2023": 31.71
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 574,
+     "盤中觸及停損 −8%": 140,
+     "持有滿 20 個交易日": 131,
+     "停損 −8%": 3
+    },
+    "costs_pct_of_avg_nav_per_year": 14.57
+   },
+   "B_close": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 117.35,
+    "cagr_pct": 17.47,
+    "max_drawdown_pct": -30.79,
+    "sharpe": 0.92,
+    "trades": 66,
+    "win_rate_pct": 51.5,
+    "avg_holding_days": 151.8,
+    "annual_turnover_x": 0.82,
+    "fees_ntd": 29999,
+    "costs_ntd": 43071,
+    "cost_share_pct": 3.5,
+    "final_nav": 2173476,
+    "yearly_return_pct": {
+     "2019": 21.64,
+     "2020": 16.6,
+     "2021": 57.89,
+     "2022": -25.98,
+     "2023": 31.12
+    },
+    "exit_reasons": {
+     "從高點回落 20% 賣一半": 35,
+     "從高點回落 30% 全賣": 31
+    },
+    "costs_pct_of_avg_nav_per_year": 0.56
+   },
+   "B_touch": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 96.81,
+    "cagr_pct": 15.08,
+    "max_drawdown_pct": -28.48,
+    "sharpe": 0.87,
+    "trades": 92,
+    "win_rate_pct": 50.0,
+    "avg_holding_days": 108.7,
+    "annual_turnover_x": 1.13,
+    "fees_ntd": 38885,
+    "costs_ntd": 55984,
+    "cost_share_pct": 5.5,
+    "final_nav": 1968098,
+    "yearly_return_pct": {
+     "2019": 21.17,
+     "2020": 6.09,
+     "2021": 40.35,
+     "2022": -12.58,
+     "2023": 24.77
+    },
+    "exit_reasons": {
+     "盤中從高點回落 20% 賣一半": 47,
+     "盤中從高點回落 30% 全賣": 45
+    },
+    "costs_pct_of_avg_nav_per_year": 0.78
+   },
+   "A_close_red": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 103.92,
+    "cagr_pct": 15.93,
+    "max_drawdown_pct": -40.31,
+    "sharpe": 0.77,
+    "trades": 747,
+    "win_rate_pct": 36.1,
+    "avg_holding_days": 9.2,
+    "annual_turnover_x": 19.33,
+    "fees_ntd": 686445,
+    "costs_ntd": 977970,
+    "cost_share_pct": 48.5,
+    "final_nav": 2039154,
+    "yearly_return_pct": {
+     "2019": -2.07,
+     "2020": 58.17,
+     "2021": 29.91,
+     "2022": -16.02,
+     "2023": 20.67
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 502,
+     "持有滿 20 個交易日": 106,
+     "停損 −8%": 80,
+     "水位紅燈，只持有前 3 名": 59
+    },
+    "costs_pct_of_avg_nav_per_year": 12.96
+   },
+   "A_touch_red": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 102.82,
+    "cagr_pct": 15.8,
+    "max_drawdown_pct": -41.42,
+    "sharpe": 0.77,
+    "trades": 764,
+    "win_rate_pct": 35.7,
+    "avg_holding_days": 8.8,
+    "annual_turnover_x": 19.8,
+    "fees_ntd": 647030,
+    "costs_ntd": 921844,
+    "cost_share_pct": 47.3,
+    "final_nav": 2028239,
+    "yearly_return_pct": {
+     "2019": -7.06,
+     "2020": 56.08,
+     "2021": 20.93,
+     "2022": -16.39,
+     "2023": 38.28
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 471,
+     "盤中觸及停損 −8%": 123,
+     "持有滿 20 個交易日": 109,
+     "水位紅燈，只持有前 3 名": 59,
+     "停損 −8%": 2
+    },
+    "costs_pct_of_avg_nav_per_year": 13.28
+   },
+   "B_close_red": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 102.11,
+    "cagr_pct": 15.71,
+    "max_drawdown_pct": -27.21,
+    "sharpe": 0.78,
+    "trades": 212,
+    "win_rate_pct": 44.3,
+    "avg_holding_days": 49.6,
+    "annual_turnover_x": 4.46,
+    "fees_ntd": 155041,
+    "costs_ntd": 221343,
+    "cost_share_pct": 17.8,
+    "final_nav": 2021122,
+    "yearly_return_pct": {
+     "2019": 23.59,
+     "2020": 17.29,
+     "2021": 21.26,
+     "2022": -6.17,
+     "2023": 22.54
+    },
+    "exit_reasons": {
+     "水位紅燈，只持有前 3 名": 143,
+     "從高點回落 20% 賣一半": 42,
+     "從高點回落 30% 全賣": 27
+    },
+    "costs_pct_of_avg_nav_per_year": 3.01
+   },
+   "B_touch_red": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 93.61,
+    "cagr_pct": 14.69,
+    "max_drawdown_pct": -27.35,
+    "sharpe": 0.78,
+    "trades": 250,
+    "win_rate_pct": 43.6,
+    "avg_holding_days": 42.0,
+    "annual_turnover_x": 4.8,
+    "fees_ntd": 157518,
+    "costs_ntd": 224721,
+    "cost_share_pct": 19.4,
+    "final_nav": 1936058,
+    "yearly_return_pct": {
+     "2019": 21.22,
+     "2020": 15.83,
+     "2021": 15.52,
+     "2022": -8.96,
+     "2023": 31.12
+    },
+    "exit_reasons": {
+     "水位紅燈，只持有前 3 名": 143,
+     "盤中從高點回落 20% 賣一半": 67,
+     "盤中從高點回落 30% 全賣": 40
+    },
+    "costs_pct_of_avg_nav_per_year": 3.23
+   },
+   "0050": {
+    "start": "2019-01-02",
+    "end": "2023-12-29",
+    "trading_days": 1215,
+    "total_return_pct": 118.55,
+    "cagr_pct": 17.6,
+    "max_drawdown_pct": -33.95,
+    "sharpe": 0.97,
+    "trades": 0,
+    "win_rate_pct": null,
+    "avg_holding_days": null,
+    "annual_turnover_x": 0.0,
+    "fees_ntd": 854,
+    "costs_ntd": 1852,
+    "cost_share_pct": 0.2,
+    "final_nav": 2185466,
+    "yearly_return_pct": {
+     "2019": 36.34,
+     "2020": 31.14,
+     "2021": 21.92,
+     "2022": -21.37,
+     "2023": 27.51
+    }
+   }
+  },
+  "out_of_sample": {
+   "A_close": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 57.19,
+    "cagr_pct": 17.28,
+    "max_drawdown_pct": -44.65,
+    "sharpe": 0.68,
+    "trades": 521,
+    "win_rate_pct": 32.6,
+    "avg_holding_days": 8.5,
+    "annual_turnover_x": 22.14,
+    "fees_ntd": 325268,
+    "costs_ntd": 463582,
+    "cost_share_pct": 44.8,
+    "final_nav": 1571882,
+    "yearly_return_pct": {
+     "2024": -17.49,
+     "2025": 18.8,
+     "2026": 60.37
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 362,
+     "停損 −8%": 96,
+     "持有滿 20 個交易日": 63
+    },
+    "costs_pct_of_avg_nav_per_year": 14.85
+   },
+   "A_touch": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 41.64,
+    "cagr_pct": 13.05,
+    "max_drawdown_pct": -43.89,
+    "sharpe": 0.56,
+    "trades": 537,
+    "win_rate_pct": 30.4,
+    "avg_holding_days": 7.9,
+    "annual_turnover_x": 22.87,
+    "fees_ntd": 303390,
+    "costs_ntd": 432122,
+    "cost_share_pct": 50.9,
+    "final_nav": 1416429,
+    "yearly_return_pct": {
+     "2024": -20.34,
+     "2025": 6.39,
+     "2026": 67.14
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 341,
+     "盤中觸及停損 −8%": 132,
+     "持有滿 20 個交易日": 62,
+     "停損 −8%": 2
+    },
+    "costs_pct_of_avg_nav_per_year": 15.32
+   },
+   "B_close": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 37.29,
+    "cagr_pct": 11.82,
+    "max_drawdown_pct": -28.38,
+    "sharpe": 0.6,
+    "trades": 73,
+    "win_rate_pct": 46.6,
+    "avg_holding_days": 100.1,
+    "annual_turnover_x": 1.6,
+    "fees_ntd": 26354,
+    "costs_ntd": 38018,
+    "cost_share_pct": 9.3,
+    "final_nav": 1372921,
+    "yearly_return_pct": {
+     "2024": 21.86,
+     "2025": 1.44,
+     "2026": 11.06
+    },
+    "exit_reasons": {
+     "從高點回落 20% 賣一半": 38,
+     "從高點回落 30% 全賣": 35
+    },
+    "costs_pct_of_avg_nav_per_year": 1.11
+   },
+   "B_touch": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 10.1,
+    "cagr_pct": 3.45,
+    "max_drawdown_pct": -30.32,
+    "sharpe": 0.27,
+    "trades": 99,
+    "win_rate_pct": 42.4,
+    "avg_holding_days": 74.2,
+    "annual_turnover_x": 2.14,
+    "fees_ntd": 31896,
+    "costs_ntd": 45852,
+    "cost_share_pct": 31.2,
+    "final_nav": 1100951,
+    "yearly_return_pct": {
+     "2024": 11.34,
+     "2025": -0.79,
+     "2026": -0.33
+    },
+    "exit_reasons": {
+     "盤中從高點回落 20% 賣一半": 51,
+     "盤中從高點回落 30% 全賣": 45,
+     "從高點回落 30% 全賣": 2,
+     "從高點回落 20% 賣一半": 1
+    },
+    "costs_pct_of_avg_nav_per_year": 1.48
+   },
+   "A_close_red": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 96.77,
+    "cagr_pct": 26.94,
+    "max_drawdown_pct": -33.24,
+    "sharpe": 1.03,
+    "trades": 463,
+    "win_rate_pct": 35.0,
+    "avg_holding_days": 8.5,
+    "annual_turnover_x": 19.75,
+    "fees_ntd": 318986,
+    "costs_ntd": 453936,
+    "cost_share_pct": 31.9,
+    "final_nav": 1967693,
+    "yearly_return_pct": {
+     "2024": -14.45,
+     "2025": 33.36,
+     "2026": 72.46
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 285,
+     "停損 −8%": 86,
+     "持有滿 20 個交易日": 56,
+     "水位紅燈，只持有前 3 名": 36
+    },
+    "costs_pct_of_avg_nav_per_year": 13.19
+   },
+   "A_touch_red": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 88.18,
+    "cagr_pct": 24.96,
+    "max_drawdown_pct": -33.05,
+    "sharpe": 0.98,
+    "trades": 480,
+    "win_rate_pct": 32.5,
+    "avg_holding_days": 7.9,
+    "annual_turnover_x": 20.48,
+    "fees_ntd": 311511,
+    "costs_ntd": 443028,
+    "cost_share_pct": 33.4,
+    "final_nav": 1881810,
+    "yearly_return_pct": {
+     "2024": -17.55,
+     "2025": 23.15,
+     "2026": 85.33
+    },
+    "exit_reasons": {
+     "跌破 20 日均線": 273,
+     "盤中觸及停損 −8%": 116,
+     "持有滿 20 個交易日": 52,
+     "水位紅燈，只持有前 3 名": 37,
+     "停損 −8%": 2
+    },
+    "costs_pct_of_avg_nav_per_year": 13.65
+   },
+   "B_close_red": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 140.33,
+    "cagr_pct": 36.21,
+    "max_drawdown_pct": -27.08,
+    "sharpe": 1.31,
+    "trades": 152,
+    "win_rate_pct": 42.1,
+    "avg_holding_days": 42.4,
+    "annual_turnover_x": 5.28,
+    "fees_ntd": 102316,
+    "costs_ntd": 145388,
+    "cost_share_pct": 9.4,
+    "final_nav": 2403261,
+    "yearly_return_pct": {
+     "2024": 9.8,
+     "2025": 18.61,
+     "2026": 84.54
+    },
+    "exit_reasons": {
+     "水位紅燈，只持有前 3 名": 106,
+     "從高點回落 20% 賣一半": 38,
+     "從高點回落 30% 全賣": 8
+    },
+    "costs_pct_of_avg_nav_per_year": 3.51
+   },
+   "B_touch_red": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 97.96,
+    "cagr_pct": 27.21,
+    "max_drawdown_pct": -24.77,
+    "sharpe": 1.14,
+    "trades": 182,
+    "win_rate_pct": 42.9,
+    "avg_holding_days": 36.4,
+    "annual_turnover_x": 5.72,
+    "fees_ntd": 102691,
+    "costs_ntd": 146008,
+    "cost_share_pct": 13.0,
+    "final_nav": 1979565,
+    "yearly_return_pct": {
+     "2024": 11.65,
+     "2025": 13.55,
+     "2026": 56.15
+    },
+    "exit_reasons": {
+     "水位紅燈，只持有前 3 名": 105,
+     "盤中從高點回落 20% 賣一半": 58,
+     "盤中從高點回落 30% 全賣": 19
+    },
+    "costs_pct_of_avg_nav_per_year": 3.81
+   },
+   "0050": {
+    "start": "2024-01-02",
+    "end": "2026-12-16",
+    "trading_days": 715,
+    "total_return_pct": 176.74,
+    "cagr_pct": 43.16,
+    "max_drawdown_pct": -27.51,
+    "sharpe": 1.38,
+    "trades": 0,
+    "win_rate_pct": null,
+    "avg_holding_days": null,
+    "annual_turnover_x": 0.0,
+    "fees_ntd": 854,
+    "costs_ntd": 1852,
+    "cost_share_pct": 0.1,
+    "final_nav": 2767446,
+    "yearly_return_pct": {
+     "2024": 50.3,
+     "2025": 36.86,
+     "2026": 34.53
+    }
+   }
+  }
+ },
+ "touch_counts": {
+  "in_sample": {
+   "A_close": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "A_touch": {
+    "touch": 129,
+    "gap": 11,
+    "locked": 3
+   },
+   "B_close": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "B_touch": {
+    "touch": 77,
+    "gap": 15,
+    "locked": 0
+   },
+   "A_close_red": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "A_touch_red": {
+    "touch": 115,
+    "gap": 8,
+    "locked": 2
+   },
+   "B_close_red": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "B_touch_red": {
+    "touch": 94,
+    "gap": 13,
+    "locked": 0
+   }
+  },
+  "out_of_sample": {
+   "A_close": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "A_touch": {
+    "touch": 120,
+    "gap": 12,
+    "locked": 2
+   },
+   "B_close": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "B_touch": {
+    "touch": 73,
+    "gap": 23,
+    "locked": 4
+   },
+   "A_close_red": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "A_touch_red": {
+    "touch": 105,
+    "gap": 11,
+    "locked": 2
+   },
+   "B_close_red": {
+    "touch": 0,
+    "gap": 0,
+    "locked": 0
+   },
+   "B_touch_red": {
+    "touch": 60,
+    "gap": 17,
+    "locked": 1
+   }
+  }
+ },
+ "cross_check_in_sample": {
+  "A_close": {
+   "report_cagr": 13.45,
+   "report_mdd": -54.08,
+   "rerun_cagr": 13.45,
+   "rerun_mdd": -54.08,
+   "same": true
+  },
+  "B_close": {
+   "report_cagr": 17.47,
+   "report_mdd": -30.79,
+   "rerun_cagr": 17.47,
+   "rerun_mdd": -30.79,
+   "same": true
+  },
+  "A_close_red": {
+   "report_cagr": 15.93,
+   "report_mdd": -40.31,
+   "rerun_cagr": 15.93,
+   "rerun_mdd": -40.31,
+   "same": true
+  },
+  "B_close_red": {
+   "report_cagr": 15.71,
+   "report_mdd": -27.21,
+   "rerun_cagr": 15.71,
+   "rerun_mdd": -27.21,
+   "same": true
+  }
+ },
+ "touch_better": {
+  "A_touch": false,
+  "B_touch": false,
+  "A_touch_red": false,
+  "B_touch_red": false
+ }
+}

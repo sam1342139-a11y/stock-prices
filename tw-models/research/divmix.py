@@ -59,7 +59,8 @@ def main():
     divs = []  # (pay_on, amount, from_code, ex_date)
     for c in CODES:
         for r in T.dividends(c):
-            if r["ex_date"] > start and "息" in (r["kind"] or ""):
+            k = r["kind"] or ""
+            if r["ex_date"] > start and not ("權" in k and "息" not in k):  # ETFs: cash only (kind may be blank)
                 try:
                     amt = float(r["amount"] or 0)
                 except ValueError:
@@ -69,7 +70,7 @@ def main():
     divs.sort()
     for c in CODES:
         ev = [(x[0], x[3]) for x in divs if x[2] == c]
-        print("dividends %s: %d events %s" % (c, len(ev), ev[-4:]), flush=True)
+        print("dividends %s: %d events %s kinds %s" % (c, len(ev), ev[-4:], sorted({r["kind"] for r in T.dividends(c)})), flush=True)
     got_by_year, pending, cash = {}, [], 0.0
     nav = []
     di = 0

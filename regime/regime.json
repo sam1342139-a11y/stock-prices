@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-19 01:57:53",
+ "generated_at_utc": "2026-12-19 07:00:25",
  "problems": [
-  "10 年減 3 個月利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;625ed617&#46;1797645447&#46;1e810688\n<P>https&#58;&#",
-  "高收益債利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;675ed617&#46;1797645457&#46;1a117464\n<P>https&#58;&#",
+  "10 年減 3 個月利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663599&#46;21c5675f\n<P>https&#58;&#",
+  "高收益債利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663607&#46;21c578b8\n<P>https&#58;&#",
   "12 個月衰退機率：沒有完整月份的 T10Y3M",
-  "Sahm 規則：計算失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;625ed617&#46;1797645465&#46;1e8212b8\n<P>https&#58;&#"
+  "Sahm 規則：計算失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663616&#46;21c589d8\n<P>https&#58;&#"
  ],
  "sources": [
   {
@@ -37,7 +37,7 @@
   }
  ],
  "date_tw": "2026-12-19",
- "total": 2,
+ "total": 1,
  "level": "綠",
  "max_possible": 6,
  "items_scored": 3,
@@ -48,10 +48,10 @@
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 20.38,
-   "date": "2026-12-17",
-   "score": 1,
-   "color": "黃",
+   "value": 17.39,
+   "date": "2026-12-18",
+   "score": 0,
+   "color": "綠",
    "threshold": "<18 綠；18～25 黃；>25 紅",
    "source": "CBOE 官方 VIX 每日收盤"
   },

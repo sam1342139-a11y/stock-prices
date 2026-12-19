@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-19 01:04:32",
+ "generated_at_utc": "2026-12-19 01:57:53",
  "problems": [
-  "10 年減 3 個月利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;5c0c0317&#46;1797642244&#46;274b870c\n<P>https&#58;&#",
-  "高收益債利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;5c0c0317&#46;1797642253&#46;274c601d\n<P>https&#58;&#",
+  "10 年減 3 個月利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;625ed617&#46;1797645447&#46;1e810688\n<P>https&#58;&#",
+  "高收益債利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;675ed617&#46;1797645457&#46;1a117464\n<P>https&#58;&#",
   "12 個月衰退機率：沒有完整月份的 T10Y3M",
-  "Sahm 規則：計算失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;5c0c0317&#46;1797642262&#46;274d17b4\n<P>https&#58;&#"
+  "Sahm 規則：計算失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;625ed617&#46;1797645465&#46;1e8212b8\n<P>https&#58;&#"
  ],
  "sources": [
   {

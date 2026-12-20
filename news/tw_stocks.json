@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19 00:31:09",
+ "generated_at_utc": "2026-12-19 23:53:05",
  "problems": [],
  "sources": [
   {
@@ -327,6 +327,12 @@
   ],
   "2891": [
    {
+    "title": "央行兩年半來首度升息半碼、房市管制再鬆綁、中信金砸310億元併安泰銀 本周大事回顧",
+    "url": "https://news.cnyes.com/news/id/6698549",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-19 12:10"
+   },
+   {
     "title": "外資翻多買超207億 敲進中信金14.5萬張 台指期空單卻增至10.4萬口",
     "url": "https://news.cnyes.com/news/id/6698335",
     "source": "鉅亨網 台股",
@@ -418,6 +424,12 @@
   "2892": [],
   "2880": [
    {
+    "title": "後量子密碼商機引爆！KOL曲建仲直播華南金Deepfake防偽 點名台廠資安供應鏈",
+    "url": "https://news.cnyes.com/news/id/6699145",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-19 12:23"
+   },
+   {
     "title": "〈台北金融科技展〉直擊AI即時換臉！華南金攜4大子公司大秀Deepfake防偽與智慧理財",
     "url": "https://news.cnyes.com/news/id/6697721",
     "source": "鉅亨網 台股",
@@ -466,14 +478,7 @@
     "published_tw": "2026-12-17 09:15"
    }
   ],
-  "2002": [
-   {
-    "title": "中鋼55週年廠慶 董座：同心協力今年順利轉盈 持續推動鋼品高值化",
-    "url": "https://news.cnyes.com/news/id/6691688",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-12 16:55"
-   }
-  ],
+  "2002": [],
   "2327": [
    {
     "title": "鉅亨速報 - Factset 最新調查：國巨(2327-TW)目標價調降至826元，幅度約5.06%",
@@ -489,6 +494,18 @@
    }
   ],
   "2345": [
+   {
+    "title": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正",
+    "url": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-19 19:15"
+   },
+   {
+    "title": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+    "url": "https://news.cnyes.com/news/id/6699326",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-19 19:05"
+   },
    {
     "title": "外資休假內資發力、鎖定被錯殺的超級大黑馬、欣興⊕、啟碁⊕、智邦⊕、佳能⊕",
     "url": "https://news.cnyes.com/news/id/6696904",
@@ -544,7 +561,14 @@
     "published_tw": "2026-12-16 19:39"
    }
   ],
-  "2395": [],
+  "2395": [
+   {
+    "title": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
+    "url": "https://news.cnyes.com/news/id/6699239",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-19 14:56"
+   }
+  ],
   "2603": [
    {
     "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至48.7元，預估目標價為280元",

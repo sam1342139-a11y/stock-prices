@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-21 19:55:12",
+ "generated_at_utc": "2026-12-21 21:49:48",
  "problems": [],
  "sources": [
   {
@@ -11,7 +11,7 @@
    "url": "https://openapi.twse.com.tw/"
   }
  ],
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "info": [],
  "rule": "0050 占 70%、長期名單占 30%（平均分配）；每季（1、4、7、10 月 15 日後第一個交易日，與長期換股同一天）再平衡回目標比例",
  "target_allocation": [
@@ -127,5 +127,5 @@
  "backtest_report": "docs/BACKTEST_combo.md",
  "footer": "模型依公開資料與固定規則產生，回測不代表未來，非投資建議。",
  "stale_days": 0,
- "latest_trading_day": "2026-12-18"
+ "latest_trading_day": "2026-12-21"
 }

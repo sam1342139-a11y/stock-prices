@@ -1,0 +1,72 @@
+name: update-fcn-feeds-test
+# TEST VERSION of update-fcn-feeds (FCN rule: test first, production only after the user agrees).
+# It never pushes and never changes main. It reproduces the 12/18-12/20 failure on purpose:
+#   checks out main as it was BEFORE the latest "update fcn feeds" commit (like a queued backup run
+#   that started from an old commit), regenerates the 4 files, then tries the new save logic.
+# Fixes being tested:
+#   1) backup run skips when today's (Taiwan date) feeds were already saved on main
+#   2) save step: on rebase conflict, abort cleanly and retry keeping this run's newer files (-X theirs)
+#   3) earnings calendar step has a 20-minute limit (it once hung for 4 h 20 min)
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/quirky-fermat-h74byi]
+    paths: [RUN_FEEDS_TEST]
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 50
+      - name: fix 1 - would the backup run skip?
+        run: |
+          TODAY=$(TZ=Asia/Taipei date +%F)
+          LAST=$(TZ=Asia/Taipei git log origin/main -1 --grep='^update fcn feeds$' --date=format-local:%F --format=%cd)
+          echo "Taiwan today=$TODAY, last saved feeds on main=$LAST"
+          if [ "$LAST" = "$TODAY" ]; then echo "RESULT: production would SKIP here (already saved today)"; else echo "RESULT: production would RUN"; fi
+      - name: simulate a stale checkout (before the latest feeds commit)
+        run: |
+          C=$(git log -1 --grep='^update fcn feeds$' --format=%H)
+          echo "latest feeds commit: $C"
+          git checkout -q -B work "$C~1"
+      - name: news headlines
+        continue-on-error: true
+        run: python3 news/fetch_news.py
+      - name: earnings calendar (20-minute limit)
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 earnings/fetch_calendar.py
+      - name: Taiwan financials
+        continue-on-error: true
+        run: python3 earnings/tw_financials.py
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+      - name: fix 2 - save logic (no push)
+        run: |
+          git config user.name "data-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add news/raw.json news/tw_stocks.json earnings/calendar.json earnings/tw_financials.json || true
+          git commit -q -m "update fcn feeds (test)" || { echo "nothing to commit"; exit 0; }
+          echo "--- old logic:"
+          if git pull -q --rebase origin main; then echo "old logic: no conflict this time"; else echo "old logic: CONFLICT (this is the 12/18-12/20 failure)"; git rebase --abort; fi
+          git reset -q --hard work
+          echo "--- new logic:"
+          ok=0
+          for i in 1 2 3; do
+            if git pull -q --rebase -X theirs origin main; then ok=1; break; fi
+            git rebase --abort || true
+            sleep $((i * 5))
+          done
+          if [ $ok = 1 ]; then
+            echo "new logic: rebase OK, would push:"; git log --oneline -2; git diff --stat origin/main HEAD
+          else
+            echo "new logic: FAILED"; exit 1
+          fi

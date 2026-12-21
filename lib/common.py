@@ -111,10 +111,34 @@ def twelvedata(endpoint, **params):
     raise RuntimeError("Twelve Data 額度用完（429），重試 3 次仍失敗")
 
 
+FRED_API = "https://api.stlouisfed.org/fred/series/observations"
+TREASURY_CURVE = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+                  "daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
+                  "&field_tdr_date_value={year}&page&_format=csv")
+
+
 def fred(series_id, start):
-    """FRED 公開 CSV（免金鑰）。回傳 [(YYYY-MM-DD, float), ...]，略過無資料的日期。"""
-    q = urllib.parse.urlencode({"id": series_id, "cosd": start})
+    """FRED 資料。回傳 [(YYYY-MM-DD, float), ...]，略過無資料的日期。
+
+    有 FRED_API_KEY（GitHub 密鑰）就用 FRED 官方 API；沒有才用公開 CSV
+    （2026-12-19 起公開 CSV 會擋 GitHub 主機，回 403）。錯誤訊息會遮掉金鑰。
+    """
+    key = os.environ.get("FRED_API_KEY", "").strip()
     rows = []
+    if key:
+        q = urllib.parse.urlencode({"series_id": series_id, "observation_start": start,
+                                    "api_key": key, "file_type": "json"})
+        try:
+            data = http_json(FRED_API + "?" + q)
+        except Exception as e:
+            raise RuntimeError("FRED API：" + str(e).replace(key, "***")) from None
+        for o in data.get("observations", []):
+            try:
+                rows.append((o["date"], float(o["value"])))
+            except (KeyError, ValueError):  # FRED 用 "." 表示休市無資料
+                continue
+        return rows
+    q = urllib.parse.urlencode({"id": series_id, "cosd": start})
     for row in csv.reader(io.StringIO(http_get("https://fred.stlouisfed.org/graph/fredgraph.csv?" + q))):
         if len(row) != 2 or row[0] in ("DATE", "observation_date"):
             continue
@@ -123,6 +147,19 @@ def fred(series_id, start):
         except ValueError:
             continue
     return rows
+
+
+def treasury_spread(long_col, short_col, start):
+    """美國財政部每日公債殖利率曲線的兩個天期相減（例如 "10 Yr" − "3 Mo"），單位百分點。
+    回傳 [(YYYY-MM-DD, float), ...]，從 start 起。檔案按年份分開，逐年抓。"""
+    rows = {}
+    for year in range(int(start[:4]), tw_today().year + 1):
+        for r in csv.DictReader(io.StringIO(http_get(TREASURY_CURVE.format(year=year)))):
+            a, b = (r.get(long_col) or "").strip(), (r.get(short_col) or "").strip()
+            if a and b:
+                d = datetime.datetime.strptime(r["Date"].strip(), "%m/%d/%Y").date().isoformat()
+                rows[d] = round(float(a) - float(b), 2)
+    return sorted((d, v) for d, v in rows.items() if d >= start)
 
 
 def us_symbols():

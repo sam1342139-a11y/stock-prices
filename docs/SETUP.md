@@ -38,6 +38,7 @@
 
 ### 晨間補跑（外部定時服務觸發，2026-12-15 起）
 GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整批沒觸發，所以早上改由**外部定時服務（cron-job.org）**呼叫 `morning-kick` 工作流程；GitHub 內建排程保留當備援（重複執行沒關係，資料已新會自動略過）。
+- `update-fcn-feeds-test`（測試版，2026-12-21）：重現 update-fcn-feeds 備援那次存檔衝突，測試三個修法（當天已存過就跳過、衝突時中止後保留本次新檔重試、法說會行事曆步驟上限 20 分鐘）。只在推送 `RUN_FEEDS_TEST` 或手動時執行，不推送、不改 main；使用者同意後才改正式版
 - `morning-kick`（`lib/morning_kick.py`）：檢查 `latest.json`、`macro/macro.json`、`fx/position.json`、`regime/regime.json` 是否在今天台灣 05:00 之後更新過；沒有的依序觸發 update-prices → update-macro → update-fx → update-regime（一個跑完再下一個，避免撞 Twelve Data 每分鐘額度）。最後檢查 `latest.json` 是否 `complete` 且資料日＝前一個美股交易日（跳過週末與 NYSE 休市日，休市日清單在程式裡，每年底要補下一年），不是就寄信提醒。手動執行可勾「force」全部重跑。不寫入任何檔案。
 - 外部服務設定（只做一次，權杖不放進存放庫）：
   1. GitHub → 右上頭像 → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token：Repository access 選 **Only select repositories → stock-prices**；Permissions → Repository permissions → **Actions: Read and write**（其他都不要開）；期限建議 1 年，到期前要換新。
@@ -105,6 +106,8 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 ### 總經數據（macro/）
 - DGS2、DGS10：美國財政部 Daily Treasury Par Yield Curve；VIX：CBOE 官方。抓不到才退回 FRED，`source` 欄位註明來源
 - 其餘：FRED；USDTWD：Twelve Data
+- FRED 從 2026-12-19 起擋 GitHub 主機抓公開 CSV（回 403）。程式改成：有 GitHub 密鑰 `FRED_API_KEY` 就用 FRED 官方 API，沒有才用公開 CSV（`lib/common.py` 的 `fred()`，macro／dashboard／regime 共用）。金鑰申請：到 fred.stlouisfed.org 註冊免費帳號 → My Account → API Keys → Request API Key，拿到 32 碼金鑰後放進 GitHub 存放庫 Settings → Secrets and variables → Actions → New repository secret，名稱 `FRED_API_KEY`。update-macro、update-regime 會自動讀
+- 市場風險燈號的「10 年減 3 個月利差」與衰退機率改用美國財政部殖利率曲線（10 Yr − 3 Mo）計算，抓不到才退回 FRED T10Y3M
 - 總經儀表板 `macro/dashboard.json`：美國 26 個指標（FRED＋Twelve Data）＋台灣 15 個指標（主計總處、央行、國發會、財政部、經濟部、FinMind），近 5 年走勢，欄位見 `macro/README.md`；不改動 macro.json
 
 ### FCN 燈號監控（fcn-monitor/）

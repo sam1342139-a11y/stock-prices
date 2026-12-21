@@ -23,12 +23,14 @@ jobs:
       - run: python3 macro/fetch_macro.py
         env:
           TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       # dashboard data for the FCN page "總經" tab -> macro/dashboard.json (new file; macro.json unchanged)
       - name: macro dashboard
         continue-on-error: true
         run: python3 macro/fetch_dashboard.py
         env:
           TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
       - name: save result
         run: |

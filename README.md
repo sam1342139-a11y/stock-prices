@@ -14,7 +14,8 @@
 | `fetch_prices.py` | 抓股價的程式，從 Twelve Data 下載收盤價後寫進 `latest.json` | 要改請找 Claude |
 | `.github/workflows/update-prices.yml` | 自動排程設定：決定**什麼時候**執行抓股價程式 | 要改請找 Claude |
 | `macro/` | **總經數據**：利率、公債殖利率、VIX、CPI、失業率、美元兌台幣，每日自動更新；另有 `dashboard.json`（FCN「總經」分頁用，美國 26＋台灣 15 個指標近 5 年走勢），詳見資料夾內的 README | 要改請找 Claude |
-| `.github/workflows/update-macro.yml` | 總經數據的自動排程 | 要改請找 Claude |
+| `.github/workflows/update-macro.yml` | 總經數據的自動排程（FRED 用官方 API，需 GitHub 密鑰 `FRED_API_KEY`） | 要改請找 Claude |
+| `.github/workflows/update-fcn-feeds-test.yml` | update-fcn-feeds 存檔衝突修法的**測試版**（不推送、不改 main） | 要改請找 Claude |
 | `earnings/` | **法說會行事曆**（calendar.json）與**台股財報數字**（tw_financials.json）；追蹤清單 watchlist.json 可自行加代號，說明見 `docs/FCN_FEEDS.md` | 只改 watchlist.json |
 | `news/` | **新聞初篩**（raw.json）：每天早上的新聞標題清單，只存標題與連結 | ❌ 系統自動更新 |
 | `financials/` | **財報資料檔**（格式同 CoreWeave 圖表頁）：台股 `financials/tw/<代號>.json`，追蹤清單 watchlist.json；說明見 `docs/FINANCIALS.md` | 只改 watchlist.json |
@@ -37,6 +38,10 @@
 | `docs/RESEARCH_rebalance.md` | **門檻再平衡研究**（七三組合每季固定拉回 vs 偏離 ±5／±10 個百分點才拉回；只做研究，不影響正式規則） | ❌ 程式產生 |
 | `docs/RESEARCH_newmoney.md` | **新資金分批投入研究**（一次投入 vs 分 3／6 個月 vs 看燈號；只做研究，不影響正式規則） | ❌ 程式產生 |
 | `docs/RESEARCH_v1.3.md` | **台股模型 v1.3 研究報告**（品質＋動能衛星、趨勢保護、波動度控制；目標長線勝 0050 且比 0050 抗跌；只做研究，不影響正式規則） | ❌ 程式產生 |
+| `docs/RESEARCH_touch_exit.md` | **波段出場研究（第 1 步）**：收盤判斷 vs 盤中觸價出場（用日線最高／最低價估算；只做研究，不影響正式規則） | ❌ 程式產生 |
+| `docs/RESEARCH_satellite.md` | **衛星（長期名單 30%）拆解研究**：逐年 vs 0050、每季選股、漲最多的股票為何沒選到、拿掉其中一個分數的比較（只做研究，不影響正式規則） | ❌ 程式產生 |
+| `docs/RESEARCH_beat0050.md` | **研究：長期報酬贏 0050**（跌幅和 0050 差不多可接受；0050＋00631L、品質動能選股；只做研究，不影響正式規則） | ❌ 程式產生 |
+| `docs/PLAN_intraday_sim.md` | **盤中模擬下單系統建置計畫**（雲端主機選項與月費、永豐 Shioaji 金鑰存放、架構、排程、通知、維護、風險；只是計畫，尚未建置） | 要改請找 Claude |
 | `docs/DASHBOARD_DATA.md` | 股票交易助手頁面用的資料檔欄位說明（個股分析、美股燈號、收盤價等） | 要改請找 Claude |
 | `docs/FCN_FEEDS.md` | FCN 晨間用資料檔與 email 通知的欄位說明 | 要改請找 Claude |
 | `docs/DATA_CHECKS.md` | 資料合理性檢查的規則（數字異常時不發布、開 issue 通知） | 要改請找 Claude |

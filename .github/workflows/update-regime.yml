@@ -18,6 +18,7 @@ jobs:
       - run: python3 regime/fetch_regime.py
         env:
           TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: save result
         run: |
           git config user.name "data-bot"

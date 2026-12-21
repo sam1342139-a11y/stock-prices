@@ -1,0 +1,26 @@
+name: research-divmix
+# RESEARCH: high-dividend ETFs + two large caps, dividends reinvested into the large caps, vs 0050.
+# Research only: does not touch config.json, latest/, paper/ or any schedule; commits nothing (report is in the job log).
+# Not scheduled: runs only on a push that changes tw-models/research/RUN_DIVMIX (on a claude/* branch) or manually.
+on:
+  push:
+    branches: ['claude/**']
+    paths: [tw-models/research/RUN_DIVMIX]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: restore raw data (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: tw-models/data
+          key: tw-models-data-${{ github.run_id }}
+          restore-keys: tw-models-data-
+      - run: python3 tw-models/research/divmix.py
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}

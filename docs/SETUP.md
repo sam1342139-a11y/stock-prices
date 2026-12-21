@@ -38,6 +38,7 @@
 
 ### 晨間補跑（外部定時服務觸發，2026-12-15 起）
 GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整批沒觸發，所以早上改由**外部定時服務（cron-job.org）**呼叫 `morning-kick` 工作流程；GitHub 內建排程保留當備援（重複執行沒關係，資料已新會自動略過）。
+- `update-fcn-feeds-test`（測試版，2026-12-21）：重現 update-fcn-feeds 備援那次存檔衝突，測試三個修法（當天已存過就跳過、衝突時中止後保留本次新檔重試、法說會行事曆步驟上限 20 分鐘）。只在推送 `RUN_FEEDS_TEST` 或手動時執行，不推送、不改 main；使用者同意後才改正式版
 - `morning-kick`（`lib/morning_kick.py`）：檢查 `latest.json`、`macro/macro.json`、`fx/position.json`、`regime/regime.json` 是否在今天台灣 05:00 之後更新過；沒有的依序觸發 update-prices → update-macro → update-fx → update-regime（一個跑完再下一個，避免撞 Twelve Data 每分鐘額度）。最後檢查 `latest.json` 是否 `complete` 且資料日＝前一個美股交易日（跳過週末與 NYSE 休市日，休市日清單在程式裡，每年底要補下一年），不是就寄信提醒。手動執行可勾「force」全部重跑。不寫入任何檔案。
 - 外部服務設定（只做一次，權杖不放進存放庫）：
   1. GitHub → 右上頭像 → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token：Repository access 選 **Only select repositories → stock-prices**；Permissions → Repository permissions → **Actions: Read and write**（其他都不要開）；期限建議 1 年，到期前要換新。
@@ -105,6 +106,8 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 ### 總經數據（macro/）
 - DGS2、DGS10：美國財政部 Daily Treasury Par Yield Curve；VIX：CBOE 官方。抓不到才退回 FRED，`source` 欄位註明來源
 - 其餘：FRED；USDTWD：Twelve Data
+- FRED 從 2026-12-19 起擋 GitHub 主機抓公開 CSV（回 403）。程式改成：有 GitHub 密鑰 `FRED_API_KEY` 就用 FRED 官方 API，沒有才用公開 CSV（`lib/common.py` 的 `fred()`，macro／dashboard／regime 共用）。金鑰申請：到 fred.stlouisfed.org 註冊免費帳號 → My Account → API Keys → Request API Key，拿到 32 碼金鑰後放進 GitHub 存放庫 Settings → Secrets and variables → Actions → New repository secret，名稱 `FRED_API_KEY`。update-macro、update-regime 會自動讀
+- 市場風險燈號的「10 年減 3 個月利差」與衰退機率改用美國財政部殖利率曲線（10 Yr − 3 Mo）計算，抓不到才退回 FRED T10Y3M
 - 總經儀表板 `macro/dashboard.json`：美國 26 個指標（FRED＋Twelve Data）＋台灣 15 個指標（主計總處、央行、國發會、財政部、經濟部、FinMind），近 5 年走勢，欄位見 `macro/README.md`；不改動 macro.json
 
 ### FCN 燈號監控（fcn-monitor/）
@@ -195,3 +198,8 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - macro/macro.json 新增 generated_at_utc（與 fetched_at_utc 同值，只新增、原有欄位不變），晨間新鮮度檢查可統一用 generated_at_utc
 - 排程準時（12/15）：新增 morning-kick（外部定時服務 cron-job.org 觸發，依序補跑沒更新的收盤價／總經／匯率／燈號，最後檢查資料日，不對就寄信）；各排程改用自己的 concurrency 群組（不再共用 write-main，避免互相取消）；tw-models-backfill 每小時排程改為只在季報期限後 3 天執行（並修正回補完成後季報重抓不會啟動的問題）；美股盤中不收當天的日線（紐約時間 16:15 前，避免延遲的排程把盤中價當收盤價，12/15 曾發生；適用收盤價、收盤價檢查、風險燈號）；收盤價備援「已有新資料就略過」改成以美股收盤（UTC 21:00）後是否已更新為準；fetch_prices.py 連線錯誤／逾時也會重試；update-macro 推送失敗重試 5 次；晨間讀的檔案格式、路徑不變
 - 永豐 Shioaji 模擬下單測試：新增 `tools/shioaji_sim_test.py` 與 `shioaji-sim-test` 排程（只能手動執行、平日 08:00～18:00 台灣時間；模擬模式登入後下一筆「買 2890 一張、限價、ROD、整股」，只印委託狀態；金鑰放 GitHub Secrets `SHIOAJI_API_KEY`／`SHIOAJI_SECRET_KEY`，不印出、不寫檔）
+- 盤中模擬下單系統建置計畫：新增 `docs/PLAN_intraday_sim.md`（只有文件，不建主機、不改程式）
+- 波段出場研究第 1 步：新增 `tw-models/research/touch.py`、`config_touch.json`、`research-touch` 排程（只在 claude/* 分支改 RUN_TOUCH 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_touch_exit.md`、`tw-models/research/results_touch.json`；不改正式規則、latest/、paper/，不碰 pending_orders
+- 衛星拆解研究：新增 `tw-models/research/satellite.py`、`config_satellite.json`、`research-satellite` 排程（只在 claude/* 分支改 RUN_SAT 或手動執行時跑，不是定時排程）；結果 `docs/RESEARCH_satellite.md`、`tw-models/research/results_satellite.json`；不新增指標，只比較「拿掉現有四個分數之一」；不改正式規則、latest/、paper/，不碰 pending_orders
+- 「贏 0050」研究：新增 `tw-models/research/beat0050.py`、`config_beat0050.json`、`research-beat0050` 排程（只在 claude/* 分支改 RUN_BEAT 或手動執行時跑，不是定時排程；沿用 v1.3 營業利益研究快取）；結果 `docs/RESEARCH_beat0050.md`、`tw-models/research/results_beat0050.json`；不改正式規則、latest/、paper/，不碰 pending_orders
+- 高股息＋權值股研究：`tw-models/research/divmix.py`、`research-divmix` 排程（只在 claude/* 分支改 RUN_DIVMIX 或手動執行時跑）；高股息 ETF 三檔＋台積電、聯發科等權，配息再買台積電／聯發科，對照 0050；結果只印在執行紀錄，不寫進存放庫

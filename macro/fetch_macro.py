@@ -4,7 +4,7 @@
 - DGS2、DGS10：美國財政部 Daily Treasury Par Yield Curve（官方，前一交易日）
 - VIXCLS：CBOE 官方 VIX 每日收盤歷史檔
   以上三項官方來源抓不到時，自動退回 FRED
-- 其餘指標：FRED（美國聯準會聖路易分行資料庫，免金鑰）
+- 其餘指標：FRED（美國聯準會聖路易分行資料庫；有 FRED_API_KEY 用官方 API，沒有用公開 CSV）
 - USDTWD：Twelve Data 美元兌台幣每日收盤（有 TWELVEDATA_KEY 才抓，沒有就跳過）
 """
 import csv, datetime, io, json, os, sys, urllib.request, urllib.parse
@@ -31,18 +31,8 @@ def get(url, headers=None):
         return r.read().decode("utf-8")
 
 
-def fred(series_id, start):
-    q = urllib.parse.urlencode({"id": series_id, "cosd": start})
-    text = get("https://fred.stlouisfed.org/graph/fredgraph.csv?" + q)
-    rows = []
-    for row in csv.reader(io.StringIO(text)):
-        if len(row) != 2 or row[0] in ("DATE", "observation_date"):
-            continue
-        try:
-            rows.append((row[0], float(row[1])))
-        except ValueError:  # FRED 用 "." 表示休市無資料
-            continue
-    return rows
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "lib"))
+from common import fred  # noqa: E402  官方 API（有 FRED_API_KEY）或公開 CSV，與 regime 共用
 
 
 TREASURY_URL = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"

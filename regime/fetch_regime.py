@@ -62,7 +62,8 @@ def main():
         {"name": "CBOE VIX 每日收盤歷史檔", "url": CBOE_VIX},
         {"name": "FRED VIXCLS（CBOE 抓不到時備援）", "url": FRED_URL + "VIXCLS"},
         {"name": "Twelve Data SPY、SOXX 日收盤", "url": "https://api.twelvedata.com/time_series"},
-        {"name": "FRED T10Y3M 10 年減 3 個月公債利差", "url": FRED_URL + "T10Y3M"},
+        {"name": "美國財政部每日公債殖利率曲線（10 年 − 3 個月）", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"},
+        {"name": "FRED T10Y3M 10 年減 3 個月公債利差（財政部抓不到時備援）", "url": FRED_URL + "T10Y3M"},
         {"name": "FRED BAMLH0A0HYM2 高收益債選擇權調整利差", "url": FRED_URL + "BAMLH0A0HYM2"},
         {"name": "FRED UNRATE 失業率", "url": FRED_URL + "UNRATE"},
         {"name": "紐約聯準會殖利率曲線衰退機率模型（公式）", "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"},
@@ -113,12 +114,19 @@ def main():
     th = ">0.5 綠；0～0.5 黃；<0 紅"
     t10y3m = []
     try:
-        t10y3m = C.fred("T10Y3M", start2y)
+        try:  # 先用財政部官方殖利率曲線（10 Yr − 3 Mo），抓不到才退回 FRED T10Y3M
+            t10y3m, t_src = C.treasury_spread("10 Yr", "3 Mo", start2y), "美國財政部殖利率曲線 10 年 − 3 個月"
+            if not t10y3m:
+                raise RuntimeError("財政部沒有資料")
+        except Exception as e1:
+            problems_t = "財政部殖利率抓不到，改用 FRED：%s" % e1
+            t10y3m, t_src = C.fred("T10Y3M", start2y), "FRED T10Y3M"
+            problems.append(problems_t)
         d, v = t10y3m[-1]
-        items["t10y3m"] = item("10 年減 3 個月利差", v, d, 0 if v > 0.5 else (1 if v >= 0 else 2), th, "FRED T10Y3M",
+        items["t10y3m"] = item("10 年減 3 個月利差", v, d, 0 if v > 0.5 else (1 if v >= 0 else 2), th, t_src,
                                {"unit": "百分點"})
     except Exception as e:
-        items["t10y3m"] = missing("10 年減 3 個月利差", th, "FRED T10Y3M", "抓取失敗 %s" % e, problems, "t10y3m")
+        items["t10y3m"] = missing("10 年減 3 個月利差", th, "財政部／FRED T10Y3M", "抓取失敗 %s" % e, problems, "t10y3m")
 
     # 4) 高收益債利差
     th = "<4 綠；4～5.5 黃；>5.5 紅"
@@ -141,9 +149,9 @@ def main():
         avg = sum(months[m]) / len(months[m])
         p = phi(-0.5333 - 0.6330 * avg) * 100
         items["recession_prob"] = item("12 個月衰退機率", round(p, 1), m, 0 if p < 20 else (1 if p <= 35 else 2), th,
-                                       "依 FRED T10Y3M 計算", {"unit": "%", "t10y3m_month_avg": round(avg, 3)})
+                                       "依 10 年減 3 個月利差計算", {"unit": "%", "t10y3m_month_avg": round(avg, 3)})
     else:
-        items["recession_prob"] = missing("12 個月衰退機率", th, "依 FRED T10Y3M 計算", "沒有完整月份的 T10Y3M", problems, "recession_prob")
+        items["recession_prob"] = missing("12 個月衰退機率", th, "依 10 年減 3 個月利差計算", "沒有完整月份的 T10Y3M", problems, "recession_prob")
 
     # 6) Sahm 規則
     th = "近 3 月平均失業率 − 前 12 個月中最低的 3 月平均；<0.3 綠；0.3～0.5 黃；≥0.5 紅"

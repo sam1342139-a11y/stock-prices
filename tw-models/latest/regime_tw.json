@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18 19:55:15",
+ "generated_at_utc": "2026-12-21 19:53:59",
  "problems": [],
  "sources": [
   {
@@ -15,8 +15,8 @@
    "url": "https://api.twelvedata.com/time_series"
   }
  ],
- "date": "2026-12-17",
- "total": 8,
+ "date": "2026-12-18",
+ "total": 7,
  "max_total": 10,
  "overall_light": "紅",
  "overall_light_rule": "總分 0～2 綠、3～5 黃、6 以上紅（與參考水位同一組級距）",
@@ -33,52 +33,52 @@
    "name": "加權指數 vs 200 日均線",
    "score": 2,
    "color": "紅",
-   "value": -9.18,
-   "date": "2026-12-17",
+   "value": -8.81,
+   "date": "2026-12-18",
    "threshold": "綠：在 200 日均線之上且均線上升（20 日內上升超過 0.1%）；黃：在均線之上但走平或下降，或低於均線 0～3%；紅：低於均線超過 3%",
-   "taiex": 38267.2,
-   "ma200": 42135.14,
-   "ma200_20d_change_pct": 1.52
+   "taiex": 38437.4,
+   "ma200": 42150.25,
+   "ma200_20d_change_pct": 1.5
   },
   "foreign_20d": {
    "name": "外資近 20 日累計買賣超",
    "score": 2,
    "color": "紅",
-   "value": -3859.1,
-   "date": "2026-12-17",
+   "value": -3556.3,
+   "date": "2026-12-18",
    "threshold": "綠：> 0；黃：-1650 億～0；紅：< -1650 億（門檻由 2019–2023 第 10 百分位校正）",
    "unit": "億元"
   },
   "margin_vs_index": {
    "name": "融資近 20 日變化 vs 指數",
-   "score": 1,
-   "color": "黃",
-   "value": -12.35,
-   "date": "2026-12-17",
+   "score": 0,
+   "color": "綠",
+   "value": -3.05,
+   "date": "2026-12-18",
    "threshold": "紅：指數跌且融資增加；綠：指數漲且融資增加不超過 2%；其餘（兩者同向等）黃",
-   "index_20d_pct": -0.42
+   "index_20d_pct": 6.67
   },
   "usdtwd_20d": {
    "name": "美元兌台幣近 20 日",
    "score": 1,
    "color": "黃",
-   "value": 0.45,
-   "date": "2026-12-16",
+   "value": 0.33,
+   "date": "2026-12-17",
    "threshold": "綠：台幣升值超過 1%（美元兌台幣下跌）；黃：±1% 內；紅：台幣貶值超過 1%",
-   "usdtwd": 33.1228
+   "usdtwd": 33.1201
   },
   "soxx_ma200": {
    "name": "SOXX vs 200 日均線",
    "score": 2,
    "color": "紅",
-   "value": -15.74,
-   "date": "2026-12-16",
+   "value": -8.49,
+   "date": "2026-12-17",
    "threshold": "綠：高於 200 日均線超過 2%；黃：均線上下 2% 內；紅：低於均線超過 2%",
-   "soxx": 136.84,
-   "ma200": 162.4
+   "soxx": 148.78,
+   "ma200": 162.58
   }
  },
  "footer": "模型依公開資料與固定規則產生，回測不代表未來，非投資建議。",
  "stale_days": 0,
- "latest_trading_day": "2026-12-17"
+ "latest_trading_day": "2026-12-18"
 }

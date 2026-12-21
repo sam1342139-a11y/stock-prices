@@ -18,25 +18,44 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # backup run: skip when today's (Taiwan date) feeds are already saved on the LATEST main
+      # (a queued run checks out the old commit it was triggered on, so fetch main first)
+      - name: already saved today?
+        id: check
+        run: |
+          git fetch -q --depth=50 origin main
+          TODAY=$(TZ=Asia/Taipei date +%F)
+          LAST=$(TZ=Asia/Taipei git log FETCH_HEAD -1 --grep='^update fcn feeds$' --date=format-local:%F --format=%cd)
+          echo "Taiwan today=$TODAY, last saved=$LAST"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "already saved today: skip"
+          fi
       - name: news headlines
+        if: steps.check.outputs.skip != 'true'
         continue-on-error: true
         run: python3 news/fetch_news.py
       - name: earnings calendar
+        if: steps.check.outputs.skip != 'true'
         continue-on-error: true
+        timeout-minutes: 20
         run: python3 earnings/fetch_calendar.py
       - name: Taiwan financials
+        if: steps.check.outputs.skip != 'true'
         continue-on-error: true
         run: python3 earnings/tw_financials.py
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
       - name: save result
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "data-bot"
           git config user.email "bot@users.noreply.github.com"
           git add news/raw.json news/tw_stocks.json earnings/calendar.json earnings/tw_financials.json || true
           git commit -m "update fcn feeds" || exit 0
+          # on conflict (main got newer feeds meanwhile): abort cleanly, retry keeping THIS run's newer files
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep $((i * 10))
           done
           exit 1

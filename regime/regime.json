@@ -1,6 +1,11 @@
 {
- "generated_at_utc": "2026-12-17 07:48:44",
- "problems": [],
+ "generated_at_utc": "2026-12-19 07:00:25",
+ "problems": [
+  "10 年減 3 個月利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663599&#46;21c5675f\n<P>https&#58;&#",
+  "高收益債利差：抓取失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663607&#46;21c578b8\n<P>https&#58;&#",
+  "12 個月衰退機率：沒有完整月份的 T10Y3M",
+  "Sahm 規則：計算失敗 HTTP 403：<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7542117&#46;1797663616&#46;21c589d8\n<P>https&#58;&#"
+ ],
  "sources": [
   {
    "name": "CBOE VIX 每日收盤歷史檔",
@@ -31,94 +36,87 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2026-12-17",
- "total": 3,
+ "date_tw": "2026-12-19",
+ "total": 1,
  "level": "綠",
- "max_possible": 14,
- "items_scored": 7,
+ "max_possible": 6,
+ "items_scored": 3,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-16",
+ "compared_with": "2026-12-18",
  "turned_yellow": [],
  "turned_red": [],
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 23.77,
-   "date": "2026-12-16",
-   "score": 1,
-   "color": "黃",
+   "value": 17.39,
+   "date": "2026-12-18",
+   "score": 0,
+   "color": "綠",
    "threshold": "<18 綠；18～25 黃；>25 紅",
    "source": "CBOE 官方 VIX 每日收盤"
   },
   "spy_ma200": {
    "name": "SPY 相對 200 日均線",
-   "value": -5.35,
-   "date": "2026-12-16",
-   "score": 2,
-   "color": "紅",
+   "value": -1.15,
+   "date": "2026-12-18",
+   "score": 1,
+   "color": "黃",
    "threshold": "綠：在均線之上且均線上升；黃：在均線之上但均線走平或下降，或低於均線 0～3%；紅：低於均線超過 3%（均線上升 = 200 日均線比 20 個交易日前高 0.1% 以上）",
    "source": "Twelve Data SPY",
    "unit": "%（SPY 高於均線的幅度）",
-   "spy": 696.15002,
-   "ma200": 735.48,
-   "ma200_20d_change_pct": 0.43,
+   "spy": 727.39001,
+   "ma200": 735.88,
+   "ma200_20d_change_pct": 0.44,
    "ma200_rising": true
   },
   "t10y3m": {
    "name": "10 年減 3 個月利差",
-   "value": 0.51,
-   "date": "2026-12-16",
-   "score": 0,
-   "color": "綠",
+   "value": null,
+   "date": null,
+   "score": null,
+   "color": null,
    "threshold": ">0.5 綠；0～0.5 黃；<0 紅",
-   "source": "FRED T10Y3M",
-   "unit": "百分點"
+   "source": "FRED T10Y3M"
   },
   "hy_spread": {
    "name": "高收益債利差",
-   "value": 3.91,
-   "date": "2026-12-15",
-   "score": 0,
-   "color": "綠",
+   "value": null,
+   "date": null,
+   "score": null,
+   "color": null,
    "threshold": "<4 綠；4～5.5 黃；>5.5 紅",
-   "source": "FRED BAMLH0A0HYM2",
-   "unit": "百分點"
+   "source": "FRED BAMLH0A0HYM2"
   },
   "recession_prob": {
    "name": "12 個月衰退機率",
-   "value": 16.9,
-   "date": "2026-11",
-   "score": 0,
-   "color": "綠",
+   "value": null,
+   "date": null,
+   "score": null,
+   "color": null,
    "threshold": "P = Φ(−0.5333 − 0.6330 × T10Y3M 月平均)；<20% 綠；20～35% 黃；>35% 紅",
-   "source": "依 FRED T10Y3M 計算",
-   "unit": "%",
-   "t10y3m_month_avg": 0.673
+   "source": "依 FRED T10Y3M 計算"
   },
   "sahm": {
    "name": "Sahm 規則",
-   "value": -0.03,
-   "date": "2026-11",
-   "score": 0,
-   "color": "綠",
+   "value": null,
+   "date": null,
+   "score": null,
+   "color": null,
    "threshold": "近 3 月平均失業率 − 前 12 個月中最低的 3 月平均；<0.3 綠；0.3～0.5 黃；≥0.5 紅",
-   "source": "FRED UNRATE",
-   "unit": "百分點",
-   "unrate_3m_avg": 4.1,
-   "prior_12m_low": 4.13
+   "source": "FRED UNRATE"
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": 1.69,
-   "date": "2026-12-16",
+   "value": 6.21,
+   "date": "2026-12-18",
    "score": 0,
    "color": "綠",
    "threshold": "SOXX 20 日報酬 − SPY 20 日報酬；>0 綠；−5%～0 黃；<−5% 紅",
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
-   "soxx_20d_pct": -3.27,
-   "spy_20d_pct": -4.95,
-   "from": "2026-11-17"
+   "soxx_20d_pct": 7.82,
+   "spy_20d_pct": 1.61,
+   "from": "2026-11-19"
   }
  }
 }

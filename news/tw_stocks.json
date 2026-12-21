@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19 23:53:05",
+ "generated_at_utc": "2026-12-21 00:24:22",
  "problems": [],
  "sources": [
   {
@@ -413,14 +413,7 @@
     "published_tw": "2026-12-14 12:10"
    }
   ],
-  "2884": [
-   {
-    "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至44元，幅度約3.3%",
-    "url": "https://news.cnyes.com/news/id/6692350",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-14 08:10"
-   }
-  ],
+  "2884": [],
   "2892": [],
   "2880": [
    {
@@ -459,6 +452,12 @@
    }
   ],
   "1303": [
+   {
+    "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+    "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-20 19:30"
+   },
    {
     "title": "國光生CDMO業務帶動全年有望轉盈 明年東南亞市場可期",
     "url": "https://news.cnyes.com/news/id/6698231",
@@ -517,15 +516,27 @@
     "url": "https://news.cnyes.com/news/id/6695098",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-16 17:07"
-   },
-   {
-    "title": "美國資安推進後量子密碼 集邦點名智邦、中磊、合勤控等臺系網通廠受惠升級潮",
-    "url": "https://news.cnyes.com/news/id/6691309",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-13 08:30"
    }
   ],
   "2357": [
+   {
+    "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
+    "url": "https://news.cnyes.com/news/id/6699826",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-21 05:10"
+   },
+   {
+    "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+    "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-20 19:30"
+   },
+   {
+    "title": "〈華碩歲末派對〉董座施崇棠力挺黃仁勳為其抱屈 談輝達伺服器租賃傳聞對台廠影響有限",
+    "url": "https://news.cnyes.com/news/id/6699714",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-20 17:36"
+   },
    {
     "title": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
     "url": "https://news.cnyes.com/news/id/6698260",
@@ -589,6 +600,12 @@
   "3034": [],
   "3231": [
    {
+    "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
+    "url": "https://news.cnyes.com/news/id/6699826",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-21 05:10"
+   },
+   {
     "title": "緯創砸逾百億擴建新竹廠　布局美墨越產能",
     "url": "https://www.cna.com.tw/news/afe/202612180291.aspx",
     "source": "中央社 財經",
@@ -627,12 +644,6 @@
     "url": "https://news.cnyes.com/news/id/6684681",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-16 12:36"
-   },
-   {
-    "title": "鉅亨速報 - Factset 最新調查：緯穎(6669-TW)EPS預估上修至137.78元，預估目標價為2600元",
-    "url": "https://news.cnyes.com/news/id/6692351",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-14 08:10"
    }
   ],
   "0050": []

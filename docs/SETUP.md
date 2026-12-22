@@ -38,7 +38,7 @@
 
 ### 晨間補跑（外部定時服務觸發，2026-12-15 起）
 GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整批沒觸發，所以早上改由**外部定時服務（cron-job.org）**呼叫 `morning-kick` 工作流程；GitHub 內建排程保留當備援（重複執行沒關係，資料已新會自動略過）。
-- `update-fcn-feeds-test`（測試版，2026-12-21）：重現 update-fcn-feeds 備援那次存檔衝突，測試三個修法（當天已存過就跳過、衝突時中止後保留本次新檔重試、法說會行事曆步驟上限 20 分鐘）。只在推送 `RUN_FEEDS_TEST` 或手動時執行，不推送、不改 main；使用者同意後才改正式版
+- `update-fcn-feeds`（2026-12-21 修正，測試版 `update-fcn-feeds-test` 已驗證）：①備援那次先抓最新 main，當天（台灣日期）已存過就跳過；②存檔衝突時先中止、再保留這次的新檔重試（之前 12/18～12/21 備援都因衝突失敗寄信）；③法說會行事曆步驟最多 20 分鐘；④Nasdaq 財報日曆連續 3 天抓不到就其餘日期跳過並寫進 problems（12/18 起 Nasdaq 對 GitHub 一直逾時，原本會空等約 4 小時；美股財報日期要另找來源）。測試版只在推送 `RUN_FEEDS_TEST` 或手動時執行，不推送、不改 main
 - `morning-kick`（`lib/morning_kick.py`）：檢查 `latest.json`、`macro/macro.json`、`fx/position.json`、`regime/regime.json` 是否在今天台灣 05:00 之後更新過；沒有的依序觸發 update-prices → update-macro → update-fx → update-regime（一個跑完再下一個，避免撞 Twelve Data 每分鐘額度）。最後檢查 `latest.json` 是否 `complete` 且資料日＝前一個美股交易日（跳過週末與 NYSE 休市日，休市日清單在程式裡，每年底要補下一年），不是就寄信提醒。手動執行可勾「force」全部重跑。不寫入任何檔案。
 - 外部服務設定（只做一次，權杖不放進存放庫）：
   1. GitHub → 右上頭像 → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token：Repository access 選 **Only select repositories → stock-prices**；Permissions → Repository permissions → **Actions: Read and write**（其他都不要開）；期限建議 1 年，到期前要換新。

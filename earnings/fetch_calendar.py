@@ -46,14 +46,20 @@ def us_entries(symbols, problems):
     """Scan Nasdaq daily calendars; keep rows for our symbols."""
     found = {}
     today = tw_today()
+    fails = 0  # consecutive failures; Nasdaq has timed out from GitHub since 2026-12-18 (each day waited ~4.6 min)
     for k in range(-BACK - 1, AHEAD + 1):
         d = today + datetime.timedelta(days=k)
         if d.weekday() >= 5:
             continue
         try:
-            js = json.loads(get(NASDAQ % d.isoformat(), headers={"Accept": "application/json"}))
+            js = json.loads(get(NASDAQ % d.isoformat(), headers={"Accept": "application/json"}, timeout=30))
+            fails = 0
         except Exception as e:
             problems.append("Nasdaq 財報日曆 %s 讀取失敗：%s" % (d, e))
+            fails += 1
+            if fails >= 3:
+                problems.append("Nasdaq 財報日曆連續 3 天讀取失敗，其餘日期跳過（美股財報日期這次沒有更新）")
+                break
             continue
         for r in ((js.get("data") or {}).get("rows") or []):
             s = (r.get("symbol") or "").upper()

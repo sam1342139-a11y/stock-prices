@@ -20,7 +20,7 @@
 | `earnings/` | **法說會行事曆**（calendar.json）與**台股財報數字**（tw_financials.json）；追蹤清單 watchlist.json 可自行加代號，說明見 `docs/FCN_FEEDS.md` | 只改 watchlist.json |
 | `news/` | **新聞初篩**（raw.json）：每天早上的新聞標題清單，只存標題與連結 | ❌ 系統自動更新 |
 | `financials/` | **財報資料檔**（格式同 CoreWeave 圖表頁）：台股 `financials/tw/<代號>.json`，追蹤清單 watchlist.json；說明見 `docs/FINANCIALS.md` | 只改 watchlist.json |
-| `funds/` | **基金淨值**：`nav.json`（最新淨值與漲跌）、`history/`（每日淨值）；追蹤清單 `funds.json`（不放客戶資料） | 只改 funds.json |
+| `funds/` | **基金淨值**：`nav.json`（最新淨值、漲跌與推算年化配息率）、`history/`（每日淨值）；追蹤清單 `funds.json`（不放客戶資料） | 只改 funds.json |
 | `fcn/` | **FCN 晨間用資料**：`prices_checked.json`（收盤價檢查結果，晨間更新直接讀）、`splits.json`（拆合股永久紀錄）、`split_adjust.json`（拆股舊價→還原價換算表），說明見 `docs/FCN_FEEDS.md` | ❌ 系統自動更新 |
 | `fcn-monitor/` | **FCN 每日燈號監控**：算出每檔商品離敲出、敲入的距離，寄 Email 通知；商品條件存在 GitHub 密鑰，詳見資料夾內的 README | 要改請找 Claude |
 | `.github/workflows/fcn-monitor.yml` | FCN 燈號監控的自動排程（每日股價抓完後接著執行） | 要改請找 Claude |

@@ -2,7 +2,8 @@
 
 輸出：
 - funds/history/<代碼>.csv：完整每日淨值（date, nav）
-- funds/nav.json：每檔最新淨值、單日 / 近一個月 / 近三個月漲跌、近一年走勢
+- funds/nav.json：每檔最新淨值、單日 / 近一個月 / 近三個月漲跌、近一年走勢、
+  配息（國泰世華基金頁「近期配息紀錄」；推算年化配息率 = 當期配息率 × 每年次數，是推算值）
 抓不到就寫進 problems，不估算。只放公開的基金淨值，不放任何客戶資料。
 """
 import datetime, os, re, sys
@@ -39,9 +40,53 @@ def blackrock_history(f):
 CB_URL = "https://www.cathaybk.com.tw/cathaybk/personal/investment/fund/details/?fundid={code}"
 
 
+_CB_PAGES = {}
+
+
+def cathaybk_page(code):
+    if code not in _CB_PAGES:
+        _CB_PAGES[code] = C.http_get(CB_URL.format(code=code))
+    return _CB_PAGES[code]
+
+
+PER_YEAR = {"月配": 12, "季配": 4, "半年配": 2, "年配": 1}
+
+
+def cathaybk_dividends(f):
+    """國泰世華基金頁的「配息頻率」與「近期配息紀錄」（除息日、每單位配息、當期配息率）。
+    回傳要加進 nav.json 的欄位；頁面沒有配息紀錄就是不配息。"""
+    import html as H
+    t = cathaybk_page(f["code"])
+    if f["isin"] not in t:
+        raise RuntimeError("國泰世華基金頁找不到 ISIN %s" % f["isin"])
+    s = re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)
+    s = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", s)))
+    m = re.search(r"配息頻率 (\S+)", s)
+    freq = m.group(1) if m else None
+    i = s.find("近期配息紀錄")
+    recs = re.findall(r"(\d{4})/(\d\d)/(\d\d) (\d{4})/(\d\d)/(\d\d) ([\d.]+) ([\d.]+)%", s[i:i + 4000]) if i >= 0 else []
+    recs = [("%s-%s-%s" % r[3:6], float(r[6]), float(r[7])) for r in recs]
+    year = str(C.tw_today().year)
+    recent = recs and recs[0][0] >= (C.tw_today() - datetime.timedelta(days=400)).isoformat()
+    if freq not in PER_YEAR or not recent:
+        return {"div_freq": "不配息"}
+    n = PER_YEAR[freq]
+    ytd = [r for r in recs if r[0].startswith(year)]
+    return {
+        "div_freq": freq,
+        "div_last_exdate": recs[0][0],
+        "div_last_amount": recs[0][1],
+        "div_last_rate_pct": recs[0][2],
+        "div_annualized_est_pct": round(recs[0][2] * n, 2),
+        "div_ytd_count": len(ytd),
+        "div_ytd_avg_annualized_est_pct": round(sum(r[2] for r in ytd) / len(ytd) * n, 2) if ytd else None,
+        "div_history": [list(r) for r in recs[:24]],
+    }
+
+
 def cathaybk_history(f):
     """國泰世華官網基金明細頁：頁面內嵌近 3 個月每日淨值（Nav3M），先核對 ISIN。"""
-    t = C.http_get(CB_URL.format(code=f["code"]))
+    t = cathaybk_page(f["code"])
     if f["isin"] not in t:
         raise RuntimeError("國泰世華基金頁找不到 ISIN %s，可能代碼對到別的基金" % f["isin"])
     m = re.search(r"var Nav3M\s*=\s*(\[.*?\]);", t, re.S)
@@ -82,6 +127,7 @@ def main():
     for f in cfg["funds"]:
         rec = {k: f[k] for k in ("code", "isin", "name", "currency", "group")}
         rec["held"] = f.get("group") == "holding" or bool(f.get("held"))
+        rec["core"] = f.get("group") == "core" or bool(f.get("core"))
         old = {r["date"]: float(r["nav"]) for r in C.read_csv("funds/history/%s.csv" % f["code"])}
         try:
             if f["source"] == "blackrock_tw":
@@ -121,6 +167,10 @@ def main():
             rec[key] = pct(last_v, b[1]) if b else None
         start = (ld - datetime.timedelta(days=365)).isoformat()
         rec["history_1y"] = [[d, v] for d, v in hist if d >= start]
+        try:
+            rec.update(cathaybk_dividends(f))
+        except Exception as e:
+            problems.append("%s：配息資料抓不到（%s），配息欄位不確定" % (f["code"], e))
         funds.append(rec)
     C.write_json("funds/nav.json", {"funds": funds}, problems, sources)
     print("funds:", [(r["code"], r.get("latest_date"), r.get("latest_nav")) for r in funds])

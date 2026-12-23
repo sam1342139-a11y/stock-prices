@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22 21:53:29",
+ "generated_at_utc": "2026-12-23 01:52:00",
  "problems": [],
  "sources": [
   {
@@ -12,142 +12,142 @@
   "USD_TWD": {
    "name": "美元兌台幣",
    "pair": "USD/TWD",
-   "latest": 33.0424,
-   "date": "2026-12-21",
+   "latest": 33.1238,
+   "date": "2026-12-22",
    "windows": {
     "1y": {
-     "from": "2025-12-21",
-     "percentile": 96.2,
+     "from": "2025-12-22",
+     "percentile": 99.6,
      "high": 33.1867,
      "low": 31.2586,
-     "mean": 31.9441,
-     "n": 261
+     "mean": 31.9486,
+     "n": 262
     },
     "3y": {
-     "from": "2023-12-21",
-     "percentile": 97.2,
+     "from": "2023-12-22",
+     "percentile": 99.1,
      "high": 33.2588,
      "low": 28.899,
-     "mean": 31.7353,
+     "mean": 31.7377,
      "n": 783
     },
     "5y": {
-     "from": "2021-12-21",
-     "percentile": 98.3,
+     "from": "2021-12-22",
+     "percentile": 99.5,
      "high": 33.2588,
      "low": 27.508,
-     "mean": 31.2105,
+     "mean": 31.2145,
      "n": 1305
     }
    },
-   "change_20d_pct": 0.72,
-   "change_60d_pct": 3.94,
-   "summary": "美元兌台幣 目前 33.0424，在近 3 年第 97 百分位（偏高）"
+   "change_20d_pct": 0.44,
+   "change_60d_pct": 4.1,
+   "summary": "美元兌台幣 目前 33.1238，在近 3 年第 99 百分位（偏高）"
   },
   "AUD_TWD": {
    "name": "澳幣兌台幣",
    "pair": "AUD/TWD",
-   "latest": 21.4497,
-   "date": "2026-12-21",
+   "latest": 21.5433,
+   "date": "2026-12-22",
    "windows": {
     "1y": {
-     "from": "2025-12-21",
-     "percentile": 11.1,
+     "from": "2025-12-22",
+     "percentile": 11.8,
      "high": 23.03,
      "low": 20.9081,
-     "mean": 22.2655,
-     "n": 261
+     "mean": 22.2627,
+     "n": 262
     },
     "3y": {
-     "from": "2023-12-21",
-     "percentile": 59.5,
+     "from": "2023-12-22",
+     "percentile": 62.8,
      "high": 23.03,
      "low": 18.842,
-     "mean": 21.1757,
+     "mean": 21.1762,
      "n": 783
     },
     "5y": {
-     "from": "2021-12-21",
-     "percentile": 73.9,
+     "from": "2021-12-22",
+     "percentile": 76.9,
      "high": 23.03,
      "low": 18.842,
-     "mean": 20.9694,
+     "mean": 20.9706,
      "n": 1305
     }
    },
-   "change_20d_pct": -1.32,
-   "change_60d_pct": -3.85,
-   "summary": "澳幣兌台幣 目前 21.4497，在近 3 年第 60 百分位（中間）"
+   "change_20d_pct": -1.63,
+   "change_60d_pct": -3.1,
+   "summary": "澳幣兌台幣 目前 21.5433，在近 3 年第 63 百分位（略高）"
   },
   "JPY100_TWD": {
    "name": "100 日圓兌台幣",
    "pair": "100 JPY/TWD",
-   "latest": 20.444,
-   "date": "2026-12-21",
+   "latest": 20.488,
+   "date": "2026-12-22",
    "windows": {
     "1y": {
-     "from": "2025-12-21",
-     "percentile": 76.2,
+     "from": "2025-12-22",
+     "percentile": 80.9,
      "high": 20.924,
      "low": 19.56,
-     "mean": 20.1402,
-     "n": 261
+     "mean": 20.1416,
+     "n": 262
     },
     "3y": {
-     "from": "2023-12-21",
-     "percentile": 44.3,
+     "from": "2023-12-22",
+     "percentile": 47.1,
      "high": 22.79,
      "low": 19.53,
-     "mean": 20.7002,
+     "mean": 20.6983,
      "n": 783
     },
     "5y": {
-     "from": "2021-12-21",
-     "percentile": 26.6,
+     "from": "2021-12-22",
+     "percentile": 28.3,
      "high": 24.52,
      "low": 19.53,
-     "mean": 21.4183,
+     "mean": 21.4153,
      "n": 1305
     }
    },
-   "change_20d_pct": -0.94,
-   "change_60d_pct": 1.21,
-   "summary": "100 日圓兌台幣 目前 20.444，在近 3 年第 44 百分位（中間）"
+   "change_20d_pct": -1.08,
+   "change_60d_pct": 1.27,
+   "summary": "100 日圓兌台幣 目前 20.488，在近 3 年第 47 百分位（中間）"
   },
   "AUD_USD": {
    "name": "澳幣兌美元",
    "pair": "AUD/USD",
-   "latest": 0.6492,
-   "date": "2026-12-21",
+   "latest": 0.6504,
+   "date": "2026-12-22",
    "windows": {
     "1y": {
-     "from": "2025-12-21",
-     "percentile": 2.3,
+     "from": "2025-12-22",
+     "percentile": 2.7,
      "high": 0.7258,
      "low": 0.6385,
-     "mean": 0.6972,
-     "n": 261
+     "mean": 0.697,
+     "n": 262
     },
     "3y": {
-     "from": "2023-12-21",
-     "percentile": 23.4,
+     "from": "2023-12-22",
+     "percentile": 26.6,
      "high": 0.7258,
      "low": 0.5962,
      "mean": 0.6674,
      "n": 783
     },
     "5y": {
-     "from": "2021-12-21",
-     "percentile": 21.1,
+     "from": "2021-12-22",
+     "percentile": 23.5,
      "high": 0.7579,
      "low": 0.5962,
-     "mean": 0.6726,
+     "mean": 0.6725,
      "n": 1305
     }
    },
-   "change_20d_pct": -2.04,
-   "change_60d_pct": -7.48,
-   "summary": "澳幣兌美元 目前 0.6492，在近 3 年第 23 百分位（略低）"
+   "change_20d_pct": -2.06,
+   "change_60d_pct": -6.91,
+   "summary": "澳幣兌美元 目前 0.6504，在近 3 年第 27 百分位（略低）"
   }
  }
 }

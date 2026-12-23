@@ -1,10 +1,107 @@
 {
- "_note": "追蹤的基金清單（只放公開的基金資料，不放客戶、單位數、金額）。source: blackrock_tw = 貝萊德台灣官網淨值下載檔；pending = 來源還沒決定",
+ "_note": "追蹤的基金清單（只放公開的基金資料，不放客戶、單位數、金額）。group: holding = 有客戶持有；core = 國泰世華主軸基金（2026-12-22 版）。source: blackrock_tw = 貝萊德台灣官網歷史淨值下載檔；cathaybk = 國泰世華官網基金頁（近 3 個月每日淨值，之後每天累積）",
  "funds": [
-  {"code": "0040B002", "isin": "LU2776654258", "name": "貝萊德全球智慧數據股票入息基金 Hedged B6 日圓穩定月配息", "currency": "JPY",
-   "source": "blackrock_tw", "blackrock_id": "336567",
-   "blackrock_file": "BGF-Systematic-Global-Equity-High-Income-Fund-B6-JPY-Hedged_fund"},
-  {"code": "0084B010", "isin": "IE000BQM68H1", "name": "PIMCO 收益增長基金 BM 穩定月收息 美元", "currency": "USD",
-   "source": "pending"}
+  {
+   "code": "0040B002",
+   "isin": "LU2776654258",
+   "name": "貝萊德全球智慧數據股票入息基金 Hedged B6 日圓穩定月配息",
+   "currency": "JPY",
+   "source": "blackrock_tw",
+   "blackrock_id": "336567",
+   "blackrock_file": "BGF-Systematic-Global-Equity-High-Income-Fund-B6-JPY-Hedged_fund",
+   "group": "holding"
+  },
+  {
+   "code": "0084B010",
+   "isin": "IE000BQM68H1",
+   "name": "PIMCO 收益增長基金 BM 穩定月收息 美元",
+   "currency": "USD",
+   "source": "cathaybk",
+   "group": "holding"
+  },
+  {
+   "code": "10350137",
+   "isin": "TW000T3795D3",
+   "name": "國泰環球策略收益債券基金 A 不配息 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "00400211",
+   "isin": "LU0278466700",
+   "name": "貝萊德環球債券機會基金 A2 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "blackrock_tw",
+   "blackrock_id": "228362",
+   "blackrock_file": "BGF-Global-Bond-Opportunities-A2-USD_fund"
+  },
+  {
+   "code": "00010036",
+   "isin": "LU0815074496",
+   "name": "摩根多重收益基金 A 股 美元對沖 每月派息",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "00400200",
+   "isin": "LU2496683389",
+   "name": "貝萊德智慧數據收益成長基金 A2 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "blackrock_tw",
+   "blackrock_id": "329164",
+   "blackrock_file": "BGF-Systematic-Global-Income-Growth-A2-USD_fund"
+  },
+  {
+   "code": "00840042",
+   "isin": "IE000ITXATA3",
+   "name": "PIMCO 收益增長基金 M 級 累積",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "00040123",
+   "isin": "LU1992135399",
+   "name": "安聯智慧城市收益基金 AT 累積 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "00580088",
+   "isin": "LU1439781847",
+   "name": "摩根士丹利美國關鍵股票基金 A 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "10480038",
+   "isin": "TW000T5011A9",
+   "name": "路博邁台日雙星基金 T 累積 台幣",
+   "currency": "TWD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "10350112",
+   "isin": "TW000T3786A8",
+   "name": "國泰台灣高股息基金 A 不配息 台幣",
+   "currency": "TWD",
+   "group": "core",
+   "source": "cathaybk"
+  },
+  {
+   "code": "10350060",
+   "isin": "TW000T3769C0",
+   "name": "國泰亞太入息平衡基金 A 不配息 美元",
+   "currency": "USD",
+   "group": "core",
+   "source": "cathaybk"
+  }
  ]
 }

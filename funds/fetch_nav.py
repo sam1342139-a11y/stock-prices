@@ -36,6 +36,31 @@ def blackrock_history(f):
     return out
 
 
+CB_URL = "https://www.cathaybk.com.tw/cathaybk/personal/investment/fund/details/?fundid={code}"
+
+
+def cathaybk_history(f):
+    """國泰世華官網基金明細頁：頁面內嵌近 3 個月每日淨值（Nav3M），先核對 ISIN。"""
+    t = C.http_get(CB_URL.format(code=f["code"]))
+    if f["isin"] not in t:
+        raise RuntimeError("國泰世華基金頁找不到 ISIN %s，可能代碼對到別的基金" % f["isin"])
+    m = re.search(r"var Nav3M\s*=\s*(\[.*?\]);", t, re.S)
+    if not m:
+        raise RuntimeError("國泰世華基金頁沒有淨值資料（Nav3M）")
+    import json
+    series = [s for s in json.loads(m.group(1)) if s.get("id") == f["code"]]
+    if not series:
+        raise RuntimeError("國泰世華基金頁的淨值資料不是這檔基金")
+    out = {}
+    for ms, nav in series[0]["data"]:
+        if nav and nav > 0:
+            d = datetime.datetime.fromtimestamp(ms / 1000, datetime.timezone.utc).date()
+            out[d.isoformat()] = float(nav)
+    if not out:
+        raise RuntimeError("國泰世華基金頁的淨值資料是空的")
+    return out
+
+
 def pct(a, b):
     return round((a / b - 1) * 100, 2) if b else None
 
@@ -55,15 +80,19 @@ def main():
     cfg = C.read_json("funds/funds.json", {"funds": []})
     problems, sources, funds = [], [], []
     for f in cfg["funds"]:
-        rec = {k: f[k] for k in ("code", "isin", "name", "currency")}
+        rec = {k: f[k] for k in ("code", "isin", "name", "currency", "group")}
         old = {r["date"]: float(r["nav"]) for r in C.read_csv("funds/history/%s.csv" % f["code"])}
         try:
             if f["source"] == "blackrock_tw":
                 new = blackrock_history(f)
                 rec["source"] = "貝萊德台灣官網 歷史淨值下載檔"
                 sources.append("貝萊德台灣官網 www.blackrock.com/tw（%s）" % f["code"])
+            elif f["source"] == "cathaybk":
+                new = cathaybk_history(f)
+                rec["source"] = "國泰世華官網基金頁（近 3 個月每日淨值）"
+                sources.append("國泰世華官網基金頁 www.cathaybk.com.tw（%s）" % f["code"])
             else:
-                raise RuntimeError("淨值來源還沒決定（投信官網擋自動讀取），不確定")
+                raise RuntimeError("淨值來源還沒決定，不確定")
         except Exception as e:
             problems.append("%s %s：抓不到淨值（%s）" % (f["code"], f["name"], e))
             new = {}

@@ -1,0 +1,32 @@
+name: update-fund-nav
+# 每天抓追蹤基金的每日淨值（投信官網）-> funds/nav.json、funds/history/*.csv
+# 台灣時間 07:05（主）、15:35、19:35（官網當天稍晚才更新，補抓）；只放公開淨值，不放客戶資料
+on:
+  schedule:
+    - cron: '5 23 * * 0-4'
+    - cron: '35 7 * * 1-5'
+    - cron: '35 11 * * 1-5'
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 funds/fetch_nav.py
+      - name: save result
+        run: |
+          git config user.name "fund-nav-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add funds/nav.json funds/history
+          git commit -m "update fund nav" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null
+            sleep $((i * 10))
+          done
+          exit 1

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22 02:41:46",
+ "generated_at_utc": "2026-12-23 01:25:03",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,30 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
+    "url": "https://www.cna.com.tw/news/afe/202612230013.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-23 07:51"
+   },
+   {
+    "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
+    "url": "https://news.cnyes.com/news/id/6701855",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-23 05:10"
+   },
+   {
+    "title": "三大法人計賣超台股191億元 外資反手摜殺台積電提款逾百億元",
+    "url": "https://news.cnyes.com/news/id/6701605",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 16:54"
+   },
+   {
+    "title": "美晶片3法強制裝GPS追蹤？經部急拋4點定錨台積電等大廠：守法規不踩紅線",
+    "url": "https://news.cnyes.com/news/id/6701499",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 14:29"
+   },
    {
     "title": "台股早盤跌逾500點　台積電跌35元",
     "url": "https://www.cna.com.tw/news/afe/202612220026.aspx",
@@ -145,27 +169,15 @@
     "url": "https://news.cnyes.com/news/id/6694886",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-16 09:32"
-   },
-   {
-    "title": "〈台股盤後〉台積電跌50元退守2,000元 電金通殺大盤挫926點守3萬6",
-    "url": "https://news.cnyes.com/news/id/6694216",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 15:57"
-   },
-   {
-    "title": "台股量縮退守36000點　台積電撐住2000元大關",
-    "url": "https://www.cna.com.tw/news/afe/202612150167.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-15 14:59"
-   },
-   {
-    "title": "〈房產〉CBRE：全台工業地產交易熱超乎預期 台積電、日月光是大買家",
-    "url": "https://news.cnyes.com/news/id/6693957",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 11:56"
    }
   ],
   "2454": [
+   {
+    "title": "【別再只盯輝達！】ASIC超車GPU！聯發科、世芯、創意三大天王，誰是2027最大贏家？",
+    "url": "https://news.cnyes.com/news/id/6702193",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-23 08:50"
+   },
    {
     "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
     "url": "https://news.cnyes.com/news/id/6699990",
@@ -174,6 +186,24 @@
    }
   ],
   "2317": [
+   {
+    "title": "鴻海子公司處分FSK全數股權　處分利益約6.4億元",
+    "url": "https://www.cna.com.tw/news/afe/202612220287.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-22 20:21"
+   },
+   {
+    "title": "SK Networks收購FSK L&S 鴻海子公司出清持股獲利6.4億元",
+    "url": "https://news.cnyes.com/news/id/6701763",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 20:08"
+   },
+   {
+    "title": "鴻海攜旗下廣宇結盟川崎重工 在台成立合資公司攻AI機器人",
+    "url": "https://news.cnyes.com/news/id/6701550",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 16:26"
+   },
    {
     "title": "鴻海首度前進CES 展出AI與電動車垂直整合技術",
     "url": "https://news.cnyes.com/news/id/6700406",
@@ -221,12 +251,6 @@
     "url": "https://news.cnyes.com/news/id/6695179",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-16 21:13"
-   },
-   {
-    "title": "鴻海首獲穆迪A2信用評等 展望「穩定」",
-    "url": "https://news.cnyes.com/news/id/6694154",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 15:06"
    }
   ],
   "2382": [
@@ -289,6 +313,12 @@
   ],
   "2308": [
    {
+    "title": "台達電品牌價值10.61億美元、成長幅度37% 雙創歷年最佳",
+    "url": "https://news.cnyes.com/news/id/6701741",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 19:50"
+   },
+   {
     "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
     "url": "https://news.cnyes.com/news/id/6699990",
     "source": "鉅亨網 台股",
@@ -297,38 +327,19 @@
   ],
   "2412": [
    {
-    "title": "中華電信以IOWN榮獲2026世界通訊大獎「基礎建設獎」金獎「以光代電」打破跨國AI算力疆界",
-    "url": "https://news.cnyes.com/news/id/6684684",
+    "title": "中華電信簡志誠：AI降低駭客攻擊門檻但也可用來防禦 零信任與PQC成未來趨勢",
+    "url": "https://news.cnyes.com/news/id/6701522",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 18:48"
+    "published_tw": "2026-12-22 15:03"
    }
   ],
-  "2881": [
-   {
-    "title": "〈台股盤前要聞〉富邦金11月所得稅費用高獲利僅2.2億元、國泰台大估明年GDP成長5.1%",
-    "url": "https://news.cnyes.com/news/id/6684586",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-16 05:10"
-   },
-   {
-    "title": "富邦金11月僅賺2.2億元有原因！前11月保留盈餘影響數達2663億元、每股18.73元",
-    "url": "https://news.cnyes.com/news/id/6694409",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 17:51"
-   }
-  ],
+  "2881": [],
   "2882": [
    {
     "title": "〈國泰金經濟調查〉景氣樂觀情緒降溫 逾半民眾估年終獎金領1至3個月",
     "url": "https://news.cnyes.com/news/id/6700083",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-21 09:45"
-   },
-   {
-    "title": "國泰金上修台灣經濟成長率預測值至13.1%　估央行17日可能升息半碼",
-    "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-15 16:35"
    }
   ],
   "2891": [
@@ -417,7 +428,14 @@
     "published_tw": "2026-12-16 17:59"
    }
   ],
-  "2886": [],
+  "2886": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：兆豐金(2886-TW)目標價調降至50.2元，幅度約4.56%",
+    "url": "https://news.cnyes.com/news/id/6702162",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-23 08:10"
+   }
+  ],
   "2884": [],
   "2892": [],
   "2880": [
@@ -452,6 +470,12 @@
   ],
   "1303": [
    {
+    "title": "漢達宣布HND-039商業化策略 美國市場自行銷售、東南亞與台灣授權友華",
+    "url": "https://news.cnyes.com/news/id/6701706",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-23 08:12"
+   },
+   {
     "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
     "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
     "source": "中央社 財經",
@@ -483,12 +507,6 @@
     "url": "https://news.cnyes.com/news/id/6696137",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-17 08:10"
-   },
-   {
-    "title": "《價值型投資 最新產業研究報告》國巨 (2327-TW)、華新科 (2492-TW) AI高規電容仍緊，缺貨延伸到部分通用品",
-    "url": "https://news.cnyes.com/news/id/6694174",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-15 15:05"
    }
   ],
   "2345": [
@@ -566,6 +584,12 @@
    }
   ],
   "2395": [
+   {
+    "title": "研華品牌價值首度突破10億美元 創歷史新高年增22%",
+    "url": "https://news.cnyes.com/news/id/6701359",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-22 11:36"
+   },
    {
     "title": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
     "url": "https://news.cnyes.com/news/id/6699239",

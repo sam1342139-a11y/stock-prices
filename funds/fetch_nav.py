@@ -81,6 +81,7 @@ def main():
     problems, sources, funds = [], [], []
     for f in cfg["funds"]:
         rec = {k: f[k] for k in ("code", "isin", "name", "currency", "group")}
+        rec["held"] = f.get("group") == "holding" or bool(f.get("held"))
         old = {r["date"]: float(r["nav"]) for r in C.read_csv("funds/history/%s.csv" % f["code"])}
         try:
             if f["source"] == "blackrock_tw":

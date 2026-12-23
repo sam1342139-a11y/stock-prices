@@ -1,0 +1,10 @@
+{
+ "_note": "追蹤的基金清單（只放公開的基金資料，不放客戶、單位數、金額）。source: blackrock_tw = 貝萊德台灣官網淨值下載檔；pending = 來源還沒決定",
+ "funds": [
+  {"code": "0040B002", "isin": "LU2776654258", "name": "貝萊德全球智慧數據股票入息基金 Hedged B6 日圓穩定月配息", "currency": "JPY",
+   "source": "blackrock_tw", "blackrock_id": "336567",
+   "blackrock_file": "BGF-Systematic-Global-Equity-High-Income-Fund-B6-JPY-Hedged_fund"},
+  {"code": "0084B010", "isin": "IE000BQM68H1", "name": "PIMCO 收益增長基金 BM 穩定月收息 美元", "currency": "USD",
+   "source": "pending"}
+ ]
+}

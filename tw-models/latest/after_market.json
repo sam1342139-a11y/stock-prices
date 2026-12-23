@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22 20:56:22",
+ "generated_at_utc": "2026-12-23 17:29:48",
  "problems": [],
  "sources": [
   {
@@ -7,206 +7,206 @@
    "url": "https://openapi.twse.com.tw/"
   }
  ],
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "taiex": {
-  "close": 39520.7,
-  "change_pct": 2.82
+  "close": 38667.5,
+  "change_pct": -2.16
  },
  "institutional": {
   "foreign": {
-   "today_yi": 505.6,
-   "sum5_yi": 527.9,
-   "sum20_yi": -2761.2,
-   "streak_days": 2
+   "today_yi": -158.1,
+   "sum5_yi": 459.5,
+   "sum20_yi": -2415.4,
+   "streak_days": -1
   },
   "trust": {
-   "today_yi": 41.8,
-   "sum5_yi": 39.2,
-   "sum20_yi": 1374.1,
-   "streak_days": 1
+   "today_yi": -20.6,
+   "sum5_yi": 217.3,
+   "sum20_yi": 1255.9,
+   "streak_days": -1
   },
   "dealer": {
-   "today_yi": 97.8,
-   "sum5_yi": 211.7,
-   "sum20_yi": -705.5,
-   "streak_days": 6
+   "today_yi": 0.1,
+   "sum5_yi": 206.4,
+   "sum20_yi": 104.8,
+   "streak_days": 7
   },
   "total": {
-   "today_yi": 645.2,
-   "sum5_yi": 778.7,
-   "sum20_yi": -2092.7
+   "today_yi": -178.6,
+   "sum5_yi": 883.3,
+   "sum20_yi": -1054.7
   }
  },
  "margin": {
-  "balance_yi": 4240.1,
-  "change_yi": 20.4,
-  "change_pct": 0.48,
-  "change20_pct": -2.26,
-  "index_change20_pct": 7.36
+  "balance_yi": 4243.3,
+  "change_yi": 3.3,
+  "change_pct": 0.08,
+  "change20_pct": -6.43,
+  "index_change20_pct": -3.63
  },
  "top": {
   "foreign_buy": [
    {
     "rank": 1,
-    "code": "2330",
-    "name": "台積電",
-    "close": 2195.0,
-    "lots": 6389,
-    "amt_yi": 140.2
+    "code": "2891",
+    "name": "中信金",
+    "close": 55.1,
+    "lots": 99682,
+    "amt_yi": 54.9
    },
    {
     "rank": 2,
-    "code": "2454",
-    "name": "聯發科",
-    "close": 3830.0,
-    "lots": 2063,
-    "amt_yi": 79.0
+    "code": "2880",
+    "name": "華南金",
+    "close": 34.8,
+    "lots": 115246,
+    "amt_yi": 40.1
    },
    {
     "rank": 3,
-    "code": "1303",
-    "name": "南亞",
-    "close": 201.0,
-    "lots": 33138,
-    "amt_yi": 66.6
+    "code": "2379",
+    "name": "瑞昱",
+    "close": 850.0,
+    "lots": 4210,
+    "amt_yi": 35.8
    },
    {
     "rank": 4,
-    "code": "2891",
-    "name": "中信金",
-    "close": 55.3,
-    "lots": 99626,
-    "amt_yi": 55.1
+    "code": "2886",
+    "name": "兆豐金",
+    "close": 42.2,
+    "lots": 83777,
+    "amt_yi": 35.4
    },
    {
     "rank": 5,
-    "code": "2880",
-    "name": "華南金",
-    "close": 36.0,
-    "lots": 121207,
-    "amt_yi": 43.6
+    "code": "1303",
+    "name": "南亞",
+    "close": 191.0,
+    "lots": 18285,
+    "amt_yi": 34.9
    },
    {
     "rank": 6,
-    "code": "2886",
-    "name": "兆豐金",
-    "close": 44.35,
-    "lots": 95251,
-    "amt_yi": 42.2
+    "code": "2454",
+    "name": "聯發科",
+    "close": 3730.0,
+    "lots": 558,
+    "amt_yi": 20.8
    },
    {
     "rank": 7,
-    "code": "3711",
-    "name": "日月光投控",
-    "close": 548.0,
-    "lots": 7397,
-    "amt_yi": 40.5
+    "code": "2383",
+    "name": "台光電",
+    "close": 3390.0,
+    "lots": 475,
+    "amt_yi": 16.1
    },
    {
     "rank": 8,
-    "code": "2535",
-    "name": "達欣工",
-    "close": 90.6,
-    "lots": 35587,
-    "amt_yi": 32.2
+    "code": "6526",
+    "name": "達發",
+    "close": 925.0,
+    "lots": 1582,
+    "amt_yi": 14.6
    },
    {
     "rank": 9,
-    "code": "6285",
-    "name": "啟碁",
-    "close": 277.0,
-    "lots": 8679,
-    "amt_yi": 24.0
+    "code": "2618",
+    "name": "長榮航",
+    "close": 46.75,
+    "lots": 23542,
+    "amt_yi": 11.0
    },
    {
     "rank": 10,
-    "code": "3443",
-    "name": "創意",
-    "close": 6800.0,
-    "lots": 207,
-    "amt_yi": 14.1
+    "code": "2344",
+    "name": "華邦電",
+    "close": 104.0,
+    "lots": 10355,
+    "amt_yi": 10.8
    }
   ],
   "foreign_sell": [
    {
     "rank": 1,
-    "code": "6669",
-    "name": "緯穎",
-    "close": 1675.0,
-    "lots": -4052,
-    "amt_yi": -67.9
+    "code": "2330",
+    "name": "台積電",
+    "close": 2145.0,
+    "lots": -6570,
+    "amt_yi": -140.9
    },
    {
     "rank": 2,
-    "code": "2382",
-    "name": "廣達",
-    "close": 285.5,
-    "lots": -13309,
-    "amt_yi": -38.0
+    "code": "6669",
+    "name": "緯穎",
+    "close": 1625.0,
+    "lots": -3195,
+    "amt_yi": -51.9
    },
    {
     "rank": 3,
-    "code": "6213",
-    "name": "聯茂",
-    "close": 458.5,
-    "lots": -4754,
-    "amt_yi": -21.8
+    "code": "2382",
+    "name": "廣達",
+    "close": 286.5,
+    "lots": -12523,
+    "amt_yi": -35.9
    },
    {
     "rank": 4,
-    "code": "3036",
-    "name": "文曄",
-    "close": 188.5,
-    "lots": -11325,
-    "amt_yi": -21.3
+    "code": "3037",
+    "name": "欣興",
+    "close": 586.0,
+    "lots": -5726,
+    "amt_yi": -33.6
    },
    {
     "rank": 5,
     "code": "2408",
     "name": "南亞科",
-    "close": 299.5,
-    "lots": -5521,
-    "amt_yi": -16.5
+    "close": 288.5,
+    "lots": -11610,
+    "amt_yi": -33.5
    },
    {
     "rank": 6,
-    "code": "3702",
-    "name": "大聯大",
-    "close": 86.1,
-    "lots": -18085,
-    "amt_yi": -15.6
+    "code": "2303",
+    "name": "聯電",
+    "close": 85.9,
+    "lots": -25166,
+    "amt_yi": -21.6
    },
    {
     "rank": 7,
-    "code": "2301",
-    "name": "光寶科",
-    "close": 215.5,
-    "lots": -6877,
-    "amt_yi": -14.8
+    "code": "2317",
+    "name": "鴻海",
+    "close": 225.5,
+    "lots": -8239,
+    "amt_yi": -18.6
    },
    {
     "rank": 8,
-    "code": "2313",
-    "name": "華通",
-    "close": 180.0,
-    "lots": -8122,
-    "amt_yi": -14.6
+    "code": "6505",
+    "name": "台塑化",
+    "close": 73.7,
+    "lots": -24424,
+    "amt_yi": -18.0
    },
    {
     "rank": 9,
-    "code": "6505",
-    "name": "台塑化",
-    "close": 73.0,
-    "lots": -20040,
-    "amt_yi": -14.6
+    "code": "2301",
+    "name": "光寶科",
+    "close": 211.0,
+    "lots": -8436,
+    "amt_yi": -17.8
    },
    {
     "rank": 10,
-    "code": "2303",
-    "name": "聯電",
-    "close": 88.6,
-    "lots": -15729,
-    "amt_yi": -13.9
+    "code": "3702",
+    "name": "大聯大",
+    "close": 85.7,
+    "lots": -16439,
+    "amt_yi": -14.1
    }
   ],
   "trust_buy": [
@@ -214,81 +214,81 @@
     "rank": 1,
     "code": "6669",
     "name": "緯穎",
-    "close": 1675.0,
-    "lots": 4896,
-    "amt_yi": 82.0
+    "close": 1625.0,
+    "lots": 3739,
+    "amt_yi": 60.8
    },
    {
     "rank": 2,
     "code": "2382",
     "name": "廣達",
-    "close": 285.5,
-    "lots": 15910,
-    "amt_yi": 45.4
+    "close": 286.5,
+    "lots": 15485,
+    "amt_yi": 44.4
    },
    {
     "rank": 3,
-    "code": "2303",
-    "name": "聯電",
-    "close": 88.6,
-    "lots": 27729,
-    "amt_yi": 24.6
+    "code": "2408",
+    "name": "南亞科",
+    "close": 288.5,
+    "lots": 9306,
+    "amt_yi": 26.8
    },
    {
     "rank": 4,
     "code": "2317",
     "name": "鴻海",
-    "close": 228.0,
-    "lots": 10793,
-    "amt_yi": 24.6
+    "close": 225.5,
+    "lots": 10348,
+    "amt_yi": 23.3
    },
    {
     "rank": 5,
-    "code": "2408",
-    "name": "南亞科",
-    "close": 299.5,
-    "lots": 7812,
-    "amt_yi": 23.4
+    "code": "6505",
+    "name": "台塑化",
+    "close": 73.7,
+    "lots": 26301,
+    "amt_yi": 19.4
    },
    {
     "rank": 6,
-    "code": "2451",
-    "name": "創見",
-    "close": 280.5,
-    "lots": 7025,
-    "amt_yi": 19.7
+    "code": "3036",
+    "name": "文曄",
+    "close": 191.5,
+    "lots": 8840,
+    "amt_yi": 16.9
    },
    {
     "rank": 7,
-    "code": "3036",
-    "name": "文曄",
-    "close": 188.5,
-    "lots": 10418,
-    "amt_yi": 19.6
+    "code": "2301",
+    "name": "光寶科",
+    "close": 211.0,
+    "lots": 7754,
+    "amt_yi": 16.4
    },
    {
     "rank": 8,
-    "code": "6505",
-    "name": "台塑化",
-    "close": 73.0,
-    "lots": 25505,
-    "amt_yi": 18.6
+    "code": "2451",
+    "name": "創見",
+    "close": 287.5,
+    "lots": 5158,
+    "amt_yi": 14.8
    },
    {
     "rank": 9,
-    "code": "2301",
-    "name": "光寶科",
-    "close": 215.5,
-    "lots": 7277,
-    "amt_yi": 15.7
+    "code": "3661",
+    "name": "世芯-KY",
+    "close": 4665.0,
+    "lots": 312,
+    "amt_yi": 14.6
    },
    {
     "rank": 10,
-    "code": "6285",
-    "name": "啟碁",
-    "close": 277.0,
-    "lots": 5479,
-    "amt_yi": 15.2
+    "code": "3702",
+    "name": "大聯大",
+    "close": 85.7,
+    "lots": 15944,
+    "amt_yi": 13.7
    }
   ],
   "trust_sell": [
@@ -296,81 +296,81 @@
     "rank": 1,
     "code": "2891",
     "name": "中信金",
-    "close": 55.3,
-    "lots": -127973,
-    "amt_yi": -70.8
+    "close": 55.1,
+    "lots": -142946,
+    "amt_yi": -78.8
    },
    {
     "rank": 2,
-    "code": "1303",
-    "name": "南亞",
-    "close": 201.0,
-    "lots": -28485,
-    "amt_yi": -57.3
+    "code": "2880",
+    "name": "華南金",
+    "close": 34.8,
+    "lots": -143524,
+    "amt_yi": -49.9
    },
    {
     "rank": 3,
-    "code": "2880",
-    "name": "華南金",
-    "close": 36.0,
-    "lots": -145482,
-    "amt_yi": -52.4
+    "code": "1303",
+    "name": "南亞",
+    "close": 191.0,
+    "lots": -23736,
+    "amt_yi": -45.3
    },
    {
     "rank": 4,
     "code": "2886",
     "name": "兆豐金",
-    "close": 44.35,
-    "lots": -110024,
-    "amt_yi": -48.8
+    "close": 42.2,
+    "lots": -107450,
+    "amt_yi": -45.3
    },
    {
     "rank": 5,
-    "code": "2379",
-    "name": "瑞昱",
-    "close": 773.0,
-    "lots": -2620,
-    "amt_yi": -20.3
+    "code": "2383",
+    "name": "台光電",
+    "close": 3390.0,
+    "lots": -749,
+    "amt_yi": -25.4
    },
    {
     "rank": 6,
-    "code": "3711",
-    "name": "日月光投控",
-    "close": 548.0,
-    "lots": -3598,
-    "amt_yi": -19.7
+    "code": "2345",
+    "name": "智邦",
+    "close": 1660.0,
+    "lots": -1454,
+    "amt_yi": -24.1
    },
    {
     "rank": 7,
-    "code": "2890",
-    "name": "永豐金",
-    "close": 34.05,
-    "lots": -42331,
-    "amt_yi": -14.4
+    "code": "3037",
+    "name": "欣興",
+    "close": 586.0,
+    "lots": -2730,
+    "amt_yi": -16.0
    },
    {
     "rank": 8,
     "code": "2618",
     "name": "長榮航",
-    "close": 47.65,
-    "lots": -24333,
-    "amt_yi": -11.6
+    "close": 46.75,
+    "lots": -29382,
+    "amt_yi": -13.7
    },
    {
     "rank": 9,
-    "code": "2881",
-    "name": "富邦金",
-    "close": 129.5,
-    "lots": -8495,
-    "amt_yi": -11.0
+    "code": "2454",
+    "name": "聯發科",
+    "close": 3730.0,
+    "lots": -358,
+    "amt_yi": -13.3
    },
    {
     "rank": 10,
-    "code": "4958",
-    "name": "臻鼎-KY",
-    "close": 295.0,
-    "lots": -3258,
-    "amt_yi": -9.6
+    "code": "2890",
+    "name": "永豐金",
+    "close": 32.5,
+    "lots": -38852,
+    "amt_yi": -12.6
    }
   ]
  },

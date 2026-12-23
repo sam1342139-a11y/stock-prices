@@ -1,5 +1,6 @@
 name: update-fund-nav
-# 每天抓追蹤基金的每日淨值（投信官網）-> funds/nav.json、funds/history/*.csv
+# 每天抓追蹤基金的每日淨值與配息（投信官網、國泰世華基金頁）-> funds/nav.json、funds/history/*.csv
+# 以及國外債券參考報價（國泰世華）-> bonds/quotes.json
 # 台灣時間 07:05（主）、15:35、19:35（官網當天稍晚才更新，補抓）；只放公開淨值，不放客戶資料
 on:
   schedule:
@@ -18,12 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 funds/fetch_nav.py
+      - run: python3 bonds/fetch_quotes.py
       - name: save result
         run: |
           git config user.name "fund-nav-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add funds/nav.json funds/history
-          git commit -m "update fund nav" || exit 0
+          git add funds/nav.json funds/history bonds/quotes.json
+          git commit -m "update fund nav and bond quotes" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase -X theirs origin main && git push && exit 0
             git rebase --abort 2>/dev/null

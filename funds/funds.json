@@ -1,5 +1,5 @@
 {
- "_note": "追蹤的基金清單（只放公開的基金資料，不放客戶、單位數、金額）。group: holding = 有客戶持有；core = 國泰世華主軸基金（2026-12-22 版），held: true = 主軸基金裡也有客戶持有。source: blackrock_tw = 貝萊德台灣官網歷史淨值下載檔；cathaybk = 國泰世華官網基金頁（近 3 個月每日淨值，之後每天累積）",
+ "_note": "追蹤的基金清單（只放公開的基金資料，不放客戶、單位數、金額）。group: holding = 有客戶持有；core = 國泰世華主軸基金（2026-12-22 版），held: true = 主軸基金裡也有客戶持有；core: true = 持有區的基金也是主軸基金。source: blackrock_tw = 貝萊德台灣官網歷史淨值下載檔；cathaybk = 國泰世華官網基金頁（近 3 個月每日淨值，之後每天累積）",
  "funds": [
   {
    "code": "0040B002",
@@ -17,7 +17,8 @@
    "name": "PIMCO 收益增長基金 BM 穩定月收息 美元",
    "currency": "USD",
    "source": "cathaybk",
-   "group": "holding"
+   "group": "holding",
+   "core": true
   },
   {
    "code": "00020163",
@@ -52,14 +53,12 @@
    "source": "cathaybk"
   },
   {
-   "code": "00400211",
-   "isin": "LU0278466700",
-   "name": "貝萊德環球債券機會基金 A2 美元",
+   "code": "00400208",
+   "isin": "LU1051767835",
+   "name": "貝萊德環球債券機會基金 A6 美元 穩定月配",
    "currency": "USD",
    "group": "core",
-   "source": "blackrock_tw",
-   "blackrock_id": "228362",
-   "blackrock_file": "BGF-Global-Bond-Opportunities-A2-USD_fund"
+   "source": "cathaybk"
   },
   {
    "code": "00010036",
@@ -70,19 +69,9 @@
    "source": "cathaybk"
   },
   {
-   "code": "00400200",
-   "isin": "LU2496683389",
-   "name": "貝萊德智慧數據收益成長基金 A2 美元",
-   "currency": "USD",
-   "group": "core",
-   "source": "blackrock_tw",
-   "blackrock_id": "329164",
-   "blackrock_file": "BGF-Systematic-Global-Income-Growth-A2-USD_fund"
-  },
-  {
-   "code": "00840042",
-   "isin": "IE000ITXATA3",
-   "name": "PIMCO 收益增長基金 M 級 累積",
+   "code": "00400201",
+   "isin": "LU2496683546",
+   "name": "貝萊德智慧數據收益成長基金 A6 美元 穩定月配",
    "currency": "USD",
    "group": "core",
    "source": "cathaybk"

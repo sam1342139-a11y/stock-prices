@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23 09:44:38",
+ "generated_at_utc": "2026-12-23 18:11:33",
  "problems": [],
  "sources": [
   "貝萊德台灣官網 www.blackrock.com/tw（0040B002）",
@@ -27,18 +27,14 @@
    "held": true,
    "core": false,
    "source": "貝萊德台灣官網 歷史淨值下載檔",
-   "latest_nav": 949.0,
-   "latest_date": "2026-12-22",
-   "chg_1d_pct": 0.21,
-   "prev_date": "2026-12-21",
-   "chg_1m_pct": -0.11,
-   "chg_3m_pct": -6.87,
-   "chg_1y_pct": -2.57,
+   "latest_nav": 954.0,
+   "latest_date": "2026-12-23",
+   "chg_1d_pct": 0.53,
+   "prev_date": "2026-12-22",
+   "chg_1m_pct": 0.21,
+   "chg_3m_pct": -5.92,
+   "chg_1y_pct": -2.45,
    "history_1y": [
-    [
-     "2025-12-22",
-     974.0
-    ],
     [
      "2025-12-23",
      978.0
@@ -1042,6 +1038,10 @@
     [
      "2026-12-22",
      949.0
+    ],
+    [
+     "2026-12-23",
+     954.0
     ]
    ],
    "div_freq": "月配",
@@ -2203,12 +2203,12 @@
    "held": true,
    "core": false,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 441.56,
-   "latest_date": "2026-12-22",
-   "chg_1d_pct": -4.08,
-   "prev_date": "2026-12-21",
-   "chg_1m_pct": 7.01,
-   "chg_3m_pct": -35.12,
+   "latest_nav": 409.38,
+   "latest_date": "2026-12-23",
+   "chg_1d_pct": -7.29,
+   "prev_date": "2026-12-22",
+   "chg_1m_pct": -4.34,
+   "chg_3m_pct": -40.32,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -2454,6 +2454,10 @@
     [
      "2026-12-22",
      441.56
+    ],
+    [
+     "2026-12-23",
+     409.38
     ]
    ],
    "div_freq": "不配息"
@@ -2467,12 +2471,12 @@
    "held": false,
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 9.5657,
-   "latest_date": "2026-12-21",
-   "chg_1d_pct": 0.0,
-   "prev_date": "2026-12-18",
-   "chg_1m_pct": 0.02,
-   "chg_3m_pct": null,
+   "latest_nav": 9.5628,
+   "latest_date": "2026-12-22",
+   "chg_1d_pct": -0.03,
+   "prev_date": "2026-12-21",
+   "chg_1m_pct": -0.01,
+   "chg_3m_pct": -2.41,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -2702,6 +2706,10 @@
     [
      "2026-12-21",
      9.5657
+    ],
+    [
+     "2026-12-22",
+     9.5628
     ]
    ],
    "div_freq": "不配息"
@@ -4504,9 +4512,9 @@
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
    "latest_nav": 17.25,
-   "latest_date": "2026-12-21",
-   "chg_1d_pct": 1.83,
-   "prev_date": "2026-12-18",
+   "latest_date": "2026-12-22",
+   "chg_1d_pct": 0.0,
+   "prev_date": "2026-12-21",
    "chg_1m_pct": 13.64,
    "chg_3m_pct": null,
    "chg_1y_pct": null,
@@ -4730,6 +4738,10 @@
     [
      "2026-12-21",
      17.25
+    ],
+    [
+     "2026-12-22",
+     17.25
     ]
    ],
    "div_freq": "不配息"
@@ -4743,12 +4755,12 @@
    "held": false,
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 62.96,
-   "latest_date": "2026-12-22",
-   "chg_1d_pct": -2.81,
-   "prev_date": "2026-12-21",
-   "chg_1m_pct": 10.2,
-   "chg_3m_pct": -28.58,
+   "latest_nav": 59.35,
+   "latest_date": "2026-12-23",
+   "chg_1d_pct": -5.73,
+   "prev_date": "2026-12-22",
+   "chg_1m_pct": -0.03,
+   "chg_3m_pct": -33.17,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -4994,6 +5006,10 @@
     [
      "2026-12-22",
      62.96
+    ],
+    [
+     "2026-12-23",
+     59.35
     ]
    ],
    "div_freq": "不配息"
@@ -5007,12 +5023,12 @@
    "held": false,
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 0.6967,
-   "latest_date": "2026-12-21",
-   "chg_1d_pct": 1.37,
-   "prev_date": "2026-12-18",
-   "chg_1m_pct": 3.66,
-   "chg_3m_pct": null,
+   "latest_nav": 0.687,
+   "latest_date": "2026-12-22",
+   "chg_1d_pct": -1.39,
+   "prev_date": "2026-12-21",
+   "chg_1m_pct": 2.22,
+   "chg_3m_pct": -21.79,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -5242,6 +5258,10 @@
     [
      "2026-12-21",
      0.6967
+    ],
+    [
+     "2026-12-22",
+     0.687
     ]
    ],
    "div_freq": "不配息"

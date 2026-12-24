@@ -9,8 +9,6 @@
 ⚠️ 本存放庫是公開的，GitHub Actions 的執行紀錄任何人都看得到，
    所以程式只在紀錄裡印出「幾檔商品、各燈號幾檔」，不印商品內容。
 
-同一個收盤日只寄一封（排程用 GitHub 快取記錄已寄過的收盤日）。
-
 本機測試（只印出信件內容、不寄信）：
     FCN_PRODUCTS="$(cat products.json)" python3 fcn-monitor/monitor.py --dry-run
 """
@@ -215,19 +213,8 @@ def send(subject, body, html=None):
         s.sendmail(user, to, msg.as_string())
 
 
-def latest_asof(latest):
-    """燈號用的收盤日：當天沒抓齊時退回最近一個完整交易日（與 main 相同規則）。"""
-    if not (latest.get("prices") or {}) and latest.get("history"):
-        return max(latest["history"])
-    return latest.get("asof")
-
-
 def main():
     dry = "--dry-run" in sys.argv
-    if "--print-asof" in sys.argv:  # 給排程判斷「這個收盤日寄過沒」用，不需要密鑰
-        with open(os.path.join(ROOT, "latest.json"), encoding="utf-8") as f:
-            print("asof=%s" % latest_asof(json.load(f)))
-        return
     raw = os.environ.get("FCN_PRODUCTS", "").strip()
     if not raw:
         print("沒有設定 FCN_PRODUCTS，略過")

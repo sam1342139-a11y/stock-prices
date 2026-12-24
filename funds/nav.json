@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24 03:11:22",
+ "generated_at_utc": "2026-12-24 15:01:54",
  "problems": [],
  "sources": [
   "貝萊德台灣官網 www.blackrock.com/tw（0040B002）",
@@ -2215,12 +2215,12 @@
    "held": true,
    "core": false,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 409.38,
-   "latest_date": "2026-12-23",
-   "chg_1d_pct": -7.29,
-   "prev_date": "2026-12-22",
-   "chg_1m_pct": -4.34,
-   "chg_3m_pct": -40.32,
+   "latest_nav": 424.12,
+   "latest_date": "2026-12-24",
+   "chg_1d_pct": 3.6,
+   "prev_date": "2026-12-23",
+   "chg_1m_pct": -8.98,
+   "chg_3m_pct": -38.33,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -2470,6 +2470,10 @@
     [
      "2026-12-23",
      409.38
+    ],
+    [
+     "2026-12-24",
+     424.12
     ]
    ],
    "div_freq": "不配息"
@@ -2483,12 +2487,12 @@
    "held": false,
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 9.5628,
-   "latest_date": "2026-12-22",
-   "chg_1d_pct": -0.03,
-   "prev_date": "2026-12-21",
-   "chg_1m_pct": -0.01,
-   "chg_3m_pct": -2.41,
+   "latest_nav": 9.5621,
+   "latest_date": "2026-12-23",
+   "chg_1d_pct": -0.01,
+   "prev_date": "2026-12-22",
+   "chg_1m_pct": -0.2,
+   "chg_3m_pct": -1.78,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -2722,6 +2726,10 @@
     [
      "2026-12-22",
      9.5628
+    ],
+    [
+     "2026-12-23",
+     9.5621
     ]
    ],
    "div_freq": "不配息"
@@ -5055,12 +5063,12 @@
    "held": false,
    "core": true,
    "source": "國泰世華官網基金頁（近 3 個月每日淨值）",
-   "latest_nav": 0.687,
-   "latest_date": "2026-12-22",
-   "chg_1d_pct": -1.39,
-   "prev_date": "2026-12-21",
-   "chg_1m_pct": 2.22,
-   "chg_3m_pct": -21.79,
+   "latest_nav": 0.6824,
+   "latest_date": "2026-12-23",
+   "chg_1d_pct": -0.67,
+   "prev_date": "2026-12-22",
+   "chg_1m_pct": 1.53,
+   "chg_3m_pct": -22.19,
    "chg_1y_pct": null,
    "history_1y": [
     [
@@ -5294,6 +5302,10 @@
     [
      "2026-12-22",
      0.687
+    ],
+    [
+     "2026-12-23",
+     0.6824
     ]
    ],
    "div_freq": "不配息"

@@ -19,7 +19,7 @@
 | 功能 | 執行時間（台灣） | 程式 | 輸出 |
 |---|---|---|---|
 | 每日美股收盤價 | 週二～六 05:45（06:45、09:15 備援，美股收盤後已有完整資料就略過） | `fetch_prices.py` | `latest.json`（26 檔） |
-| FCN 燈號監控 | 股價抓完後自動接著執行 | `fcn-monitor/monitor.py` | 寄 Email |
+| FCN 燈號監控 | 股價抓完後自動接著執行（同一收盤日只寄一封） | `fcn-monitor/monitor.py` | 寄 Email |
 | 總經數據 | 週二～六 05:50（06:50、09:25 備援） | `macro/fetch_macro.py` | `macro/macro.json` |
 | 總經儀表板（FCN「總經」分頁） | 同上，接在總經數據後面 | `macro/fetch_dashboard.py` | `macro/dashboard.json` |
 | **匯率位置** | 週二～六 05:55（06:55、09:35 備援） | `fx/fetch_fx.py` | `fx/position.json`、`fx/history/*.csv` |
@@ -130,6 +130,7 @@ GitHub 內建排程（schedule）在 2026-12 多次延遲 12～15 小時或整�
 - 要使用者同意後，才把這一步加進晨間更新
 
 ### FCN 燈號監控（fcn-monitor/）
+- 同一個收盤日只寄一封：寄出後用 GitHub 快取記下 `fcn-mail-<收盤日>`，股價排程之後的備援／補跑再觸發時就略過；手動執行勾 force 才重寄（2026-12-24 起）
 - 商品條件放在 GitHub 密鑰 `FCN_PRODUCTS`（只有商品代號與條件，**不含客戶姓名**）
 - 燈號規則與「FCN 持股燈號追蹤」網頁一致（歐式 KI、到期停止監控、換股追蹤）
 - 商品有變動時：先更新燈號網頁，再請 Claude「同步 FCN 密鑰」，把產生的內容貼回 GitHub

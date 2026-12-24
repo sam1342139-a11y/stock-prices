@@ -1,13 +1,24 @@
 name: fcn-monitor
 # 每日股價（update-prices）跑完後自動執行，計算 FCN 燈號並寄 Email
+# 同一個收盤日只寄一封：寄出後在 GitHub 快取記下「fcn-mail-<收盤日>」，之後同一收盤日的執行就略過
+# （update-prices 有備援排程與補跑，一天會跑好幾次；手動執行時勾 force 才會重寄）
 # 商品條件與信箱設定都放在 GitHub 密鑰，不會出現在檔案或執行紀錄裡
 on:
   workflow_run:
     workflows: [update-prices]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      force:
+        description: '同一收盤日已寄過也再寄一次'
+        type: boolean
+        default: false
+concurrency:
+  group: fcn-monitor
+  cancel-in-progress: false
 permissions:
   contents: read
+  actions: write
 jobs:
   monitor:
     runs-on: ubuntu-latest
@@ -15,9 +26,31 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: which close date
+        id: asof
+        run: python3 fcn-monitor/monitor.py --print-asof >> "$GITHUB_OUTPUT"
+      - name: already mailed for this close date?
+        id: sent
+        uses: actions/cache/restore@v4
+        with:
+          path: .fcn-mail-sent
+          key: fcn-mail-${{ steps.asof.outputs.asof }}
+          lookup-only: true
+      - name: skip note
+        if: steps.sent.outputs.cache-hit == 'true' && !inputs.force
+        run: echo "收盤日 ${{ steps.asof.outputs.asof }} 已寄過，略過"
       - run: python3 fcn-monitor/monitor.py
+        if: steps.sent.outputs.cache-hit != 'true' || inputs.force
         env:
           FCN_PRODUCTS: ${{ secrets.FCN_PRODUCTS }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+      - name: remember mailed
+        if: steps.sent.outputs.cache-hit != 'true'
+        run: echo "${{ steps.asof.outputs.asof }}" > .fcn-mail-sent
+      - uses: actions/cache/save@v4
+        if: steps.sent.outputs.cache-hit != 'true'
+        with:
+          path: .fcn-mail-sent
+          key: fcn-mail-${{ steps.asof.outputs.asof }}

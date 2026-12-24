@@ -7,7 +7,8 @@
 | `monitor.py` | 計算燈號並寄信的程式 |
 
 ## 什麼時候執行
-每日股價（`update-prices`）抓完後**自動接著執行**，大約台灣時間週二到週六早上 06:35。
+**2026-12-24 起停止自動寄信**：燈號改由晨間簡報每天提供一次。程式與密鑰都保留，需要時可手動執行（Actions → fcn-monitor → Run workflow）；要恢復自動寄信，把 `.github/workflows/fcn-monitor.yml` 裡註解掉的 `workflow_run` 三行加回去。
+（原本是每日股價 `update-prices` 跑完後自動接著執行。）
 排程設定在 `.github/workflows/fcn-monitor.yml`。
 想立刻手動執行：GitHub 上方點 **Actions** → **fcn-monitor** → **Run workflow**。
 

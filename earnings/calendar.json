@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24 01:35:23",
+ "generated_at_utc": "2026-12-25 01:27:16",
  "problems": [
   "Nasdaq 財報日曆 2026-12-21 讀取失敗：https://api.nasdaq.com/api/calendar/earnings：TimeoutError",
   "Nasdaq 財報日曆 2026-12-22 讀取失敗：https://api.nasdaq.com/api/calendar/earnings：TimeoutError",
@@ -24,11 +24,9 @@
   "SNDK：70 天內查不到財報或法說會日期（不估算）",
   "SPCX：70 天內查不到財報或法說會日期（不估算）",
   "TSLA：70 天內查不到財報或法說會日期（不估算）",
-  "TSM：70 天內查不到財報或法說會日期（不估算）",
   "ENTG：70 天內查不到財報或法說會日期（不估算）",
   "NBIS：70 天內查不到財報或法說會日期（不估算）",
   "BE：70 天內查不到財報或法說會日期（不估算）",
-  "2330：70 天內查不到財報或法說會日期（不估算）",
   "2454：70 天內查不到財報或法說會日期（不估算）",
   "2382：70 天內查不到財報或法說會日期（不估算）",
   "2303：70 天內查不到財報或法說會日期（不估算）",
@@ -44,10 +42,23 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-24",
+ "today_tw": "2026-12-25",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
- "upcoming": [],
+ "upcoming": [
+  {
+   "ticker": "2330",
+   "name": "台積電",
+   "market": "台股",
+   "period": "2026Q4",
+   "event": "法說會",
+   "date": "2027-01-14",
+   "time": "14:00",
+   "confirmed": "公司已公告",
+   "detail": "台北文華東方酒店B2 文華廳 (台北市松山區敦化北路158號) (1)公布本公司2026年第4季財務報告及2027年第1季業績展望。(2)參加方式：請參見https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+   "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
+  }
+ ],
  "all": [
   {
    "ticker": "2454",
@@ -335,6 +346,18 @@
    "time": "09:00",
    "confirmed": "公司已公告",
    "detail": "晶華酒店 本公司受邀參加凱基證券所舉辦之2026年第四季投資論壇就本公司目前之營運概況，作回顧及展望說明",
+   "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
+  },
+  {
+   "ticker": "2330",
+   "name": "台積電",
+   "market": "台股",
+   "period": "2026Q4",
+   "event": "法說會",
+   "date": "2027-01-14",
+   "time": "14:00",
+   "confirmed": "公司已公告",
+   "detail": "台北文華東方酒店B2 文華廳 (台北市松山區敦化北路158號) (1)公布本公司2026年第4季財務報告及2027年第1季業績展望。(2)參加方式：請參見https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
    "source": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24 21:54:06",
+ "generated_at_utc": "2026-12-25 02:15:05",
  "problems": [],
  "sources": [
   {
@@ -56,14 +56,14 @@
   },
   "spy_ma200": {
    "name": "SPY 相對 200 日均線",
-   "value": 0.41,
+   "value": 0.43,
    "date": "2026-12-24",
    "score": 0,
    "color": "綠",
    "threshold": "綠：在均線之上且均線上升；黃：在均線之上但均線走平或下降，或低於均線 0～3%；紅：低於均線超過 3%（均線上升 = 200 日均線比 20 個交易日前高 0.1% 以上）",
    "source": "Twelve Data SPY",
    "unit": "%（SPY 高於均線的幅度）",
-   "spy": 740.08,
+   "spy": 740.22998,
    "ma200": 737.04,
    "ma200_20d_change_pct": 0.53,
    "ma200_rising": true
@@ -113,7 +113,7 @@
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": 7.51,
+   "value": 7.48,
    "date": "2026-12-24",
    "score": 0,
    "color": "綠",
@@ -121,7 +121,7 @@
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
    "soxx_20d_pct": 10.77,
-   "spy_20d_pct": 3.26,
+   "spy_20d_pct": 3.28,
    "from": "2026-11-25"
   }
  }

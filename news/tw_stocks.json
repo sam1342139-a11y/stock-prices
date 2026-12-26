@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25 01:21:30",
+ "generated_at_utc": "2026-12-26 01:12:02",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,18 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+    "url": "https://news.cnyes.com/news/id/6705051",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-25 21:35"
+   },
+   {
+    "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
+    "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-25 10:33"
+   },
    {
     "title": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？",
     "url": "https://news.cnyes.com/news/id/6703779",
@@ -143,12 +155,6 @@
     "url": "https://news.cnyes.com/news/id/6699990",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-21 08:36"
-   },
-   {
-    "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
-    "url": "https://news.cnyes.com/news/id/6698121",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 16:14"
    }
   ],
   "2382": [
@@ -177,14 +183,7 @@
     "published_tw": "2026-12-21 08:36"
    }
   ],
-  "2303": [
-   {
-    "title": "外資買超台股逾207億　敲進金融股、調節台塑聯電",
-    "url": "https://www.cna.com.tw/news/afe/202612180287.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-18 18:30"
-   }
-  ],
+  "2303": [],
   "2308": [
    {
     "title": "台達電品牌價值10.61億美元、成長幅度37% 雙創歷年最佳",
@@ -246,12 +245,6 @@
     "url": "https://news.cnyes.com/news/id/6698549",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-19 12:10"
-   },
-   {
-    "title": "外資翻多買超207億 敲進中信金14.5萬張 台指期空單卻增至10.4萬口",
-    "url": "https://news.cnyes.com/news/id/6698335",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 18:00"
    }
   ],
   "2886": [
@@ -312,12 +305,6 @@
     "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-20 19:30"
-   },
-   {
-    "title": "國光生CDMO業務帶動全年有望轉盈 明年東南亞市場可期",
-    "url": "https://news.cnyes.com/news/id/6698231",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 16:41"
    }
   ],
   "2002": [
@@ -345,6 +332,12 @@
   ],
   "2357": [
    {
+    "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
+    "url": "https://news.cnyes.com/news/id/6704491",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-26 09:00"
+   },
+   {
     "title": "華碩品牌價值33.6億美元13度奪台灣最佳國際品牌 四大事業群發力搶攻實體AI與伺服器商機",
     "url": "https://news.cnyes.com/news/id/6702545",
     "source": "鉅亨網 台股",
@@ -367,12 +360,6 @@
     "url": "https://news.cnyes.com/news/id/6699714",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-20 17:36"
-   },
-   {
-    "title": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
-    "url": "https://news.cnyes.com/news/id/6698260",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 17:17"
    }
   ],
   "2379": [],
@@ -426,24 +413,6 @@
     "url": "https://news.cnyes.com/news/id/6699826",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-21 05:10"
-   },
-   {
-    "title": "緯創砸逾百億擴建新竹廠　布局美墨越產能",
-    "url": "https://www.cna.com.tw/news/afe/202612180291.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-18 18:55"
-   },
-   {
-    "title": "緯創再擴大投資 斥資逾223億元同步擴充AI與網通產品產能",
-    "url": "https://news.cnyes.com/news/id/6698377",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 18:16"
-   },
-   {
-    "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
-    "url": "https://news.cnyes.com/news/id/6697864",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-18 10:40"
    }
   ],
   "3661": [],

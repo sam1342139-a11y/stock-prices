@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25 21:51:54",
+ "generated_at_utc": "2026-12-26 01:55:34",
  "problems": [],
  "sources": [
   {
@@ -22,7 +22,7 @@
  "status": "ok",
  "fail_reasons": [],
  "asof": "2026-12-24",
- "fetched_at_utc": "2026-12-25 21:44:17",
+ "fetched_at_utc": "2026-12-26 01:47:58",
  "compared_with": {
   "asof": "2026-12-23",
   "commit": "ea292f9"
@@ -1164,7 +1164,7 @@
  },
  "fx": {
   "date": "2026-12-26",
-  "time": "05:51:53",
+  "time": "09:55:34",
   "source": "國泰世華銀行 牌告匯率（即期買入）",
   "USD": 32.96,
   "AUD": 21.45,

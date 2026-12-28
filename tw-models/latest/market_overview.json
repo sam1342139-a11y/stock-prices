@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-28 21:00:32",
+ "generated_at_utc": "2026-12-28 23:31:49",
  "problems": [],
  "sources": [
   {
@@ -11,20 +11,20 @@
    "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
   }
  ],
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "index": {
-  "date": "2026-12-24",
-  "close": 38040.0,
+  "date": "2026-12-28",
+  "close": 37870.3,
   "ma60": {
    "label": "季線",
-   "value": 42644.99,
-   "gap_pct": -10.8,
+   "value": 42482.29,
+   "gap_pct": -10.86,
    "above": false
   },
   "ma240": {
    "label": "年線",
-   "value": 40515.84,
-   "gap_pct": -6.11,
+   "value": 40553.58,
+   "gap_pct": -6.62,
    "above": false
   }
  },
@@ -32,37 +32,33 @@
   "unit": "億元",
   "foreign": {
    "label": "外資",
-   "date": "2026-12-24",
-   "today": 253.0,
-   "sum_5d": 912.6,
-   "sum_20d": -329.7
+   "date": "2026-12-28",
+   "today": 17.1,
+   "sum_5d": 721.9,
+   "sum_20d": -16.4
   },
   "trust": {
    "label": "投信",
-   "date": "2026-12-24",
-   "today": -49.9,
-   "sum_5d": -134.6,
-   "sum_20d": 348.4
+   "date": "2026-12-28",
+   "today": 23.4,
+   "sum_5d": -100.4,
+   "sum_20d": 286.6
   },
   "margin": {
    "label": "融資餘額",
-   "date": "2026-12-24",
-   "balance": 4204.0,
-   "change_20d": -140.9,
-   "change_20d_pct": -3.24
+   "date": "2026-12-28",
+   "balance": 4177.3,
+   "change_20d": -124.4,
+   "change_20d_pct": -2.89
   }
  },
  "breadth": {
-  "date": "2026-12-24",
-  "stocks": 1079,
-  "above_ma20": 520,
-  "above_ma20_pct": 48.2,
-  "above_ma60_pct": 21.9,
+  "date": "2026-12-28",
+  "stocks": 1073,
+  "above_ma20": 441,
+  "above_ma20_pct": 41.1,
+  "above_ma60_pct": 19.5,
   "history_ma20_pct": [
-   {
-    "date": "2026-11-27",
-    "pct": 13.6
-   },
    {
     "date": "2026-11-30",
     "pct": 22.2
@@ -138,6 +134,10 @@
    {
     "date": "2026-12-24",
     "pct": 48.2
+   },
+   {
+    "date": "2026-12-28",
+    "pct": 41.1
    }
   ],
   "note": "上市普通股（tw-models 股票池，不含已下市、不含 0050），收盤價站上自己 20 日／60 日均線的比例（用還原價）"
@@ -146,36 +146,36 @@
   "light": "green",
   "label": "綠",
   "rule": "各檔落後最新台股交易日：全部 0～1 天綠、有 2～3 天黃、任一超過 3 天（或讀不到）紅",
-  "latest_trading_day": "2026-12-24",
+  "latest_trading_day": "2026-12-28",
   "files": [
    {
     "file": "tw-models/latest/swing.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    },
    {
     "file": "tw-models/latest/long.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    },
    {
     "file": "tw-models/latest/core_satellite.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    },
    {
     "file": "tw-models/latest/regime_tw.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    },
    {
     "file": "tw-models/paper/latest.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    },
    {
     "file": "tw-models/latest/after_market.json",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale_days": 0
    }
   ],

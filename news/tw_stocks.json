@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-27 00:51:25",
+ "generated_at_utc": "2026-12-28 01:07:09",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,12 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "中國晶片製造與台積電差距擴大至5至6年！中芯國際共同創辦人：設備出口限制成關鍵",
+    "url": "https://news.cnyes.com/news/id/6705442",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-27 20:10"
+   },
    {
     "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
     "url": "https://news.cnyes.com/news/id/6705051",
@@ -117,12 +123,6 @@
     "url": "https://news.cnyes.com/news/id/6702193",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-23 08:50"
-   },
-   {
-    "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
-    "url": "https://news.cnyes.com/news/id/6699990",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 08:36"
    }
   ],
   "2317": [
@@ -149,12 +149,6 @@
     "url": "https://news.cnyes.com/news/id/6700406",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-21 15:51"
-   },
-   {
-    "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
-    "url": "https://news.cnyes.com/news/id/6699990",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 08:36"
    }
   ],
   "2382": [
@@ -175,12 +169,6 @@
     "url": "https://www.cna.com.tw/news/afe/202612210297.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-21 22:00"
-   },
-   {
-    "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
-    "url": "https://news.cnyes.com/news/id/6699990",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 08:36"
    }
   ],
   "2303": [],
@@ -190,12 +178,6 @@
     "url": "https://news.cnyes.com/news/id/6701741",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-22 19:50"
-   },
-   {
-    "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎?",
-    "url": "https://news.cnyes.com/news/id/6699990",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 08:36"
    }
   ],
   "2412": [
@@ -263,6 +245,12 @@
   "5880": [],
   "1216": [
    {
+    "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
+    "url": "https://www.cna.com.tw/news/afe/202612270065.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-27 11:48"
+   },
+   {
     "title": "統一超動員近百家門市和千名人力 推7-11補給站搶跨年商機",
     "url": "https://news.cnyes.com/news/id/6702719",
     "source": "鉅亨網 台股",
@@ -287,12 +275,6 @@
     "url": "https://news.cnyes.com/news/id/6701706",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-23 08:12"
-   },
-   {
-    "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
-    "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-20 19:30"
    }
   ],
   "2002": [
@@ -304,7 +286,14 @@
    }
   ],
   "2327": [],
-  "2345": [],
+  "2345": [
+   {
+    "title": "網通產業迎OCS全光交換器升級潮 智邦、啓碁搶先卡位",
+    "url": "https://news.cnyes.com/news/id/6704499",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-27 09:00"
+   }
+  ],
   "2357": [
    {
     "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
@@ -317,24 +306,6 @@
     "url": "https://news.cnyes.com/news/id/6702545",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-23 13:30"
-   },
-   {
-    "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
-    "url": "https://news.cnyes.com/news/id/6699826",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 05:10"
-   },
-   {
-    "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
-    "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-20 19:30"
-   },
-   {
-    "title": "〈華碩歲末派對〉董座施崇棠力挺黃仁勳為其抱屈 談輝達伺服器租賃傳聞對台廠影響有限",
-    "url": "https://news.cnyes.com/news/id/6699714",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-20 17:36"
    }
   ],
   "2379": [],
@@ -374,16 +345,16 @@
    }
   ],
   "3008": [],
-  "3017": [],
-  "3034": [],
-  "3231": [
+  "3017": [
    {
-    "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
-    "url": "https://news.cnyes.com/news/id/6699826",
+    "title": "奇鋐、雙鴻ASIC產品加速出貨 Q4與明年營運看增",
+    "url": "https://news.cnyes.com/news/id/6705010",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 05:10"
+    "published_tw": "2026-12-27 10:10"
    }
   ],
+  "3034": [],
+  "3231": [],
   "3661": [],
   "3711": [],
   "6669": [

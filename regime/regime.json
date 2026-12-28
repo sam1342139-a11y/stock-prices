@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-26 07:50:33",
+ "generated_at_utc": "2026-12-28 21:56:12",
  "problems": [],
  "sources": [
   {
@@ -35,13 +35,13 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2026-12-26",
+ "date_tw": "2026-12-29",
  "total": 0,
  "level": "綠",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-25",
+ "compared_with": "2026-12-26",
  "turned_yellow": [],
  "turned_red": [],
  "items": {
@@ -56,22 +56,22 @@
   },
   "spy_ma200": {
    "name": "SPY 相對 200 日均線",
-   "value": 0.43,
-   "date": "2026-12-24",
+   "value": 0.17,
+   "date": "2026-12-28",
    "score": 0,
    "color": "綠",
    "threshold": "綠：在均線之上且均線上升；黃：在均線之上但均線走平或下降，或低於均線 0～3%；紅：低於均線超過 3%（均線上升 = 200 日均線比 20 個交易日前高 0.1% 以上）",
    "source": "Twelve Data SPY",
    "unit": "%（SPY 高於均線的幅度）",
-   "spy": 740.22998,
-   "ma200": 737.04,
-   "ma200_20d_change_pct": 0.53,
+   "spy": 738.65002,
+   "ma200": 737.4,
+   "ma200_20d_change_pct": 0.55,
    "ma200_rising": true
   },
   "t10y3m": {
    "name": "10 年減 3 個月利差",
-   "value": 0.58,
-   "date": "2026-12-24",
+   "value": 0.54,
+   "date": "2026-12-28",
    "score": 0,
    "color": "綠",
    "threshold": ">0.5 綠；0～0.5 黃；<0 紅",
@@ -80,8 +80,8 @@
   },
   "hy_spread": {
    "name": "高收益債利差",
-   "value": 3.55,
-   "date": "2026-12-23",
+   "value": 3.53,
+   "date": "2026-12-24",
    "score": 0,
    "color": "綠",
    "threshold": "<4 綠；4～5.5 黃；>5.5 紅",
@@ -113,16 +113,16 @@
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": 7.48,
-   "date": "2026-12-24",
+   "value": 5.08,
+   "date": "2026-12-28",
    "score": 0,
    "color": "綠",
    "threshold": "SOXX 20 日報酬 − SPY 20 日報酬；>0 綠；−5%～0 黃；<−5% 紅",
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
-   "soxx_20d_pct": 10.77,
-   "spy_20d_pct": 3.28,
-   "from": "2026-11-25"
+   "soxx_20d_pct": 6.5,
+   "spy_20d_pct": 1.42,
+   "from": "2026-11-27"
   }
  }
 }

@@ -1,6 +1,8 @@
 {
- "generated_at_utc": "2026-12-29 15:57:31",
- "problems": [],
+ "generated_at_utc": "2026-12-29 19:04:29",
+ "problems": [
+  "0084B010：最新淨值是 2026-12-24，已經 6 天沒更新"
+ ],
  "sources": [
   "貝萊德台灣官網 www.blackrock.com/tw（0040B002）",
   "國泰世華官網基金頁 www.cathaybk.com.tw（0084B010）",
@@ -27,13 +29,13 @@
    "held": true,
    "core": false,
    "source": "貝萊德台灣官網 歷史淨值下載檔",
-   "latest_nav": 961.0,
-   "latest_date": "2026-12-28",
-   "chg_1d_pct": 0.73,
-   "prev_date": "2026-12-23",
-   "chg_1m_pct": 0.21,
-   "chg_3m_pct": -4.95,
-   "chg_1y_pct": -1.74,
+   "latest_nav": 963.0,
+   "latest_date": "2026-12-29",
+   "chg_1d_pct": 0.21,
+   "prev_date": "2026-12-28",
+   "chg_1m_pct": 0.42,
+   "chg_3m_pct": -4.27,
+   "chg_1y_pct": -1.93,
    "history_1y": [
     [
      "2025-12-29",
@@ -1042,6 +1044,10 @@
     [
      "2026-12-28",
      961.0
+    ],
+    [
+     "2026-12-29",
+     963.0
     ]
    ],
    "div_freq": "月配",

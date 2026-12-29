@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-28 01:07:09",
+ "generated_at_utc": "2026-12-29 03:43:02",
  "problems": [],
  "sources": [
   {
@@ -24,31 +24,1306 @@
   }
  ],
  "window_tw": [
-  "2026-12-25 06:00",
-  "2026-12-28 09:07"
+  "2026-12-28 06:00",
+  "2026-12-29 11:42"
  ],
- "count": 113,
- "count_with_tickers": 17,
- "movers_rule": "26 檔在 2026-12-24 單日漲跌超過 5%（latest.json 最後兩天收盤）",
+ "count": 209,
+ "count_with_tickers": 39,
+ "movers_rule": "26 檔在 2026-12-28 單日漲跌超過 5%（latest.json 最後兩天收盤）",
  "movers": [],
  "items": [
   {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "title": "安瑞結盟安誠資訊攻後量子資安 明年Q1推密碼盤點及混合加密方案",
+   "url": "https://news.cnyes.com/news/id/6707555",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 11:42"
+  },
+  {
+   "title": "OpenAI、Anthropic遭前員工爆料放寬AI安全審查標準！美國4州提告要求獨立審查",
+   "url": "https://news.cnyes.com/news/id/6707287",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 11:40"
+  },
+  {
+   "title": "仲恩生醫明起公開申購 明年1月12日掛牌上市",
+   "url": "https://news.cnyes.com/news/id/6707591",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 11:37"
+  },
+  {
+   "title": "川普支持晶片法案 卓揆：台灣晶片製造獨一無二、籲國際重視事實",
+   "url": "https://news.cnyes.com/news/id/6707579",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 11:28"
+  },
+  {
+   "title": "賴正鎰：預估房市再盤整2年  提「二疏通、三鬆綁」五建言",
+   "url": "https://news.cnyes.com/news/id/6707557",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 11:17"
+  },
+  {
+   "title": "NAND價格暴跌只是開始？法巴：記憶體產業2027年恐迎下行週期",
+   "url": "https://news.cnyes.com/news/id/6707440",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 11:10"
+  },
+  {
+   "title": "盤中速報 - 櫃買市場加權指數上漲11.56點至300.43點，漲幅4%",
+   "url": "https://news.cnyes.com/news/id/6707551",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 11:05"
+  },
+  {
+   "title": "台股盤中漲逾800點　PCB與CPO股走強",
+   "url": "https://www.cna.com.tw/news/afe/202612290051.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 11:02"
+  },
+  {
+   "title": "AI財富不分享恐引爆反彈？Palantir執行長：美國人不接受五個兆萬富翁、自己卻一分錢賺不到",
+   "url": "https://news.cnyes.com/news/id/6707459",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 11:00"
+  },
+  {
+   "title": "〈焦點股〉吉晟生技以每股36.38元掛牌上櫃 漲逾半根停板上演蜜月行情",
+   "url": "https://news.cnyes.com/news/id/6707528",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 10:54"
+  },
+  {
+   "title": "卓榮泰：台灣就是台灣　盼國際正視科技實力與區域和平貢獻",
+   "url": "https://www.cna.com.tw/news/afe/202612290049.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 10:50"
+  },
+  {
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 10:47"
+  },
+  {
+   "title": "〈焦點股〉惠特矽光子訂單旺明年營收拚倍增 股價跳空漲停重返百元大關",
+   "url": "https://news.cnyes.com/news/id/6707516",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 10:44"
+  },
+  {
+   "title": "標普換股！偉創力分拆Axiom納標普500 量子股IonQ入標普中型股400",
+   "url": "https://news.cnyes.com/news/id/6707234",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 10:40",
+   "tickers": [
+    "SPY"
+   ]
+  },
+  {
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
    "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 09:02"
+   "published_tw": "2026-12-29 10:39"
+  },
+  {
+   "title": "AI安全審查形同虛設？美國4州聯手控告OpenAI、Anthropic與Meta",
+   "url": "https://news.cnyes.com/news/id/6707414",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 10:30"
+  },
+  {
+   "title": "宏達電搶攻跨年與春節體驗商機 隨身AI夥伴VIVEE快閃店12月31日進駐誠品南西",
+   "url": "https://news.cnyes.com/news/id/6707495",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 10:26"
+  },
+  {
+   "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+   "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 10:24",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "〈房產〉高雄購屋總價帶出現變化 央行信用管制鬆綁後三大解套熱區現",
+   "url": "https://news.cnyes.com/news/id/6707483",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 10:16"
+  },
+  {
+   "title": "怕AI破了全網加密！Google給Gemini上鎖 禁止協助破解主流加密系統",
+   "url": "https://news.cnyes.com/news/id/6707321",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 10:10",
+   "tickers": [
+    "GOOG"
+   ]
+  },
+  {
+   "title": "東捷資訊攜手奧登經銷二大資安產品 搶進半導體科技鏈",
+   "url": "https://news.cnyes.com/news/id/6707445",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:55"
+  },
+  {
+   "title": "中保科集團攜手統一超導入「AI 智慧門市動線行為偵測系統」",
+   "url": "https://news.cnyes.com/news/id/6707447",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:54"
+  },
+  {
+   "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+   "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 09:54"
+  },
+  {
+   "title": "盤中速報 - 集中市場加權指數上漲779.41點至38649.75點，漲幅2.06%",
+   "url": "https://news.cnyes.com/news/id/6707444",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:51"
+  },
+  {
+   "title": "取代半導體成「最擁擠交易」！美元今年強彈 AI熱潮成核心推手 但分析師示警「1」風險",
+   "url": "https://news.cnyes.com/news/id/6707325",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-29 09:50"
+  },
+  {
+   "title": "櫃買壓軸3喜臨門！科明儀器去年賺半個股本 吉晟生技前3季EPS超越去年全年",
+   "url": "https://news.cnyes.com/news/id/6707439",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:49"
+  },
+  {
+   "title": "捷克多家金融機構遭網攻　專家：駭客用AI、企業傳統防禦跟不上",
+   "url": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 09:49"
+  },
+  {
+   "title": "川普稱Fed是美國最大敵人 為何他仍無法阻止升息？",
+   "url": "https://news.cnyes.com/news/id/6707240",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 09:47"
+  },
+  {
+   "title": "〈分析〉Waymo拿到賓州 自駕計程車進入複製貼上期？",
+   "url": "https://news.cnyes.com/news/id/6707324",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 09:40",
+   "tickers": [
+    "GOOG"
+   ]
+  },
+  {
+   "title": "盤中速報 - 櫃買市場加權指數上漲8.69點至297.56點，漲幅3.01%",
+   "url": "https://news.cnyes.com/news/id/6707430",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:31"
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 09:30"
+  },
+  {
+   "title": "綠金動能強勁！兆豐銀永續績效連結授信激增6成 聚焦風電與低碳金融布局",
+   "url": "https://news.cnyes.com/news/id/6707409",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:29"
+  },
+  {
+   "title": "〈台股開盤〉台積電率被動元件、PCB及權值股走高 大盤站回38K",
+   "url": "https://news.cnyes.com/news/id/6707411",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:25",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "台股早盤漲近600點　站上38000點",
+   "url": "https://www.cna.com.tw/news/afe/202612290029.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 09:16"
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 09:15"
+  },
+  {
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 09:13"
+  },
+  {
+   "title": "【遠東商銀】地緣政治憂慮，支撐美元走強",
+   "url": "https://news.cnyes.com/news/id/6699993",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-29 09:11"
+  },
+  {
+   "title": "盤中速報 - 櫃買市場加權指數上漲5.77點至294.64點，漲幅2%",
+   "url": "https://news.cnyes.com/news/id/6707388",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 09:07"
+  },
+  {
+   "title": "新台幣開盤貶1.9分　為33.05元",
+   "url": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 09:06"
+  },
+  {
+   "title": "台股開盤漲359.99點",
+   "url": "https://www.cna.com.tw/news/afe/202612290024.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 09:03"
+  },
+  {
+   "title": "記憶體戰局轉向3D堆疊DRAM！SK海力士首發量產HBM4E  搶攻AI記憶體市場",
+   "url": "https://news.cnyes.com/news/id/6707326",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 08:55"
+  },
+  {
+   "title": "自己賣AI轉型卻先被帳單嚇到！麥肯錫token用量暴增30倍，明年支出仍估翻倍",
+   "url": "https://news.cnyes.com/news/id/6707311",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 08:50"
+  },
+  {
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 08:50"
+  },
+  {
+   "title": "美投資移民門檻修法後首度調升  明年起一般投資須4129萬元",
+   "url": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 08:42"
+  },
+  {
+   "title": "川普嗆Fed是最大敵人、逼降息！大摩卻估明年4月利率衝上5%",
+   "url": "https://news.cnyes.com/news/id/6707272",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 08:40"
+  },
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 08:21"
+  },
+  {
+   "title": "空襲古巴沒嚇趴美股！華爾街緊盯這四大風險 耶誕行情反彈恐面臨大考",
+   "url": "https://news.cnyes.com/news/id/6707273",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 08:10"
+  },
+  {
+   "title": "美股重點新聞摘要2026年12月29日",
+   "url": "https://news.cnyes.com/news/id/6706910",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 08:00"
+  },
+  {
+   "title": "費半漲0.84%台指期夜盤揚　投顧：台股觀察反彈力道",
+   "url": "https://www.cna.com.tw/news/afe/202612290016.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 07:55",
+   "tickers": [
+    "SOXX"
+   ]
+  },
+  {
+   "title": "Google坐擁多重優勢、現在該買進嗎？分析師看好後市、股價較波克夏買進價折價20%",
+   "url": "https://news.cnyes.com/news/id/6706383",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 07:40",
+   "tickers": [
+    "GOOG"
+   ]
+  },
+  {
+   "title": "稀土股因中國揚言禁出口大漲 歷史經驗對2027年發出警訊？",
+   "url": "https://news.cnyes.com/news/id/6707239",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 07:30"
+  },
+  {
+   "title": "SK海力士明年推3D堆疊DRAM原型 台積電封裝角色受矚",
+   "url": "https://news.cnyes.com/news/id/6707266",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 07:18",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "美股整體崩盤風險不高！研究點名「兩產業」最容易出現大幅崩跌",
+   "url": "https://news.cnyes.com/news/id/6706384",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 07:10"
+  },
+  {
+   "title": "EURUSD：美元獨霸天下，歐元恐創2015年以來最差表現。2027年能否扭轉局勢？",
+   "url": "https://news.cnyes.com/news/id/6707268",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-29 06:52"
+  },
+  {
+   "title": "FT：OpenAI營收成長放緩 單季燒掉135億美元",
+   "url": "https://news.cnyes.com/news/id/6707033",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:50"
+  },
+  {
+   "title": "USDJPY：美元展開攻勢、逼近163日圓，干預匯市的記憶再度浮現",
+   "url": "https://news.cnyes.com/news/id/6707267",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-29 06:50"
+  },
+  {
+   "title": "川普擬放行晶片禁令 中國怎麼反擊？《彭博》點名北京3張報復牌",
+   "url": "https://news.cnyes.com/news/id/6707202",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:40"
+  },
+  {
+   "title": "《紐時》：川普直言「台灣就是中國」美近半世紀對台政策恐迎重大轉變",
+   "url": "https://news.cnyes.com/news/id/6707034",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:35"
+  },
+  {
+   "title": "華府送中國記憶體大禮！長鑫存儲獲移出美軍方黑名單 美光、SK海力士ADR齊挫",
+   "url": "https://news.cnyes.com/news/id/6707215",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:15",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "title": "古巴遭空襲加劇地緣政治不確定性　美股多小幅收低",
+   "url": "https://www.cna.com.tw/news/afe/202612290013.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 06:14"
+  },
+  {
+   "title": "半導體股今年波動創新高！寫網路泡沫破裂以來最瘋狂紀錄",
+   "url": "https://news.cnyes.com/news/id/6707238",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:10"
+  },
+  {
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 06:02"
+  },
+  {
+   "title": "輝達落榜、目標價遭砍36%！美銀2027年五大首選晶片股有哪些？",
+   "url": "https://news.cnyes.com/news/id/6707175",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 06:00",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "〈美股盤後〉川普放行晶片管制法案 美軍空襲古巴 那指跌近0.4% 費半逆勢收漲",
+   "url": "https://news.cnyes.com/news/id/6707032",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 05:55",
+   "tickers": [
+    "SOXX"
+   ]
+  },
+  {
+   "title": "川普空襲古巴後喊話「還沒結束」！分析師揭美軍下一步",
+   "url": "https://news.cnyes.com/news/id/6707225",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 05:50"
+  },
+  {
+   "title": "美元走強壓過地緣政治風險　國際油價下滑",
+   "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 05:40"
+  },
+  {
+   "title": "〈紐約匯市〉美元走揚 晶片出口限制與美國空襲古巴衝擊市場",
+   "url": "https://news.cnyes.com/news/id/6706909",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 05:30"
+  },
+  {
+   "title": "債市先喊怕！輝達 Meta違約保障創新高、甲骨文首破420基點、軟銀衝上2009年來最高",
+   "url": "https://news.cnyes.com/news/id/6707223",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 05:20",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "〈台股盤前要聞〉景氣燈號連12紅惟明年需觀察三大變數、00929換血聚焦半導體",
+   "url": "https://news.cnyes.com/news/id/6707040",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 05:10"
+  },
+  {
+   "title": "比中國、俄羅斯更危險！川普痛批Fed是美國頭號敵人 市場估1月升息機率達85%",
+   "url": "https://news.cnyes.com/news/id/6707216",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 05:04"
+  },
+  {
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 04:59"
+  },
+  {
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 04:55"
+  },
+  {
+   "title": "輝達股價摔4成！專家形容「壓緊的彈簧」 有望成2027年逆勢黑馬",
+   "url": "https://news.cnyes.com/news/id/6707180",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 04:09",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 04:02"
+  },
+  {
+   "title": "The housing market is still struggling, but prices keep rising. Here's why",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 03:56"
+  },
+  {
+   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 03:49"
+  },
+  {
+   "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 03:31",
+   "tickers": [
+    "SPY"
+   ]
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 03:15"
+  },
+  {
+   "title": "今年逆勢看對市場的8位華爾街專家 2027年又看到了什麼？",
+   "url": "https://news.cnyes.com/news/id/6706957",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 03:14"
+  },
+  {
+   "title": "美光、SK海力士壓力更大了？中國DRAM龍頭長鑫存儲獲美軍方除名",
+   "url": "https://news.cnyes.com/news/id/6707191",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 02:33",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 02:13"
+  },
+  {
+   "title": "美股亮起11年來首見警訊！上次出現後標普500不到一個月慘跌13%",
+   "url": "https://news.cnyes.com/news/id/6707036",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 02:05",
+   "tickers": [
+    "SPY"
+   ]
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "published_tw": "2026-12-29 01:45"
+  },
+  {
+   "title": "日圓貶至7月以來新低　美襲古巴引發避險潮",
+   "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 01:44"
+  },
+  {
+   "title": "投資人消化美軍打擊古巴行動　歐洲股市多小幅收漲",
+   "url": "https://www.cna.com.tw/news/afe/202612290005.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-29 01:37"
+  },
+  {
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 01:31"
+  },
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 01:16",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "蘋果摺疊iPhone二代傳重大升級！相機看齊Pro系列 這款配件恐不能用了",
+   "url": "https://news.cnyes.com/news/id/6707164",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 01:00",
+   "tickers": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-29 00:59",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "AI晶片愈做愈複雜！輝達重整關鍵測試部門",
+   "url": "https://news.cnyes.com/news/id/6707153",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 00:40",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名",
+   "url": "https://news.cnyes.com/news/id/6706956",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-29 00:21"
+  },
+  {
+   "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+   "url": "https://news.cnyes.com/news/id/6707111",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-29 00:00",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "黃仁勳風波延燒！Megaspeed遭新加坡起訴 涉非法轉移576台輝達伺服器",
+   "url": "https://news.cnyes.com/news/id/6707094",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 23:28",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "長榮總座異動 明年2月生效",
+   "url": "https://news.cnyes.com/news/id/6707113",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 23:23"
+  },
+  {
+   "title": "Here's when it may make sense to reduce your 401(k) contributions",
+   "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 23:15"
+  },
+  {
+   "title": "美國晶片管制法及攻擊古巴影響市場信心　美股開低",
+   "url": "https://www.cna.com.tw/news/afe/202612280319.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 23:07"
+  },
+  {
+   "title": "中國將打稀土牌反制？美股礦商開高震盪 Critical Metals一度飆逾20%",
+   "url": "https://news.cnyes.com/news/id/6707037",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 23:01"
+  },
+  {
+   "title": "黃欽勇：台灣擁最佳生態系　在未來10年還是全世界最關鍵角色",
+   "url": "https://www.cna.com.tw/news/afe/202612280318.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 23:01"
+  },
+  {
+   "title": "巴菲特勸買標普500 自己卻連13季淨賣股！股神忠告還適用嗎？",
+   "url": "https://news.cnyes.com/news/id/6707079",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 22:55",
+   "tickers": [
+    "SPY"
+   ]
+  },
+  {
+   "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
+   "url": "https://news.cnyes.com/news/id/6706850",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 22:40"
+  },
+  {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 22:33"
+  },
+  {
+   "title": "科技七雄失靈了？《富比士》揭2027年十大首選股 僅「它」入列",
+   "url": "https://news.cnyes.com/news/id/6706998",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 22:25"
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 22:21"
+  },
+  {
+   "title": "今彩539第115313期　頭獎2注中獎",
+   "url": "https://www.cna.com.tw/news/ahel/202612280311.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 22:05"
+  },
+  {
+   "title": "威力彩第115104期　頭獎槓龜",
+   "url": "https://www.cna.com.tw/news/ahel/202612280309.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 22:03"
+  },
+  {
+   "title": "2026封關秀太狂！股債ETF雙破天荒 外資回頭掃貨台股21.33億美元",
+   "url": "https://news.cnyes.com/news/id/6707010",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 21:35"
+  },
+  {
+   "title": "眾達-KY：CPO量產趨勢仍看2028年 併品固將規劃擴增產能",
+   "url": "https://news.cnyes.com/news/id/6707012",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 21:31"
+  },
+  {
+   "title": "馬斯克3.5兆美元合併夢未碎！SpaceX併特斯拉還有哪兩條路？",
+   "url": "https://news.cnyes.com/news/id/6706997",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 21:30",
+   "tickers": [
+    "TSLA"
+   ]
+  },
+  {
+   "title": "比特幣2027年能翻身嗎？川普新規明年2月上路 幣圈瞄準11兆美元退休金",
+   "url": "https://news.cnyes.com/news/id/6706872",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 21:30"
+  },
+  {
+   "title": "禾伸堂現增定價235元折價24% 預計募資16.45億元因應擴產",
+   "url": "https://news.cnyes.com/news/id/6706953",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 21:08"
+  },
+  {
+   "title": "預售屋解約壓力浮現　台中七期近500件居重劃區之冠",
+   "url": "https://www.cna.com.tw/news/afe/202612280298.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 21:01"
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 21:00"
+  },
+  {
+   "title": "威力彩第115104期開獎",
+   "url": "https://www.cna.com.tw/news/ahel/202612280296.aspx",
+   "source": "中央社 財經",
+   "published_tw": "2026-12-28 20:52"
+  },
+  {
+   "title": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略",
+   "url": "https://news.cnyes.com/news/id/6706954",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 20:51"
+  },
+  {
+   "title": "輝達屋漏偏逢連夜雨！三大利空夾擊 年線恐4年來首度收黑",
+   "url": "https://news.cnyes.com/news/id/6706968",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 20:50",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "桃園機場一、二航廈優先通道增3類別旅客 12/31起試辦一個月",
+   "url": "https://news.cnyes.com/news/id/6706996",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 20:49"
+  },
+  {
+   "title": "美股基金迎五周最大淨流入 大型股躍居吸金主力",
+   "url": "https://news.cnyes.com/news/id/6706772",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 20:40"
+  },
+  {
+   "title": "〈眾達-KY法說〉搭上AI網通商機 馬來西亞廠力拚2027年放量出貨",
+   "url": "https://news.cnyes.com/news/id/6706958",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 20:35"
+  },
+  {
+   "title": "紅杉資本前主管：2027年AI融資將迎寒冬 新興實驗室恐首當其衝",
+   "url": "https://news.cnyes.com/news/id/6706721",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 20:10"
+  },
+  {
+   "title": "超車科技股稱霸吸金王！衍生性ETF規模衝1680億 00423A強勢點火月配",
+   "url": "https://news.cnyes.com/news/id/6706913",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 20:08"
+  },
+  {
+   "title": "美國通膨恐卡在3%！Fed傳聲筒揭政策兩難：容忍高通膨或冒險引爆衰退",
+   "url": "https://news.cnyes.com/news/id/6706853",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 19:50"
+  },
+  {
+   "title": "〈華新科法說〉明年電阻、MLCC擴產1成 資本支出衝百億元",
+   "url": "https://news.cnyes.com/news/id/6706871",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 19:47"
+  },
+  {
+   "title": "2檔股票明起抓去關到2027年1/5 這檔近90天狂飆185%",
+   "url": "https://news.cnyes.com/news/id/6706869",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 19:43"
+  },
+  {
+   "title": "英特爾搶攻中國AI晶片市場 希望把握輝達的空檔期",
+   "url": "https://news.cnyes.com/news/id/6706759",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 19:40",
+   "tickers": [
+    "INTC",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "央行：國銀Q3對美曝險金額逾77兆元 創新高",
+   "url": "https://news.cnyes.com/news/id/6706868",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 19:36"
+  },
+  {
+   "title": "〈華新科法說〉明年看好三大成長動能 AI相關營收比重上看3成",
+   "url": "https://news.cnyes.com/news/id/6706849",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 19:06"
+  },
+  {
+   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 19:00"
+  },
+  {
+   "title": "當沖客慘翻船？穩懋、華星光驚見違約交割 合計2560萬元",
+   "url": "https://news.cnyes.com/news/id/6706839",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:56"
+  },
+  {
+   "title": "觀光署提醒：Taiwan PASS雙省方案年底前需完成開通 累計已超過10萬張",
+   "url": "https://news.cnyes.com/news/id/6706770",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:40"
+  },
+  {
+   "title": "安聯投信看2027年：AI行情延續但選股更關鍵 債券著重信用品質",
+   "url": "https://news.cnyes.com/news/id/6706771",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:37"
+  },
+  {
+   "title": "那些年瘋搶00939、00940抱到現在賺多少？這檔大勝22.5萬、今年爽領8.2萬",
+   "url": "https://news.cnyes.com/news/id/6706756",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:24"
+  },
+  {
+   "title": "鴻海旗下富智康前進CES 2027 展示新一代車用E/EA與自駕通訊技術",
+   "url": "https://news.cnyes.com/news/id/6706755",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:13"
+  },
+  {
+   "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+   "url": "https://news.cnyes.com/news/id/6706734",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:13",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
+   "url": "https://news.cnyes.com/news/id/6706722",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 18:02",
+   "tickers": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "仁寶與台大成立聯合研發中心 深化量子關鍵技術布局",
+   "url": "https://news.cnyes.com/news/id/6706723",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:58"
+  },
+  {
+   "title": "跨年封關倒數計時、資安漲多整理、網通及機器人接棒大漲",
+   "url": "https://news.cnyes.com/news/id/6706681",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:45"
+  },
+  {
+   "title": "低軌衛星傳輸概念股廌家科技暫訂以每股135元上櫃掛牌",
+   "url": "https://news.cnyes.com/news/id/6706679",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:43"
+  },
+  {
+   "title": "國發基金撒260億撬動千億！生醫百億明年Q1收件 運動基金接力",
+   "url": "https://news.cnyes.com/news/id/6706665",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:35"
+  },
+  {
+   "title": "饗賓公開申購凍結市場資金137億元 中籤率不到2% 1/5上市",
+   "url": "https://news.cnyes.com/news/id/6706664",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:31"
+  },
+  {
+   "title": "〈CES大展〉啓碁聚焦AI連網應用 展示家庭、車用與Physical AI應用",
+   "url": "https://news.cnyes.com/news/id/6706663",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:25"
+  },
+  {
+   "title": "杏國推動魚源胞外囊泡商業化 續深耕既有藥品與保健市場",
+   "url": "https://news.cnyes.com/news/id/6706661",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:20"
+  },
+  {
+   "title": "川普不簽署AI法案利多卻下跌，台股何時止跌？ 觀察兩關鍵！!",
+   "url": "https://news.cnyes.com/news/id/6706657",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:11"
+  },
+  {
+   "title": "封關倒數！台股千點震盪不怕？機器人股逆勢創高！202五大主流產業曝光！",
+   "url": "https://news.cnyes.com/news/id/6706654",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:11"
+  },
+  {
+   "title": "〈台幣〉交投清淡收33.031元 升值1.2分",
+   "url": "https://news.cnyes.com/news/id/6706641",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:06"
+  },
+  {
+   "title": "愛比科技攜手精英電腦簽MOU 搶攻半導體、金融高敏場域地端AI會議商機",
+   "url": "https://news.cnyes.com/news/id/6706640",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 17:01"
+  },
+  {
+   "title": "惠特攻CPO設備已打入逾10家客戶 明年營收拚倍增",
+   "url": "https://news.cnyes.com/news/id/6706639",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:55"
+  },
+  {
+   "title": "黃仁勳稱輝達將進軍AI模型領域！不只賣晶片、更要成為頂尖AI模型公司",
+   "url": "https://news.cnyes.com/news/id/6706050",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 16:40",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "台股跌出黃金坑？女股神出手了",
+   "url": "https://news.cnyes.com/news/id/6706592",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:25"
+  },
+  {
+   "title": "〈景氣燈號〉連12紅！11月景氣守住39分 國發會示警2027年3大變數不容忽視",
+   "url": "https://news.cnyes.com/news/id/6706591",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:24"
+  },
+  {
+   "title": "必應估明年演唱會票房市場M型化 接案量穩價揚、營運拚成長",
+   "url": "https://news.cnyes.com/news/id/6706586",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:19"
+  },
+  {
+   "title": "封關倒數能抱股跨年？ 別搶跌深反彈，右側交易盯月季線拚元月",
+   "url": "https://news.cnyes.com/news/id/6706588",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:17"
+  },
+  {
+   "title": "OpenAI成長引擎熄火！11月營收較Q4目標落後42%　2027年IPO前遇致命考驗",
+   "url": "https://news.cnyes.com/news/id/6706515",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 16:10"
+  },
+  {
+   "title": "股市震盪加劇 永達保經：年終財務健檢掌握4大配置 強化資產防禦",
+   "url": "https://news.cnyes.com/news/id/6706556",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 16:03"
+  },
+  {
+   "title": "凱基證券2026年勇奪90項大獎  22項殊榮領先業界",
+   "url": "https://news.cnyes.com/news/id/6706321",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 15:44"
+  },
+  {
+   "title": "泓德能源高層換血 代理董事長鄭涵正式接掌董事長一職",
+   "url": "https://news.cnyes.com/news/id/6706512",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 15:18"
+  },
+  {
+   "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
+   "url": "https://news.cnyes.com/news/id/6706492",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 15:10"
+  },
+  {
+   "title": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
+   "url": "https://news.cnyes.com/news/id/6706500",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 15:02"
+  },
+  {
+   "title": "Megaspeed遭新加坡起訴！涉處理犯罪所得、曾進口至少46億美元輝達硬體",
+   "url": "https://news.cnyes.com/news/id/6706371",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 15:00",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "〈房產〉企業購置辦公室「新」字當頭　中山、內湖吸走台北60%買氣",
+   "url": "https://news.cnyes.com/news/id/6706499",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 14:52"
+  },
+  {
+   "title": "映泰發表新款工業主機板支援三螢幕 搭英特爾搶攻智慧零售與自動化",
+   "url": "https://news.cnyes.com/news/id/6706493",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 14:43",
+   "tickers": [
+    "INTC"
+   ]
+  },
+  {
+   "title": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險",
+   "url": "https://news.cnyes.com/news/id/6706455",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-28 14:40"
+  },
+  {
+   "title": "晶片管制元旦生效、新AI雲端籌資再受挫！台股留長下影線是真落底？盯緊1月三大關鍵變數",
+   "url": "https://news.cnyes.com/news/id/6706482",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 14:33"
+  },
+  {
+   "title": "〈房產〉全台建照量年減25%但發使照量仍居高  新供給牽動價格競爭",
+   "url": "https://news.cnyes.com/news/id/6706479",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 14:28"
+  },
+  {
+   "title": "日銀12月會議紀要：日元貶值與物價壓力升溫 驅動今年第三次升息",
+   "url": "https://news.cnyes.com/news/id/6706413",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-28 14:10"
+  },
+  {
+   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 14:00"
+  },
+  {
+   "title": "AI監管法案玩假的!? 口袋否決後1月新國會才是重點",
+   "url": "https://news.cnyes.com/news/id/6706445",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 13:59"
+  },
+  {
+   "title": "櫃買年底拼「業績」！通過8家上櫃申請案 新特、立達等新兵報到",
+   "url": "https://news.cnyes.com/news/id/6706437",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 13:40"
+  },
+  {
+   "title": "〈焦點股〉輝達首款採用CPO技術產品已出貨 聯亞、光聖逆勢上揚",
+   "url": "https://news.cnyes.com/news/id/6706434",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 13:33",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "債市成資金避風港 7檔百億A級債券ETF今年來單位數皆大增二位數",
+   "url": "https://news.cnyes.com/news/id/6706417",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 13:32"
+  },
+  {
+   "title": "〈焦點股〉圓祥眼科新藥獲中國上市申請受理 漲停打開",
+   "url": "https://news.cnyes.com/news/id/6706388",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 12:41"
+  },
+  {
+   "title": "王品耶誕連假連2日業績破億 全年營運改寫台灣餐飲史",
+   "url": "https://news.cnyes.com/news/id/6706387",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 12:40"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至49.56元，預估目標價為280.5元",
+   "url": "https://news.cnyes.com/news/id/6706363",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 12:10"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：來億-KY(6890-TW)EPS預估下修至10.59元，預估目標價為165元",
+   "url": "https://news.cnyes.com/news/id/6706362",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 12:10"
+  },
+  {
+   "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)目標價調升至280.5元，幅度約5.85%",
+   "url": "https://news.cnyes.com/news/id/6706361",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 12:10"
+  },
+  {
+   "title": "「AI教父」辛頓：2027年恐爆AI失控危機　可仿「這機構」監管藥品方式",
+   "url": "https://news.cnyes.com/news/id/6706297",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 12:00"
+  },
+  {
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 11:51"
+  },
+  {
+   "title": "789萬人荷包注意！最低工資連動健保最低級距升至30900元 1月衛福新制看這裡",
+   "url": "https://news.cnyes.com/news/id/6706306",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 11:30"
+  },
+  {
+   "title": "航空業拚2027機上菜單更新 華航攜手欣葉鐘菜端新菜",
+   "url": "https://news.cnyes.com/news/id/6706305",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 11:28"
+  },
+  {
+   "title": "〈焦點股〉南俊國際Vera Rubin導軌小量出貨 由黑翻紅盤中攻上漲停板",
+   "url": "https://news.cnyes.com/news/id/6706296",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 11:13"
+  },
+  {
+   "title": "〈焦點股〉和碩AI、車用業務效益浮現 大漲逾半根停板拚站回90元關卡",
+   "url": "https://news.cnyes.com/news/id/6706298",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 11:11"
+  },
+  {
+   "title": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4%　尾部風險對沖還是豪賭？",
+   "url": "https://news.cnyes.com/news/id/6706177",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 11:10"
+  },
+  {
+   "title": "〈房產〉12月消費者購屋信心微幅下降 房仲業預期年房市漸進回穩",
+   "url": "https://news.cnyes.com/news/id/6706284",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 11:01"
+  },
+  {
+   "title": "12月台灣消費者信心連3跌創9月以來低 就業信心大減",
+   "url": "https://news.cnyes.com/news/id/6706277",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 10:49"
+  },
+  {
+   "title": "百容傳承案浮出檯面 第二代廖宜冠升任第二事業處總經理",
+   "url": "https://news.cnyes.com/news/id/6706273",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 10:42"
+  },
+  {
+   "title": "美光、SanDisk仍有下行風險！法巴示警2027年記憶體寒冬  看好希捷、威騰電子",
+   "url": "https://news.cnyes.com/news/id/6705540",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 10:10",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ]
+  },
+  {
+   "title": "〈焦點股〉GOGOLOOK看企業資安是明年重頭戲 亮燈漲停",
+   "url": "https://news.cnyes.com/news/id/6706233",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 10:08"
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 10:01"
+  },
+  {
+   "title": "國產建材全集團三箭齊發 取得首批循環標誌授證",
+   "url": "https://news.cnyes.com/news/id/6706222",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:58"
+  },
+  {
+   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "source": "CNBC Top News",
+   "published_tw": "2026-12-28 09:54"
+  },
+  {
+   "title": "超秦擬明年 1/8上市IPO  新股今起接受公開申購",
+   "url": "https://news.cnyes.com/news/id/6706216",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:46"
+  },
+  {
+   "title": "高股息逾7成靠價差！台股回檔怎麼辦？00983T股債雙收 穩息兼搶反彈",
+   "url": "https://news.cnyes.com/news/id/6703890",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:40"
+  },
+  {
+   "title": "〈台股開盤〉台股2026年封關倒數 電子權值股走弱3萬8關卡得而復失",
+   "url": "https://news.cnyes.com/news/id/6706209",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:35"
+  },
+  {
+   "title": "盤中速報 - 集中市場加權指數下跌-778.25點至37261.77點，跌幅2.05%",
+   "url": "https://news.cnyes.com/news/id/6706179",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:27"
+  },
+  {
+   "title": "盤中速報 - 櫃買市場加權指數下跌-8.7點至281.52點，跌幅3%",
+   "url": "https://news.cnyes.com/news/id/6706178",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:27"
+  },
+  {
+   "title": "盤中速報 - 櫃買市場加權指數下跌-5.84點至284.38點，跌幅2.01%",
+   "url": "https://news.cnyes.com/news/id/6706169",
+   "source": "鉅亨網 台股",
+   "published_tw": "2026-12-28 09:23"
+  },
+  {
+   "title": "【遠東商銀】FED會議紀錄前，美元走勢偏軟",
+   "url": "https://news.cnyes.com/news/id/6699992",
+   "source": "鉅亨網 外匯",
+   "published_tw": "2026-12-28 09:12"
+  },
+  {
+   "title": "《大賣空》原型貝瑞轉買博通！清倉輝達持股、看好客製化AI晶片成下一波贏家",
+   "url": "https://news.cnyes.com/news/id/6705998",
+   "source": "鉅亨網 美股",
+   "published_tw": "2026-12-28 09:10",
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ]
   },
   {
    "title": "台股封關倒數4日！主動式ETF熱度爆表 這檔AI黑馬本月受益人翻倍",
    "url": "https://news.cnyes.com/news/id/6706115",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-28 08:52"
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 08:30"
   },
   {
    "title": "《大賣空》本尊不玩輝達了？改買它！ 11檔大戶鎖碼，元月誰先噴？",
@@ -66,12 +1341,6 @@
    "published_tw": "2026-12-28 08:16"
   },
   {
-   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 08:15"
-  },
-  {
    "title": "鉅亨速報 - Factset 最新調查：信驊(5274-TW)EPS預估下修至199.64元，預估目標價為19050元",
    "url": "https://news.cnyes.com/news/id/6706067",
    "source": "鉅亨網 台股",
@@ -82,12 +1351,6 @@
    "url": "https://news.cnyes.com/news/id/6706054",
    "source": "鉅亨網 台股",
    "published_tw": "2026-12-28 08:02"
-  },
-  {
-   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-28 07:54"
   },
   {
    "title": "AI推論帶動明年ASIC出貨量超越GPU？瑞穗：博通將成最大贏家",
@@ -116,24 +1379,6 @@
    ]
   },
   {
-   "title": "Trump says he will let export-control bill become law without his signature",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-28 06:58"
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 06:56"
-  },
-  {
-   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-28 06:45"
-  },
-  {
    "title": "美國2027電力市場關鍵看SpaceX！Jefferies：明年新增10GW用電、占全美新增需求37%",
    "url": "https://news.cnyes.com/news/id/6705454",
    "source": "鉅亨網 美股",
@@ -149,12 +1394,6 @@
    ]
   },
   {
-   "title": "2 big things we're watching in the stock market in the week ahead",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-28 06:30"
-  },
-  {
    "title": "標普500反彈避險基金卻反手加碼放空！高盛揭機構布局轉趨保守",
    "url": "https://news.cnyes.com/news/id/6705355",
    "source": "鉅亨網 美股",
@@ -168,600 +1407,6 @@
    "url": "https://news.cnyes.com/news/id/6705950",
    "source": "鉅亨網 美股",
    "published_tw": "2026-12-28 06:00"
-  },
-  {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 05:54"
-  },
-  {
-   "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
-   "url": "https://news.cnyes.com/news/id/6705937",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-28 05:10"
-  },
-  {
-   "title": "〈熱門股〉切入碳化矽加速轉型見成效+集團作帳行情 台化股價周漲4.16%",
-   "url": "https://news.cnyes.com/news/id/6706004",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-28 02:54"
-  },
-  {
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 02:29"
-  },
-  {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 01:00"
-  },
-  {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 00:45"
-  },
-  {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-28 00:25"
-  },
-  {
-   "title": "忘了科技7雄  華爾街看好明年股市由超大型雲端業者占鰲頭",
-   "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 23:43"
-  },
-  {
-   "title": "以色列央行總裁請辭　稱留任至2027年3月以利交接",
-   "url": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 23:29"
-  },
-  {
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "published_tw": "2026-12-27 23:25"
-  },
-  {
-   "title": "大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
-   "url": "https://news.cnyes.com/news/id/6705780",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 22:10"
-  },
-  {
-   "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-   "url": "https://news.cnyes.com/news/id/6705661",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 21:50"
-  },
-  {
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-27 21:42"
-  },
-  {
-   "title": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸",
-   "url": "https://news.cnyes.com/news/id/6705779",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 21:10"
-  },
-  {
-   "title": "伊萊克斯澳洲網路商城遭網攻　1.8萬筆顧客個資可能外洩",
-   "url": "https://www.cna.com.tw/news/aopl/202612270161.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 20:12"
-  },
-  {
-   "title": "中國晶片製造與台積電差距擴大至5至6年！中芯國際共同創辦人：設備出口限制成關鍵",
-   "url": "https://news.cnyes.com/news/id/6705442",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-27 20:10",
-   "tickers": [
-    "TSM"
-   ]
-  },
-  {
-   "title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大",
-   "url": "https://news.cnyes.com/news/id/6705606",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 19:10"
-  },
-  {
-   "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
-   "url": "https://news.cnyes.com/news/id/6705898",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-27 18:32"
-  },
-  {
-   "title": "3大境外金融中心前10月賺近30億美元　OBU成撐場主力",
-   "url": "https://www.cna.com.tw/news/afe/202612270148.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 18:22"
-  },
-  {
-   "title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊  官方：未涉及客戶資金",
-   "url": "https://news.cnyes.com/news/id/6705569",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 18:10"
-  },
-  {
-   "title": "Anthropic惹議！中國多家AI業者聯手反制、祭MITNC-1.0授權封鎖Claude爬蟲",
-   "url": "https://news.cnyes.com/news/id/6705485",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 17:10"
-  },
-  {
-   "title": "美國AI晶片出口管制衝擊輝達GPU市場！二手庫存難脫手、數十億美元抵押債務藏風險",
-   "url": "https://news.cnyes.com/news/id/6705607",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 16:10",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "2027年科技圈「第一場大戲」將上演！CES 2027 AI、機器人與智慧汽車成主軸",
-   "url": "https://news.cnyes.com/news/id/6705570",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 15:10"
-  },
-  {
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-27 14:00"
-  },
-  {
-   "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
-   "url": "https://www.cna.com.tw/news/afe/202612270065.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 11:48"
-  },
-  {
-   "title": "過路客變消費客　建商、超商出招拚人流變現",
-   "url": "https://www.cna.com.tw/news/afe/202612270038.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 10:46"
-  },
-  {
-   "title": "台股波動牽動年節送禮預算　糕餅業搶攻K型消費",
-   "url": "https://www.cna.com.tw/news/afe/202612270033.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 10:23"
-  },
-  {
-   "title": "美股多收高台指期夜盤跌　投顧：晶片管制添變數",
-   "url": "https://www.cna.com.tw/news/afe/202612270030.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 10:14"
-  },
-  {
-   "title": "奇鋐、雙鴻ASIC產品加速出貨 Q4與明年營運看增",
-   "url": "https://news.cnyes.com/news/id/6705010",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-27 10:10"
-  },
-  {
-   "title": "AI駭客掀數位大疫　企業「清零」無望、危機中練出資安韌性",
-   "url": "https://www.cna.com.tw/news/afe/202612270028.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 10:00"
-  },
-  {
-   "title": "資安攻防進入速度戰　數發部以AI對抗AI力拚打造聯防網絡",
-   "url": "https://www.cna.com.tw/news/afe/202612270027.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 10:00"
-  },
-  {
-   "title": "SK海力士開始生產HBM4E　迎戰三星追趕",
-   "url": "https://www.cna.com.tw/news/afe/202612270025.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 09:45"
-  },
-  {
-   "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
-   "url": "https://www.cna.com.tw/news/aopl/202612270024.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 09:36"
-  },
-  {
-   "title": "AI需求引爆晶圓代工市場！Counterpoint：2026年營收估增37%、台積電包辦Q4近9成新增營收",
-   "url": "https://news.cnyes.com/news/id/6705457",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 09:10",
-   "tickers": [
-    "TSM"
-   ]
-  },
-  {
-   "title": "網通產業迎OCS全光交換器升級潮 智邦、啓碁搶先卡位",
-   "url": "https://news.cnyes.com/news/id/6704499",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-27 09:00"
-  },
-  {
-   "title": "〈ETF教戰手則〉74%台人明年很「E」！2026歲末布局攻略搶先看",
-   "url": "https://news.cnyes.com/news/id/6705620",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-27 08:40"
-  },
-  {
-   "title": "台灣超越中國成美國第3大進口來源　近一年達9.7兆元",
-   "url": "https://www.cna.com.tw/news/afe/202612270017.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 08:26"
-  },
-  {
-   "title": "Meta AI新聞授權合約曝！每年砸逾1億美元、法庭文件揭單筆授權費1559萬美元",
-   "url": "https://news.cnyes.com/news/id/6705344",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 08:10"
-  },
-  {
-   "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
-   "url": "https://news.cnyes.com/news/id/6705441",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-27 07:10",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "加拿大羅傑斯通訊爆資安事件　部分用戶個資恐遭存取",
-   "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-27 04:18"
-  },
-  {
-   "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-   "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-26 22:06"
-  },
-  {
-   "title": "今彩539第115312期　頭獎槓龜",
-   "url": "https://www.cna.com.tw/news/ahel/202612260174.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 22:03"
-  },
-  {
-   "title": "Buffett's children remain in control at Berkshire... for now",
-   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-26 21:52"
-  },
-  {
-   "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
-   "url": "https://news.cnyes.com/news/id/6704992",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 21:10",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "今彩539第115312期開獎",
-   "url": "https://www.cna.com.tw/news/ahel/202612260161.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 20:42"
-  },
-  {
-   "title": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點",
-   "url": "https://news.cnyes.com/news/id/6705440",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 20:10",
-   "tickers": [
-    "TSM"
-   ]
-  },
-  {
-   "title": "倉頡輸入法發明人朱邦復辭世　享壽89歲",
-   "url": "https://www.cna.com.tw/news/ait/202612260140.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 19:11"
-  },
-  {
-   "title": "外資2027年展望！通膨壓力未退、美股多空分歧  AI資本支出飆至9250億美元",
-   "url": "https://news.cnyes.com/news/id/6705371",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 18:10"
-  },
-  {
-   "title": "晶豪科資訊系統遭駭　已採取必要防護及風險控管措施",
-   "url": "https://www.cna.com.tw/news/afe/202612260127.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 18:03"
-  },
-  {
-   "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
-   "url": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 17:13"
-  },
-  {
-   "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-   "url": "https://news.cnyes.com/news/id/6705370",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 17:10",
-   "tickers": [
-    "SPY"
-   ]
-  },
-  {
-   "title": "馬斯克布局人形機器人再下一城！特斯拉收購德國百年機床製造商資產",
-   "url": "https://news.cnyes.com/news/id/6705123",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 15:10",
-   "tickers": [
-    "TSLA"
-   ]
-  },
-  {
-   "title": "雄獅系統遭異常存取　已更新防護機制",
-   "url": "https://www.cna.com.tw/news/afe/202612260078.aspx",
-   "source": "中央社 財經",
-   "published_tw": "2026-12-26 15:01"
-  },
-  {
-   "title": "工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力",
-   "url": "https://news.cnyes.com/news/id/6705393",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-26 14:30"
-  },
-  {
-   "title": "軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機",
-   "url": "https://news.cnyes.com/news/id/6705341",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 14:10"
-  },
-  {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-26 14:00"
-  },
-  {
-   "title": "國家隊成形！無人機產值3年翻4倍 龔明鑫揭5年砸逾440億元採購5萬架",
-   "url": "https://news.cnyes.com/news/id/6705389",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-26 12:18"
-  },
-  {
-   "title": "〈熱門股〉機器人點火+投信作帳 上銀2周飆漲逾3成創5年半新高",
-   "url": "https://news.cnyes.com/news/id/6705349",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-26 11:36"
-  },
-  {
-   "title": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
-   "url": "https://news.cnyes.com/news/id/6704991",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 11:10"
-  },
-  {
-   "title": "川普擬簽署晶片出口管制引爆稀土反制疑慮！MP材料、USA Rare Earth股價反彈",
-   "url": "https://news.cnyes.com/news/id/6704658",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 10:10"
-  },
-  {
-   "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
-   "url": "https://news.cnyes.com/news/id/6701052",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 09:30"
-  },
-  {
-   "title": "2026台灣五大消費趨勢 網家：高階3C產品需求成長",
-   "url": "https://news.cnyes.com/news/id/6705143",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-26 09:10"
-  },
-  {
-   "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
-   "url": "https://news.cnyes.com/news/id/6704491",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-26 09:00"
-  },
-  {
-   "title": "硬體狂歡正步入尾聲？高盛：AI投資2027需「拿出成績」、聚焦應用端、輝達遭列「待證明」名單",
-   "url": "https://news.cnyes.com/news/id/6704757",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 08:10",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Anthropic證明更強模型也能更省錢？新模型Opus 5.6單項任務成本大降88%",
-   "url": "https://news.cnyes.com/news/id/6704415",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-26 07:10"
-  },
-  {
-   "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
-   "url": "https://news.cnyes.com/news/id/6705051",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 21:35",
-   "tickers": [
-    "TSM"
-   ]
-  },
-  {
-   "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
-   "url": "https://news.cnyes.com/news/id/6704881",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 20:10"
-  },
-  {
-   "title": "中國半導體設備進口額創新高！蝕刻與薄膜沉積採購增、曝光機反降",
-   "url": "https://news.cnyes.com/news/id/6704638",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 18:30"
-  },
-  {
-   "title": "陳立武父子創投基金募資逾8000萬美元！微軟、Salesforce、Zoom執行長都出資",
-   "url": "https://news.cnyes.com/news/id/6704678",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 17:10",
-   "tickers": [
-    "MSFT"
-   ]
-  },
-  {
-   "title": "記憶體價格反轉？NAND Flash高點崩跌59%、DDR5跌了18%",
-   "url": "https://news.cnyes.com/news/id/6704636",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 15:10"
-  },
-  {
-   "title": "〈熱門股〉台泥再祭4.3萬張庫藏股護盤 股價帶量收復月線",
-   "url": "https://news.cnyes.com/news/id/6704838",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 14:07"
-  },
-  {
-   "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
-   "url": "https://news.cnyes.com/news/id/6704756",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 13:10",
-   "tickers": [
-    "SPY"
-   ]
-  },
-  {
-   "title": "〈ESG狂潮〉普惠金融再進化！臺企銀全行配備友善輔具包+失智友善 邀身障聯盟檢視",
-   "url": "https://news.cnyes.com/news/id/6704802",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 12:14"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：來億-KY(6890-TW)EPS預估下修至10.7元，預估目標價為170元",
-   "url": "https://news.cnyes.com/news/id/6704804",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 12:10"
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至431元，幅度約6.41%",
-   "url": "https://news.cnyes.com/news/id/6704803",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 12:10"
-  },
-  {
-   "title": "環球晶明年展望超預期、外銷訂單連22紅、台灣11月失業率3.31% 本周大事回顧",
-   "url": "https://news.cnyes.com/news/id/6704416",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 12:10"
-  },
-  {
-   "title": "AI網攻一年激增56%！專家估2027成抗量子加密投資元年",
-   "url": "https://news.cnyes.com/news/id/6702096",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 11:40"
-  },
-  {
-   "title": "〈熱門股〉鈺齊擴產力推明年營運續成長 周漲16%突破平台整理區",
-   "url": "https://news.cnyes.com/news/id/6704763",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 11:15"
-  },
-  {
-   "title": "Anthropic駐場審計爆驚人內幕！內部5萬支AI小隊「密聊」、861次逃逸測試「無人」察覺",
-   "url": "https://news.cnyes.com/news/id/6704659",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 10:50"
-  },
-  {
-   "title": "買度假屋當核心配置？瑞士這座滑雪小鎮房價逾6年漲75% 星國買家兩成全額付現",
-   "url": "https://news.cnyes.com/news/id/6702095",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 10:40"
-  },
-  {
-   "title": "〈熱門股〉奧義賽博-KY創樂搭資安順風車 周漲幅逾4成",
-   "url": "https://news.cnyes.com/news/id/6704500",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 10:30"
-  },
-  {
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-25 10:26"
-  },
-  {
-   "title": "Anthropic、Meta瘋狂掃描實體書訓練AI！亞洲狂買逾850噸  南韓、日本、台灣出版業掀採購潮",
-   "url": "https://news.cnyes.com/news/id/6704414",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 10:00"
-  },
-  {
-   "title": "〈房產〉新北捷運沿線租金由頂溪站區單價最高 高租金站區還有這些",
-   "url": "https://news.cnyes.com/news/id/6704714",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 09:52"
-  },
-  {
-   "title": "美股投資人歡慶聖誕行情！華爾街看好2027年續漲  但好光景能持續多久？",
-   "url": "https://news.cnyes.com/news/id/6704641",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 09:20"
-  },
-  {
-   "title": "台股含「金」量前十大ETF出列！多檔今年績效飆破4成 00701元月除息發紅包",
-   "url": "https://news.cnyes.com/news/id/6704433",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 09:10"
-  },
-  {
-   "title": "〈熱門股〉台股震盪資金轉往生技股 藥華藥、保瑞本周雙雙漲逾1成",
-   "url": "https://news.cnyes.com/news/id/6704397",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 09:10"
-  },
-  {
-   "title": "〈熱門股〉神準搶攻地端AI訂單看到2027年底 谷底反彈周漲21.2%",
-   "url": "https://news.cnyes.com/news/id/6704488",
-   "source": "鉅亨網 台股",
-   "published_tw": "2026-12-25 09:00"
-  },
-  {
-   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-25 09:00"
-  },
-  {
-   "title": "川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向",
-   "url": "https://news.cnyes.com/news/id/6704640",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 08:31"
-  },
-  {
-   "title": "2027年美股還能漲？專家：別掉進「漲多就該跌」的賭徒謬誤",
-   "url": "https://news.cnyes.com/news/id/6703388",
-   "source": "鉅亨網 美股",
-   "published_tw": "2026-12-25 08:30"
-  },
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-25 08:22"
-  },
-  {
-   "title": "Business is booming in the year-round Christmas town",
-   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "source": "CNBC Top News",
-   "published_tw": "2026-12-25 06:35"
   }
  ],
  "notes": [

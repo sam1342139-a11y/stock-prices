@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-28 01:07:09",
+ "generated_at_utc": "2026-12-29 03:43:02",
  "problems": [],
  "sources": [
   {
@@ -51,6 +51,36 @@
  "by_code": {
   "2330": [
    {
+    "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+    "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-29 10:24"
+   },
+   {
+    "title": "〈台股開盤〉台積電率被動元件、PCB及權值股走高 大盤站回38K",
+    "url": "https://news.cnyes.com/news/id/6707411",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 09:25"
+   },
+   {
+    "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+    "url": "https://news.cnyes.com/news/id/6707111",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 00:00"
+   },
+   {
+    "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+    "url": "https://news.cnyes.com/news/id/6706734",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 18:13"
+   },
+   {
+    "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
+    "url": "https://news.cnyes.com/news/id/6706722",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 18:02"
+   },
+   {
     "title": "中國晶片製造與台積電差距擴大至5至6年！中芯國際共同創辦人：設備出口限制成關鍵",
     "url": "https://news.cnyes.com/news/id/6705442",
     "source": "鉅亨網 台股",
@@ -97,18 +127,6 @@
     "url": "https://news.cnyes.com/news/id/6701499",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-22 14:29"
-   },
-   {
-    "title": "台股早盤跌逾500點　台積電跌35元",
-    "url": "https://www.cna.com.tw/news/afe/202612220026.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-22 09:13"
-   },
-   {
-    "title": "〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元",
-    "url": "https://news.cnyes.com/news/id/6700588",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 18:19"
    }
   ],
   "2454": [
@@ -127,6 +145,18 @@
   ],
   "2317": [
    {
+    "title": "鴻海旗下富智康前進CES 2027 展示新一代車用E/EA與自駕通訊技術",
+    "url": "https://news.cnyes.com/news/id/6706755",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 18:13"
+   },
+   {
+    "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+    "url": "https://news.cnyes.com/news/id/6706734",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 18:13"
+   },
+   {
     "title": "鴻海子公司處分FSK全數股權　處分利益約6.4億元",
     "url": "https://www.cna.com.tw/news/afe/202612220287.aspx",
     "source": "中央社 財經",
@@ -143,32 +173,14 @@
     "url": "https://news.cnyes.com/news/id/6701550",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-22 16:26"
-   },
-   {
-    "title": "鴻海首度前進CES 展出AI與電動車垂直整合技術",
-    "url": "https://news.cnyes.com/news/id/6700406",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 15:51"
    }
   ],
   "2382": [
    {
-    "title": "廣達旗下雲達總經理楊麒令宣布退休 明年1月4日卸下職務",
-    "url": "https://news.cnyes.com/news/id/6701211",
+    "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+    "url": "https://news.cnyes.com/news/id/6706734",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 09:27"
-   },
-   {
-    "title": "廣達伺服器事業交棒　研發出身趙茂贊明年1/5接任",
-    "url": "https://www.cna.com.tw/news/afe/202612210310.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-21 23:31"
-   },
-   {
-    "title": "廣達伺服器大將楊麒令明年1/4退休　繼任人選待拍板",
-    "url": "https://www.cna.com.tw/news/afe/202612210297.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-21 22:00"
+    "published_tw": "2026-12-28 18:13"
    }
   ],
   "2303": [],
@@ -207,22 +219,9 @@
     "url": "https://www.cna.com.tw/news/afe/202612250015.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-25 08:37"
-   },
-   {
-    "title": "〈國泰金經濟調查〉景氣樂觀情緒降溫 逾半民眾估年終獎金領1至3個月",
-    "url": "https://news.cnyes.com/news/id/6700083",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 09:45"
    }
   ],
-  "2891": [
-   {
-    "title": "超車臺銀奪國銀第一！中信金吞安泰銀總存款市占飆8.7% 惠譽解析4大影響",
-    "url": "https://news.cnyes.com/news/id/6700379",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 15:05"
-   }
-  ],
+  "2891": [],
   "2886": [
    {
     "title": "鉅亨速報 - Factset 最新調查：兆豐金(2886-TW)目標價調降至50.2元，幅度約4.56%",
@@ -245,6 +244,12 @@
   "5880": [],
   "1216": [
    {
+    "title": "中保科集團攜手統一超導入「AI 智慧門市動線行為偵測系統」",
+    "url": "https://news.cnyes.com/news/id/6707447",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 09:54"
+   },
+   {
     "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
     "url": "https://www.cna.com.tw/news/afe/202612270065.aspx",
     "source": "中央社 財經",
@@ -255,12 +260,6 @@
     "url": "https://news.cnyes.com/news/id/6702719",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-23 16:47"
-   },
-   {
-    "title": "統一超羊年福袋來了 頭獎首度推股票投資金300萬元",
-    "url": "https://news.cnyes.com/news/id/6701261",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 10:06"
    }
   ],
   "1303": [
@@ -316,15 +315,27 @@
     "url": "https://www.cna.com.tw/news/afe/202612230348.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-23 21:44"
-   },
-   {
-    "title": "研華品牌價值首度突破10億美元 創歷史新高年增22%",
-    "url": "https://news.cnyes.com/news/id/6701359",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 11:36"
    }
   ],
   "2603": [
+   {
+    "title": "長榮總座異動 明年2月生效",
+    "url": "https://news.cnyes.com/news/id/6707113",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 23:23"
+   },
+   {
+    "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至49.56元，預估目標價為280.5元",
+    "url": "https://news.cnyes.com/news/id/6706363",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 12:10"
+   },
+   {
+    "title": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)目標價調升至280.5元，幅度約5.85%",
+    "url": "https://news.cnyes.com/news/id/6706361",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-28 12:10"
+   },
    {
     "title": "長榮航長期贊助台灣體育發展 蟬聯「運動推手獎」二大獎項",
     "url": "https://news.cnyes.com/news/id/6704453",
@@ -336,12 +347,6 @@
     "url": "https://www.cna.com.tw/news/afe/202612230361.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-23 22:33"
-   },
-   {
-    "title": "〈焦點股〉長榮航大漲半根停板 有望挑戰5字頭歷史新高價",
-    "url": "https://news.cnyes.com/news/id/6700478",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 16:43"
    }
   ],
   "3008": [],
@@ -365,14 +370,7 @@
     "published_tw": "2026-12-24 14:22"
    }
   ],
-  "0050": [
-   {
-    "title": "0050投資人數突破417萬人再創高 主動式ETF逾7成掉粉",
-    "url": "https://news.cnyes.com/news/id/6700827",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-21 21:36"
-   }
-  ]
+  "0050": []
  },
  "notes": [
   "33 檔大型股＋0050 近 7 天的新聞標題（鉅亨網台股、中央社財經），只存標題與連結；用公司名稱或代號比對標題，可能有少數誤判"

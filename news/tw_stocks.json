@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-29 03:43:02",
+ "generated_at_utc": "2026-12-30 01:53:26",
  "problems": [],
  "sources": [
   {
@@ -103,30 +103,6 @@
     "url": "https://news.cnyes.com/news/id/6703779",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-24 13:06"
-   },
-   {
-    "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
-    "url": "https://www.cna.com.tw/news/afe/202612230013.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-23 07:51"
-   },
-   {
-    "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
-    "url": "https://news.cnyes.com/news/id/6701855",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-23 05:10"
-   },
-   {
-    "title": "三大法人計賣超台股191億元 外資反手摜殺台積電提款逾百億元",
-    "url": "https://news.cnyes.com/news/id/6701605",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 16:54"
-   },
-   {
-    "title": "美晶片3法強制裝GPS追蹤？經部急拋4點定錨台積電等大廠：守法規不踩紅線",
-    "url": "https://news.cnyes.com/news/id/6701499",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 14:29"
    }
   ],
   "2454": [
@@ -135,15 +111,15 @@
     "url": "https://www.cna.com.tw/news/afe/202612240328.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-24 19:49"
-   },
-   {
-    "title": "【別再只盯輝達！】ASIC超車GPU！聯發科、世芯、創意三大天王，誰是2027最大贏家？",
-    "url": "https://news.cnyes.com/news/id/6702193",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-23 08:50"
    }
   ],
   "2317": [
+   {
+    "title": "外資加碼224億元連四買 聯電及鴻海同獲青睞",
+    "url": "https://news.cnyes.com/news/id/6708058",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 17:55"
+   },
    {
     "title": "鴻海旗下富智康前進CES 2027 展示新一代車用E/EA與自駕通訊技術",
     "url": "https://news.cnyes.com/news/id/6706755",
@@ -155,27 +131,15 @@
     "url": "https://news.cnyes.com/news/id/6706734",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-28 18:13"
-   },
-   {
-    "title": "鴻海子公司處分FSK全數股權　處分利益約6.4億元",
-    "url": "https://www.cna.com.tw/news/afe/202612220287.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-22 20:21"
-   },
-   {
-    "title": "SK Networks收購FSK L&S 鴻海子公司出清持股獲利6.4億元",
-    "url": "https://news.cnyes.com/news/id/6701763",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 20:08"
-   },
-   {
-    "title": "鴻海攜旗下廣宇結盟川崎重工 在台成立合資公司攻AI機器人",
-    "url": "https://news.cnyes.com/news/id/6701550",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 16:26"
    }
   ],
   "2382": [
+   {
+    "title": "研調：廣達持續受惠美系雲端客戶釋單 估明年占比達20.5%",
+    "url": "https://news.cnyes.com/news/id/6708381",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-30 08:43"
+   },
    {
     "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
     "url": "https://news.cnyes.com/news/id/6706734",
@@ -183,31 +147,31 @@
     "published_tw": "2026-12-28 18:13"
    }
   ],
-  "2303": [],
-  "2308": [
+  "2303": [
    {
-    "title": "台達電品牌價值10.61億美元、成長幅度37% 雙創歷年最佳",
-    "url": "https://news.cnyes.com/news/id/6701741",
+    "title": "外資加碼224億元連四買 聯電及鴻海同獲青睞",
+    "url": "https://news.cnyes.com/news/id/6708058",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 19:50"
+    "published_tw": "2026-12-29 17:55"
    }
   ],
+  "2308": [],
   "2412": [
    {
     "title": "中華電每名員工將發3萬元激勵金　歷年新高",
     "url": "https://www.cna.com.tw/news/afe/202612230363.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-23 22:46"
-   },
-   {
-    "title": "中華電信簡志誠：AI降低駭客攻擊門檻但也可用來防禦 零信任與PQC成未來趨勢",
-    "url": "https://news.cnyes.com/news/id/6701522",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-22 15:03"
    }
   ],
   "2881": [],
   "2882": [
+   {
+    "title": "國泰金2027年徵才聚焦3領域　儲備幹部招76人",
+    "url": "https://www.cna.com.tw/news/afe/202612290339.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-29 22:34"
+   },
    {
     "title": "從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐",
     "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
@@ -222,14 +186,7 @@
    }
   ],
   "2891": [],
-  "2886": [
-   {
-    "title": "鉅亨速報 - Factset 最新調查：兆豐金(2886-TW)目標價調降至50.2元，幅度約4.56%",
-    "url": "https://news.cnyes.com/news/id/6702162",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-23 08:10"
-   }
-  ],
+  "2886": [],
   "2884": [],
   "2892": [],
   "2880": [
@@ -268,12 +225,6 @@
     "url": "https://news.cnyes.com/news/id/6704118",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-24 18:05"
-   },
-   {
-    "title": "漢達宣布HND-039商業化策略 美國市場自行銷售、東南亞與台灣授權友華",
-    "url": "https://news.cnyes.com/news/id/6701706",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-23 08:12"
    }
   ],
   "2002": [
@@ -307,7 +258,14 @@
     "published_tw": "2026-12-23 13:30"
    }
   ],
-  "2379": [],
+  "2379": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：瑞昱(2379-TW)目標價調升至840元，幅度約3.45%",
+    "url": "https://news.cnyes.com/news/id/6708611",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-30 08:10"
+   }
+  ],
   "2383": [],
   "2395": [
    {
@@ -318,6 +276,12 @@
    }
   ],
   "2603": [
+   {
+    "title": "長榮鋼駁內線交易指控 股利收益早已公開 籲勿散布不實訊息",
+    "url": "https://news.cnyes.com/news/id/6707672",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 13:39"
+   },
    {
     "title": "長榮總座異動 明年2月生效",
     "url": "https://news.cnyes.com/news/id/6707113",
@@ -359,7 +323,14 @@
    }
   ],
   "3034": [],
-  "3231": [],
+  "3231": [
+   {
+    "title": "鉅亨速報 - Factset 最新調查：緯創(3231-TW)EPS預估上修至19.22元，預估目標價為275元",
+    "url": "https://news.cnyes.com/news/id/6708338",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-29 22:11"
+   }
+  ],
   "3661": [],
   "3711": [],
   "6669": [

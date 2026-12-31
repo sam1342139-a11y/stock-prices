@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-31 15:39:00",
+ "generated_at_utc": "2026-12-31 18:59:06",
  "problems": [],
  "sources": [
   "貝萊德台灣官網 www.blackrock.com/tw（0040B002）",
@@ -27,18 +27,14 @@
    "held": true,
    "core": false,
    "source": "貝萊德台灣官網 歷史淨值下載檔",
-   "latest_nav": 964.0,
-   "latest_date": "2026-12-30",
-   "chg_1d_pct": 0.1,
-   "prev_date": "2026-12-29",
-   "chg_1m_pct": 0.42,
-   "chg_3m_pct": -3.79,
-   "chg_1y_pct": -1.93,
+   "latest_nav": 951.0,
+   "latest_date": "2026-12-31",
+   "chg_1d_pct": -1.35,
+   "prev_date": "2026-12-30",
+   "chg_1m_pct": -1.35,
+   "chg_3m_pct": -4.8,
+   "chg_1y_pct": -2.36,
    "history_1y": [
-    [
-     "2025-12-30",
-     983.0
-    ],
     [
      "2025-12-31",
      974.0
@@ -1046,6 +1042,10 @@
     [
      "2026-12-30",
      964.0
+    ],
+    [
+     "2026-12-31",
+     951.0
     ]
    ],
    "div_freq": "月配",
@@ -1053,8 +1053,8 @@
    "div_last_amount": 6.85,
    "div_last_rate_pct": 0.71,
    "div_annualized_est_pct": 8.52,
-   "div_ytd_count": 11,
-   "div_ytd_avg_annualized_est_pct": 8.12,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-11-30",
@@ -1477,8 +1477,8 @@
    "div_last_amount": 0.087,
    "div_last_rate_pct": 0.81,
    "div_annualized_est_pct": 9.72,
-   "div_ytd_count": 11,
-   "div_ytd_avg_annualized_est_pct": 9.27,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-11-25",
@@ -1909,8 +1909,8 @@
    "div_last_amount": 1.6812,
    "div_last_rate_pct": 0.02,
    "div_annualized_est_pct": 0.02,
-   "div_ytd_count": 1,
-   "div_ytd_avg_annualized_est_pct": 0.02,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-08-03",
@@ -3117,8 +3117,8 @@
    "div_last_amount": 0.0485,
    "div_last_rate_pct": 0.44,
    "div_annualized_est_pct": 5.28,
-   "div_ytd_count": 11,
-   "div_ytd_avg_annualized_est_pct": 5.05,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-11-30",
@@ -3541,8 +3541,8 @@
    "div_last_amount": 0.671,
    "div_last_rate_pct": 0.54,
    "div_annualized_est_pct": 6.48,
-   "div_ytd_count": 12,
-   "div_ytd_avg_annualized_est_pct": 5.88,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-12-08",
@@ -3969,8 +3969,8 @@
    "div_last_amount": 0.073,
    "div_last_rate_pct": 0.63,
    "div_annualized_est_pct": 7.56,
-   "div_ytd_count": 11,
-   "div_ytd_avg_annualized_est_pct": 7.29,
+   "div_ytd_count": 0,
+   "div_ytd_avg_annualized_est_pct": null,
    "div_history": [
     [
      "2026-11-30",

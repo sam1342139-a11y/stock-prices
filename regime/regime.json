@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-30 21:54:01",
+ "generated_at_utc": "2026-12-31 02:18:42",
  "problems": [],
  "sources": [
   {
@@ -115,14 +115,14 @@
   },
   "soxx_vs_spy": {
    "name": "SOXX 相對 SPY 近 20 日",
-   "value": -3.63,
+   "value": -3.58,
    "date": "2026-12-30",
    "score": 1,
    "color": "黃",
    "threshold": "SOXX 20 日報酬 − SPY 20 日報酬；>0 綠；−5%～0 黃；<−5% 紅",
    "source": "Twelve Data SOXX、SPY",
    "unit": "百分點",
-   "soxx_20d_pct": -4.91,
+   "soxx_20d_pct": -4.86,
    "spy_20d_pct": -1.28,
    "from": "2026-12-01"
   }

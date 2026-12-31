@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-30 01:59:02",
+ "generated_at_utc": "2026-12-31 01:49:27",
  "problems": [
   "Nasdaq 財報日曆 2026-12-28 讀取失敗：https://api.nasdaq.com/api/calendar/earnings：TimeoutError",
   "Nasdaq 財報日曆 2026-12-29 讀取失敗：https://api.nasdaq.com/api/calendar/earnings：TimeoutError",
@@ -42,7 +42,7 @@
    "url": "https://mops.twse.com.tw/mops/#/web/t100sb02_1"
   }
  ],
- "today_tw": "2026-12-30",
+ "today_tw": "2026-12-31",
  "recent_rule": "最近 3 天內（含今天，台灣時間）已召開或已公布",
  "recent": [],
  "upcoming": [

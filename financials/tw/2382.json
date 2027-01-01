@@ -34,7 +34,7 @@
    "gross_margin_pct": 6.5,
    "op_margin_pct": 3.0,
    "net_margin_pct": 2.8,
-   "revenue_yoy_pct": -3.7,
+   "revenue_yoy_pct": null,
    "revenue_qoq_pct": -14.6,
    "debt_to_equity": 0.28,
    "interest_to_op_income": 0.212,
@@ -658,11 +658,11 @@
   },
   {
    "label": "problems",
-   "value": "無"
+   "value": "2382 22Q4 查不到 revenue_yoy_pct"
   },
   {
    "label": "更新時間",
-   "value": "2026-12-31T18:16:33Z"
+   "value": "2027-01-01T18:35:53Z"
   }
  ]
 }

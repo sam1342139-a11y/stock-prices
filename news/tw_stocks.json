@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-31 01:43:39",
+ "generated_at_utc": "2027-01-01 01:55:03",
  "problems": [],
  "sources": [
   {
@@ -51,6 +51,24 @@
  "by_code": {
   "2330": [
    {
+    "title": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
+    "url": "https://news.cnyes.com/news/id/6710708",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 20:49"
+   },
+   {
+    "title": "〈2026封關〉成熟製程掀漲價潮 聯電年漲68.5% 贏過台積電",
+    "url": "https://news.cnyes.com/news/id/6710385",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 16:50"
+   },
+   {
+    "title": "〈2026封關〉台積電獲利創高 股價先攻後守年漲38.7% 市值增約15.6兆元",
+    "url": "https://news.cnyes.com/news/id/6710382",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 16:30"
+   },
+   {
     "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
     "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
     "source": "中央社 財經",
@@ -97,23 +115,23 @@
     "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-25 10:33"
-   },
-   {
-    "title": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？",
-    "url": "https://news.cnyes.com/news/id/6703779",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-24 13:06"
    }
   ],
   "2454": [
    {
-    "title": "蔡力行帶領聯發科布局AI　獲經濟學人頂尖CEO肯定",
-    "url": "https://www.cna.com.tw/news/afe/202612240328.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-24 19:49"
+    "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
+    "url": "https://news.cnyes.com/news/id/6710492",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 18:50"
    }
   ],
   "2317": [
+   {
+    "title": "〈2026年封關〉鴻海漲逾3成後回落全年收跌 明年營運續戰新高",
+    "url": "https://news.cnyes.com/news/id/6710387",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 16:58"
+   },
    {
     "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
     "url": "https://news.cnyes.com/news/id/6709370",
@@ -155,6 +173,18 @@
   ],
   "2303": [
    {
+    "title": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心",
+    "url": "https://news.cnyes.com/news/id/6710579",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 18:54"
+   },
+   {
+    "title": "〈2026封關〉成熟製程掀漲價潮 聯電年漲68.5% 贏過台積電",
+    "url": "https://news.cnyes.com/news/id/6710385",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 16:50"
+   },
+   {
     "title": "外資加碼224億元連四買 聯電及鴻海同獲青睞",
     "url": "https://news.cnyes.com/news/id/6708058",
     "source": "鉅亨網 台股",
@@ -162,6 +192,18 @@
    }
   ],
   "2308": [
+   {
+    "title": "台達電創辦人鄭崇華逝 從15人小廠走向全球 小行星「Chengbruce」留名星空",
+    "url": "https://news.cnyes.com/news/id/6710228",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 15:15"
+   },
+   {
+    "title": "台達電創辦人暨榮譽董事長鄭崇華辭世 享耆壽92歲",
+    "url": "https://news.cnyes.com/news/id/6710202",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 14:23"
+   },
    {
     "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
     "url": "https://news.cnyes.com/news/id/6709370",
@@ -177,32 +219,13 @@
     "url": "https://www.cna.com.tw/news/afe/202612290339.aspx",
     "source": "中央社 財經",
     "published_tw": "2026-12-29 22:34"
-   },
-   {
-    "title": "從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐",
-    "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-25 08:37"
-   },
-   {
-    "title": "視AI算力為新能源　國泰金聯手OpenAI搶攻法金商機",
-    "url": "https://www.cna.com.tw/news/afe/202612250015.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-25 08:37"
    }
   ],
   "2891": [],
   "2886": [],
   "2884": [],
   "2892": [],
-  "2880": [
-   {
-    "title": "李洋親頒金控最狂！華南金連15年奪運動推手獎 深耕棒球20年躍升「銀質」",
-    "url": "https://news.cnyes.com/news/id/6704132",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-24 18:08"
-   }
-  ],
+  "2880": [],
   "2885": [],
   "5880": [],
   "1216": [
@@ -221,21 +244,45 @@
   ],
   "1303": [
    {
+    "title": "〈2026封關〉南亞受惠AI電子材料需求強勁 年漲2倍為傳產表現最佳",
+    "url": "https://news.cnyes.com/news/id/6710629",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 19:31"
+   },
+   {
+    "title": "台塑三寶公告處分南電南亞科實際結果　共變現206億元",
+    "url": "https://www.cna.com.tw/news/afe/202612310268.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-31 18:40"
+   },
+   {
+    "title": "南亞科南台灣投資再出手 以10.44億元標下屏東市2121坪建地",
+    "url": "https://news.cnyes.com/news/id/6710421",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 17:12"
+   },
+   {
     "title": "台灣大策略結盟伊藤忠商事 拓展日本、東南亞及美國市場跨境ICT服務",
     "url": "https://news.cnyes.com/news/id/6709255",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-30 17:19"
-   },
-   {
-    "title": "〈技嘉尾牙〉歐美與地端AI雙引擎撐腰 董座葉培城喊不計東南亞明年照樣高成長",
-    "url": "https://news.cnyes.com/news/id/6704118",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-24 18:05"
    }
   ],
   "2002": [],
   "2327": [],
   "2345": [
+   {
+    "title": "智邦獲確認不適用美出口管制　感謝台美協助釐清",
+    "url": "https://www.cna.com.tw/news/afe/202612310287.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2026-12-31 19:34"
+   },
+   {
+    "title": "〈2026封關〉網通廠AI、低軌、資安三大引擎齊發 智邦漲停封關年漲58.2% 啟碁飆190.9%",
+    "url": "https://news.cnyes.com/news/id/6710399",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 18:10"
+   },
    {
     "title": "〈焦點股〉智邦美國出口管制警報解除 股價跳空大漲重返1800元",
     "url": "https://news.cnyes.com/news/id/6709967",
@@ -250,6 +297,12 @@
    }
   ],
   "2357": [
+   {
+    "title": "〈2026封關〉AI伺服器撐腰PC產業 華碩年漲46.2% 微星、宏碁年線雙雙翻紅",
+    "url": "https://news.cnyes.com/news/id/6710388",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 17:40"
+   },
    {
     "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
     "url": "https://news.cnyes.com/news/id/6704491",
@@ -268,6 +321,12 @@
   "2383": [],
   "2395": [],
   "2603": [
+   {
+    "title": "還有職缺嗎？長榮給出年終獎金18個月 員工又被百萬獎金砸醒",
+    "url": "https://news.cnyes.com/news/id/6710019",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 10:12"
+   },
    {
     "title": "長榮鋼駁內線交易指控 股利收益早已公開 籲勿散布不實訊息",
     "url": "https://news.cnyes.com/news/id/6707672",
@@ -291,12 +350,6 @@
     "url": "https://news.cnyes.com/news/id/6706361",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-28 12:10"
-   },
-   {
-    "title": "長榮航長期贊助台灣體育發展 蟬聯「運動推手獎」二大獎項",
-    "url": "https://news.cnyes.com/news/id/6704453",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-24 23:00"
    }
   ],
   "3008": [],
@@ -324,16 +377,23 @@
    }
   ],
   "3661": [],
-  "3711": [],
-  "6669": [
+  "3711": [
    {
-    "title": "《價值型投資 最新產業研究報告》緯穎 (6669-TW) 美國晶片管制案過關，AI機櫃出貨會受影響嗎",
-    "url": "https://news.cnyes.com/news/id/6703847",
+    "title": "〈2026封關〉日月光投控年漲逾1倍 先進封裝營收明年拚再翻倍 京元電跌逾3成",
+    "url": "https://news.cnyes.com/news/id/6710386",
     "source": "鉅亨網 台股",
-    "published_tw": "2026-12-24 14:22"
+    "published_tw": "2026-12-31 17:20"
    }
   ],
-  "0050": []
+  "6669": [],
+  "0050": [
+   {
+    "title": "台股主動式ETF風光不再！8檔績效全輸0050 投資人掀撤退潮",
+    "url": "https://news.cnyes.com/news/id/6709610",
+    "source": "鉅亨網 台股",
+    "published_tw": "2026-12-31 10:24"
+   }
+  ]
  },
  "notes": [
   "33 檔大型股＋0050 近 7 天的新聞標題（鉅亨網台股、中央社財經），只存標題與連結；用公司名稱或代號比對標題，可能有少數誤判"

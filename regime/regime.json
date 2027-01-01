@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01 08:55:55",
+ "generated_at_utc": "2027-01-01 21:53:44",
  "problems": [
   "財政部殖利率抓不到，改用 FRED：HTTP 404：<!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><title>404 Page not found | U.S. Department of the Treasury</title><meta name=description content=\"The Department of the Treas"
  ],
@@ -37,13 +37,13 @@
    "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"
   }
  ],
- "date_tw": "2027-01-01",
+ "date_tw": "2027-01-02",
  "total": 2,
  "level": "綠",
  "max_possible": 14,
  "items_scored": 7,
  "rule": "每項 0 綠／1 黃／2 紅；總分 0～3 綠、4～6 黃、7 以上紅。規則見 docs/REGIME.md",
- "compared_with": "2026-12-31",
+ "compared_with": "2027-01-01",
  "turned_yellow": [],
  "turned_red": [],
  "items": {

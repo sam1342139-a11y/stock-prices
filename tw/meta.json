@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-31 17:44:28",
+ "generated_at_utc": "2027-01-01 17:38:05",
  "problems": [
-  "證交所最新資料日期 2026-12-30 不是今天 2027-01-01（可能尚未更新或休市）",
-  "為控制 tw/latest.csv 在 90KB 內，省略成交金額最小的 69 檔（非一般股票優先省略）"
+  "證交所最新資料日期 2026-12-31 不是今天 2027-01-02（可能尚未更新或休市）",
+  "為控制 tw/latest.csv 在 90KB 內，省略成交金額最小的 71 檔（非一般股票優先省略）"
  ],
  "sources": [
   {
@@ -18,10 +18,10 @@
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=YYYYMMDD&selectType=ALLBUT0999&response=json"
   }
  ],
- "date": "2026-12-30",
- "rows": 1337,
- "omitted": 69,
- "latest_csv_bytes": 89473,
+ "date": "2026-12-31",
+ "rows": 1335,
+ "omitted": 71,
+ "latest_csv_bytes": 89483,
  "units": {
   "close/high/low": "元",
   "volume": "張（1 張 = 1,000 股）",
@@ -107,11 +107,15 @@
                          "updated": false,
                          "note": "非月營收抓取期間（每月 10～16 日），tw/revenue.csv 維持上次內容",
                          "last": {
-                          "updated": true,
-                          "rows": 1082,
-                          "ym": [
-                           "2026-11"
-                          ]
+                          "updated": false,
+                          "note": "非月營收抓取期間（每月 10～16 日），tw/revenue.csv 維持上次內容",
+                          "last": {
+                           "updated": true,
+                           "rows": 1082,
+                           "ym": [
+                            "2026-11"
+                           ]
+                          }
                          }
                         }
                        }

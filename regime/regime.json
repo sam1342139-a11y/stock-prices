@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01 02:31:46",
+ "generated_at_utc": "2027-01-01 03:38:35",
  "problems": [
   "財政部殖利率抓不到，改用 FRED：HTTP 404：<!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><title>404 Page not found | U.S. Department of the Treasury</title><meta name=description content=\"The Department of the Treas"
  ],
@@ -49,8 +49,8 @@
  "items": {
   "vix": {
    "name": "VIX 恐慌指數",
-   "value": 16.82,
-   "date": "2026-12-30",
+   "value": 17.69,
+   "date": "2026-12-31",
    "score": 0,
    "color": "綠",
    "threshold": "<18 綠；18～25 黃；>25 紅",

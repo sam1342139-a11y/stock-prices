@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01 01:55:03",
+ "generated_at_utc": "2027-01-02 01:59:14",
  "problems": [],
  "sources": [
   {
@@ -50,6 +50,24 @@
  },
  "by_code": {
   "2330": [
+   {
+    "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+    "url": "https://news.cnyes.com/news/id/6711153",
+    "source": "鉅亨網 台股",
+    "published_tw": "2027-01-01 16:50"
+   },
+   {
+    "title": "台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇",
+    "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2027-01-01 12:51"
+   },
+   {
+    "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+    "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+    "source": "中央社 財經",
+    "published_tw": "2027-01-01 10:32"
+   },
    {
     "title": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
     "url": "https://news.cnyes.com/news/id/6710708",
@@ -103,18 +121,6 @@
     "url": "https://news.cnyes.com/news/id/6705442",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-27 20:10"
-   },
-   {
-    "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
-    "url": "https://news.cnyes.com/news/id/6705051",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-25 21:35"
-   },
-   {
-    "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
-    "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
-    "source": "中央社 財經",
-    "published_tw": "2026-12-25 10:33"
    }
   ],
   "2454": [
@@ -302,12 +308,6 @@
     "url": "https://news.cnyes.com/news/id/6710388",
     "source": "鉅亨網 台股",
     "published_tw": "2026-12-31 17:40"
-   },
-   {
-    "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
-    "url": "https://news.cnyes.com/news/id/6704491",
-    "source": "鉅亨網 台股",
-    "published_tw": "2026-12-26 09:00"
    }
   ],
   "2379": [
